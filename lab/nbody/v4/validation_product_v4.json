@@ -1,0 +1,247 @@
+{
+ "data_file": "planets_v4.zip",
+ "model_id": "nbody-cheb/4.0",
+ "comparison": "product Chebyshev coefficients evaluated through the public data path (provider state_ssb, pure Python Clenshaw) vs DE440, geometric positions, SSB/ICRF, geocentric ecliptic longitude with IAU 2006 obliquity 84381.406 arcsec, TDB, daily sampling (planets and moon) plus 6-hourly sampling (moon), full range",
+ "epochs": 219153,
+ "grid_breakdown": {
+  "daily_grid_1800-01-01_to_2399-12-31_1200tdb": 219145,
+  "extra_2400-01-01_to_2400-01-08_1200tdb": 8,
+  "total_unique_epochs": 219153
+ },
+ "bodies": {
+  "sun": {
+   "product_max_abs_dlon_arcsec": 0.024605942371636047,
+   "product_mean_arcsec": 0.005687892573959163,
+   "product_rms_arcsec": 0.008323780403562749,
+   "product_max_abs_dlat_arcsec": 0.0005968693998797958,
+   "product_max_by_century_arcsec": {
+    "1800s": 0.004950775405632157,
+    "1900s": 0.002461417079757666,
+    "2000s": 0.004319898243920761,
+    "2100s": 0.008689865057931456,
+    "2200s": 0.014767349352950987,
+    "2300s": 0.024605942371636047
+   },
+   "declared_integration_max_arcsec": 0.02296009470228455,
+   "declared_interpolation_max_arcsec": 8.386714197679204e-07,
+   "declared_budget_total_arcsec": 0.022960933373704317,
+   "budget_covers_product_max": false,
+   "budget_excess_arcsec": 0.0016450089979317302,
+   "gate_limit_arcsec": 1.0,
+   "within_gate": true
+  },
+  "mercury": {
+   "product_max_abs_dlon_arcsec": 0.11417907837767416,
+   "product_mean_arcsec": 0.013730642764364812,
+   "product_rms_arcsec": 0.02096455799227256,
+   "product_max_abs_dlat_arcsec": 0.010789702486668773,
+   "product_max_by_century_arcsec": {
+    "1800s": 0.06599968602358786,
+    "1900s": 0.03382679608421313,
+    "2000s": 0.03421609230827016,
+    "2100s": 0.06263811884537063,
+    "2200s": 0.08748092641326366,
+    "2300s": 0.11417907837767416
+   },
+   "declared_integration_max_arcsec": 0.11164615840471015,
+   "declared_interpolation_max_arcsec": 0.005321538006672843,
+   "declared_budget_total_arcsec": 0.116967696411383,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "gate_limit_arcsec": 1.0,
+   "within_gate": true
+  },
+  "venus": {
+   "product_max_abs_dlon_arcsec": 0.049317520665681513,
+   "product_mean_arcsec": 0.006632998713343063,
+   "product_rms_arcsec": 0.00994640071519705,
+   "product_max_abs_dlat_arcsec": 0.0036731111720200715,
+   "product_max_by_century_arcsec": {
+    "1800s": 0.0351871593238684,
+    "1900s": 0.016106178100017132,
+    "2000s": 0.016972034222817456,
+    "2100s": 0.02916597334206017,
+    "2200s": 0.03984130171375,
+    "2300s": 0.049317520665681513
+   },
+   "declared_integration_max_arcsec": 0.04890299196631531,
+   "declared_interpolation_max_arcsec": 0.006311248928492135,
+   "declared_budget_total_arcsec": 0.05521424089480745,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "gate_limit_arcsec": 1.0,
+   "within_gate": true
+  },
+  "moon": {
+   "product_max_abs_dlon_arcsec": 15.412419001745548,
+   "product_mean_arcsec": 6.150633317029174,
+   "product_rms_arcsec": 7.054839948268226,
+   "product_max_abs_dlat_arcsec": 1.9680161079939418,
+   "product_max_by_century_arcsec": {
+    "1800s": 15.412419001745548,
+    "1900s": 10.610166713604485,
+    "2000s": 9.53324536716309,
+    "2100s": 13.243137415997808,
+    "2200s": 13.532569855715337,
+    "2300s": 12.2018916611637
+   },
+   "declared_integration_max_arcsec": 15.020045068081345,
+   "declared_interpolation_max_arcsec": 0.7807625649742364,
+   "declared_budget_total_arcsec": 15.80080763305558,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "gate_limit_arcsec": 60.0,
+   "within_gate": true
+  },
+  "mars": {
+   "product_max_abs_dlon_arcsec": 0.06504751522697916,
+   "product_mean_arcsec": 0.008950238765591813,
+   "product_rms_arcsec": 0.012185473204793169,
+   "product_max_abs_dlat_arcsec": 0.002709638762965483,
+   "product_max_by_century_arcsec": {
+    "1800s": 0.04632516281617427,
+    "1900s": 0.04219383109784758,
+    "2000s": 0.03414960883674212,
+    "2100s": 0.032992654905683594,
+    "2200s": 0.06504751522697916,
+    "2300s": 0.0647999785542197
+   },
+   "declared_integration_max_arcsec": 0.05962930977148062,
+   "declared_interpolation_max_arcsec": 0.00366743775942667,
+   "declared_budget_total_arcsec": 0.06329674753090729,
+   "budget_covers_product_max": false,
+   "budget_excess_arcsec": 0.001750767696071867,
+   "gate_limit_arcsec": 1.0,
+   "within_gate": true
+  },
+  "jupiter": {
+   "product_max_abs_dlon_arcsec": 0.04691730355261825,
+   "product_mean_arcsec": 0.013341752470909653,
+   "product_rms_arcsec": 0.01627491655867818,
+   "product_max_abs_dlat_arcsec": 0.0010260707751452713,
+   "product_max_by_century_arcsec": {
+    "1800s": 0.02042286355390388,
+    "1900s": 0.009900328109324619,
+    "2000s": 0.011305128737149062,
+    "2100s": 0.023358247995020065,
+    "2200s": 0.03480540384543929,
+    "2300s": 0.04691730355261825
+   },
+   "declared_integration_max_arcsec": 0.04668511030558875,
+   "declared_interpolation_max_arcsec": 0.00031169972340204175,
+   "declared_budget_total_arcsec": 0.046996810028990796,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "gate_limit_arcsec": 1.0,
+   "within_gate": true
+  },
+  "saturn": {
+   "product_max_abs_dlon_arcsec": 0.008389983236156695,
+   "product_mean_arcsec": 0.0019969822759091315,
+   "product_rms_arcsec": 0.0025663077075585737,
+   "product_max_abs_dlat_arcsec": 0.0003263544762432957,
+   "product_max_by_century_arcsec": {
+    "1800s": 0.0036523276435218577,
+    "1900s": 0.001801586950023193,
+    "2000s": 0.0016892495978027,
+    "2100s": 0.003421972132855444,
+    "2200s": 0.005823914943903219,
+    "2300s": 0.008389983236156695
+   },
+   "declared_integration_max_arcsec": 0.008226797444876865,
+   "declared_interpolation_max_arcsec": 0.00010074318424355907,
+   "declared_budget_total_arcsec": 0.008327540629120424,
+   "budget_covers_product_max": false,
+   "budget_excess_arcsec": 6.24426070362713e-05,
+   "gate_limit_arcsec": 1.0,
+   "within_gate": true
+  },
+  "uranus": {
+   "product_max_abs_dlon_arcsec": 0.058685095029886725,
+   "product_mean_arcsec": 0.018210317883139204,
+   "product_rms_arcsec": 0.02280528737650597,
+   "product_max_abs_dlat_arcsec": 0.001077492648304812,
+   "product_max_by_century_arcsec": {
+    "1800s": 0.026811756220013194,
+    "1900s": 0.009925865902005171,
+    "2000s": 0.009976705234748806,
+    "2100s": 0.020937584235980466,
+    "2200s": 0.04134880316541967,
+    "2300s": 0.058685095029886725
+   },
+   "declared_integration_max_arcsec": 0.058577025674821925,
+   "declared_interpolation_max_arcsec": 3.7114294521018316e-05,
+   "declared_budget_total_arcsec": 0.05861413996934294,
+   "budget_covers_product_max": false,
+   "budget_excess_arcsec": 7.095506054378281e-05,
+   "gate_limit_arcsec": 1.0,
+   "within_gate": true
+  },
+  "neptune": {
+   "product_max_abs_dlon_arcsec": 0.20597459620148584,
+   "product_mean_arcsec": 0.06324649552872443,
+   "product_rms_arcsec": 0.07986083940106702,
+   "product_max_abs_dlat_arcsec": 0.0024583629196328616,
+   "product_max_by_century_arcsec": {
+    "1800s": 0.0719936612085803,
+    "1900s": 0.04369279972706863,
+    "2000s": 0.04179932954002652,
+    "2100s": 0.06674902151644346,
+    "2200s": 0.10859705480470438,
+    "2300s": 0.20597459620148584
+   },
+   "declared_integration_max_arcsec": 0.20592776927514933,
+   "declared_interpolation_max_arcsec": 1.9223227953032395e-05,
+   "declared_budget_total_arcsec": 0.20594699250310236,
+   "budget_covers_product_max": false,
+   "budget_excess_arcsec": 2.7603698383477093e-05,
+   "gate_limit_arcsec": 1.0,
+   "within_gate": true
+  },
+  "pluto": {
+   "product_max_abs_dlon_arcsec": 0.2415099098243445,
+   "product_mean_arcsec": 0.06853834924294139,
+   "product_rms_arcsec": 0.10783554644065735,
+   "product_max_abs_dlat_arcsec": 0.0734399939517516,
+   "product_max_by_century_arcsec": {
+    "1800s": 0.04613682497165428,
+    "1900s": 0.019565189813874895,
+    "2000s": 0.01996486334974179,
+    "2100s": 0.07523427871092281,
+    "2200s": 0.21640545355694485,
+    "2300s": 0.2415099098243445
+   },
+   "declared_integration_max_arcsec": 0.24147826353555502,
+   "declared_interpolation_max_arcsec": 1.91385654324146e-05,
+   "declared_budget_total_arcsec": 0.24149740210098744,
+   "budget_covers_product_max": false,
+   "budget_excess_arcsec": 1.2507723357063627e-05,
+   "gate_limit_arcsec": 1.0,
+   "within_gate": true
+  }
+ },
+ "all_bodies_within_gate_daily": true,
+ "all_bodies_budget_covers_product_max_daily": false,
+ "moon_6h": {
+  "epochs": 876609,
+  "product_max_abs_dlon_arcsec": 15.828613329233576,
+  "product_mean_arcsec": 6.151455504983574,
+  "product_rms_arcsec": 7.056722068416515,
+  "product_max_abs_dlat_arcsec": 1.9680161079939418,
+  "product_max_by_century_arcsec": {
+   "1800s": 15.828613329233576,
+   "1900s": 10.809277758005464,
+   "2000s": 9.851526230306717,
+   "2100s": 13.628375166945261,
+   "2200s": 13.855140624377782,
+   "2300s": 12.376381450258123
+  },
+  "declared_integration_max_arcsec": 15.020045068081345,
+  "declared_interpolation_max_arcsec": 0.7807625649742364,
+  "declared_budget_total_arcsec": 15.80080763305558,
+  "budget_covers_product_max": false,
+  "budget_excess_arcsec": 0.027805696177995998,
+  "within_60_arcsec": true
+ },
+ "seconds": 65.7
+}

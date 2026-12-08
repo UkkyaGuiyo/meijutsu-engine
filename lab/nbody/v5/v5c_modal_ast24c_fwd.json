@@ -1,0 +1,14 @@
+{
+ "variant": "ast24c",
+ "direction": "fwd",
+ "rc": 0,
+ "wall_s": 1225.1912486553192,
+ "stdout_tail": "  ast24c fwd t=13589d steps=20000 moon_max=3.78 elapsed=113s\n  ast24c fwd t=27180d steps=40000 moon_max=6.40 elapsed=225s\n  ast24c fwd t=40771d steps=60000 moon_max=8.10 elapsed=339s\n  ast24c fwd t=54361d steps=80000 moon_max=9.02 elapsed=451s\n  ast24c fwd t=67951d steps=100000 moon_max=9.12 elapsed=565s\n  ast24c fwd t=81543d steps=120000 moon_max=9.12 elapsed=678s\n  ast24c fwd t=95134d steps=140000 moon_max=9.12 elapsed=790s\n  ast24c fwd t=108724d steps=160000 moon_max=9.12 elapsed=903s\n  ast24c fwd t=122314d steps=180000 moon_max=12.81 elapsed=1016s\n  ast24c fwd t=135906d steps=200000 moon_max=18.29 elapsed=1129s\n{\n \"variant\": \"ast24c\",\n \"direction\": \"fwd\",\n \"steps\": 215008,\n \"resumes\": 0,\n \"seconds\": 1213.4211149215698\n}\n  ast24c fwd moon max = 22.989 arcsec\n  ast24c fwd sun      max = 0.0302 arcsec\n  ast24c fwd mercury  max = 0.0505 arcsec\n  ast24c fwd venus    max = 0.0315 arcsec\n  ast24c fwd moon     max = 22.9755 arcsec\n  ast24c fwd mars     max = 0.0493 arcsec\n  ast24c fwd jupiter  max = 0.0564 arcsec\n  ast24c fwd saturn   max = 0.0145 arcsec\n  ast24c fwd uranus   max = 0.0025 arcsec\n  ast24c fwd neptune  max = 0.0134 arcsec\n  ast24c fwd pluto    max = 0.1434 arcsec\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/v5/ast24c_fwd",
+ "volume_files": [
+  "samples_v5ast24c_fwd.npz",
+  "moon_series_v5ast24c_fwd.npz",
+  "validation_v5ast24c_partial_fwd.json"
+ ]
+}

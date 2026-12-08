@@ -1,0 +1,8 @@
+{
+ "legendre_deg56_vs_fraction_ref_max_rel": 2.2420089843696726e-14,
+ "accel_deg4_m3jit_vs_orig_max_rel": 0.0,
+ "harm_earth_full_deg5_vs_fd_max_rel": 8.448794265194617e-10,
+ "harm_earth_full_deg6_vs_fd_max_rel": 8.250837705407865e-10,
+ "harm_moon_zonal_deg6_vs_fd_max_rel": 9.3763054807996e-10,
+ "harm_moon_full_deg6_vs_fd_max_rel": 8.615409853636e-10
+}

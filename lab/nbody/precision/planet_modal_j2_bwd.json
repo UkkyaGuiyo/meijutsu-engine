@@ -1,0 +1,9 @@
+{
+ "variant": "j2",
+ "direction": "bwd",
+ "rc": 0,
+ "wall_s": 172.55568838119507,
+ "stdout_tail": "{\"variant\": \"j2\", \"direction\": \"bwd\", \"system\": \"base\", \"j2\": true, \"lt\": false, \"n_bodies\": 35, \"span_days\": 73048.0, \"step_days\": 2.0, \"nfev\": 1469213, \"n_epochs\": 36525, \"wall_s\": 170.8, \"rtol\": 3e-14, \"atol\": 1e-15}\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/precision/j2_bwd"
+}

@@ -1,0 +1,21 @@
+  bwd t=17421d steps=20000 moon_max=4.37 elapsed=1607s
+  bwd t=34842d steps=40000 moon_max=8.43 elapsed=3145s
+  bwd t=52264d steps=60000 moon_max=33.38 elapsed=4510s
+  bwd t=69686d steps=80000 moon_max=61.42 elapsed=5450s
+{
+ "direction": "bwd",
+ "steps": 83860,
+ "resumes": 0,
+ "seconds": 5581.7042825222015
+}
+  bwd moon max = 68.325 arcsec
+  bwd sun      max = 0.0050 arcsec
+  bwd mercury  max = 0.0600 arcsec
+  bwd venus    max = 0.0396 arcsec
+  bwd moon     max = 68.3235 arcsec
+  bwd mars     max = 0.0425 arcsec
+  bwd jupiter  max = 0.0204 arcsec
+  bwd saturn   max = 0.0036 arcsec
+  bwd uranus   max = 0.0269 arcsec
+  bwd neptune  max = 0.0720 arcsec
+  bwd pluto    max = 0.0461 arcsec

@@ -1,0 +1,14 @@
+{
+ "variant": "ast64",
+ "direction": "bwd",
+ "rc": 0,
+ "wall_s": 1023.8262593746185,
+ "stdout_tail": "  ast64 bwd t=13933d steps=20000 moon_max=3.66 elapsed=193s\n  ast64 bwd t=27869d steps=40000 moon_max=6.23 elapsed=388s\n  ast64 bwd t=41803d steps=60000 moon_max=7.56 elapsed=582s\n  ast64 bwd t=55738d steps=80000 moon_max=7.79 elapsed=775s\n  ast64 bwd t=69672d steps=100000 moon_max=7.79 elapsed=966s\n{\n \"variant\": \"ast64\",\n \"direction\": \"bwd\",\n \"steps\": 104846,\n \"resumes\": 0,\n \"seconds\": 1012.1281011104584\n}\n  ast64 bwd moon max = 7.789 arcsec\n  ast64 bwd sun      max = 0.0008 arcsec\n  ast64 bwd mercury  max = 0.0109 arcsec\n  ast64 bwd venus    max = 0.0172 arcsec\n  ast64 bwd moon     max = 7.7825 arcsec\n  ast64 bwd mars     max = 0.0853 arcsec\n  ast64 bwd jupiter  max = 0.0030 arcsec\n  ast64 bwd saturn   max = 0.0006 arcsec\n  ast64 bwd uranus   max = 0.0020 arcsec\n  ast64 bwd neptune  max = 0.0027 arcsec\n  ast64 bwd pluto    max = 0.0282 arcsec\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/v5/ast64_bwd",
+ "volume_files": [
+  "samples_v5ast64_bwd.npz",
+  "moon_series_v5ast64_bwd.npz",
+  "validation_v5ast64_partial_bwd.json"
+ ]
+}

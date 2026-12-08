@@ -1,0 +1,148 @@
+{
+ "dataset": "planets_v5ast30.zip",
+ "model_id": "nbody-cheb/5.0a",
+ "inpop": "INPOP21a (TDB, m1000_p1000 spice)",
+ "planets": {
+  "sun": {
+   "ours_vs_de440": {
+    "max_arcsec": 0.031177350160760398,
+    "rms_arcsec": 0.011364766989953373
+   },
+   "ours_vs_inpop": {
+    "max_arcsec": 0.009072120769815228,
+    "rms_arcsec": 0.0047817249719114005
+   },
+   "inpop_vs_de440": {
+    "max_arcsec": 0.022523028178511595,
+    "rms_arcsec": 0.007785197810136285
+   }
+  },
+  "mercury": {
+   "ours_vs_de440": {
+    "max_arcsec": 0.05203585709523395,
+    "rms_arcsec": 0.012881988166561071
+   },
+   "ours_vs_inpop": {
+    "max_arcsec": 0.012749282666391082,
+    "rms_arcsec": 0.004954190728480282
+   },
+   "inpop_vs_de440": {
+    "max_arcsec": 0.04109782778414228,
+    "rms_arcsec": 0.00949705005481849
+   }
+  },
+  "venus": {
+   "ours_vs_de440": {
+    "max_arcsec": 0.032790335490062716,
+    "rms_arcsec": 0.011508386660475878
+   },
+   "ours_vs_inpop": {
+    "max_arcsec": 0.017110624776250916,
+    "rms_arcsec": 0.004918946068305083
+   },
+   "inpop_vs_de440": {
+    "max_arcsec": 0.023439821552528883,
+    "rms_arcsec": 0.007855006855052525
+   }
+  },
+  "mars": {
+   "ours_vs_de440": {
+    "max_arcsec": 0.09464774645948637,
+    "rms_arcsec": 0.010559800309487262
+   },
+   "ours_vs_inpop": {
+    "max_arcsec": 0.1761147275374242,
+    "rms_arcsec": 0.02315343060109732
+   },
+   "inpop_vs_de440": {
+    "max_arcsec": 0.26909782025086315,
+    "rms_arcsec": 0.02699012938078796
+   }
+  },
+  "jupiter": {
+   "ours_vs_de440": {
+    "max_arcsec": 0.0486877713569811,
+    "rms_arcsec": 0.016368299775913576
+   },
+   "ours_vs_inpop": {
+    "max_arcsec": 0.05398953660460393,
+    "rms_arcsec": 0.019808354589646224
+   },
+   "inpop_vs_de440": {
+    "max_arcsec": 0.033033552904271346,
+    "rms_arcsec": 0.005015881370178669
+   }
+  },
+  "saturn": {
+   "ours_vs_de440": {
+    "max_arcsec": 0.01286932304083166,
+    "rms_arcsec": 0.004125453956777792
+   },
+   "ours_vs_inpop": {
+    "max_arcsec": 0.061906150426693785,
+    "rms_arcsec": 0.016763002392239604
+   },
+   "inpop_vs_de440": {
+    "max_arcsec": 0.05629232401815898,
+    "rms_arcsec": 0.01741324236997261
+   }
+  },
+  "uranus": {
+   "ours_vs_de440": {
+    "max_arcsec": 0.0034751597695503733,
+    "rms_arcsec": 0.0007245171775582151
+   },
+   "ours_vs_inpop": {
+    "max_arcsec": 0.08896652830117091,
+    "rms_arcsec": 0.0438090885539522
+   },
+   "inpop_vs_de440": {
+    "max_arcsec": 0.09117980134760728,
+    "rms_arcsec": 0.04400130547515256
+   }
+  },
+  "neptune": {
+   "ours_vs_de440": {
+    "max_arcsec": 0.013431438617317326,
+    "rms_arcsec": 0.004308796552740089
+   },
+   "ours_vs_inpop": {
+    "max_arcsec": 0.48599668755286984,
+    "rms_arcsec": 0.25999976130848934
+   },
+   "inpop_vs_de440": {
+    "max_arcsec": 0.4824210358037817,
+    "rms_arcsec": 0.25645824668947226
+   }
+  },
+  "pluto": {
+   "ours_vs_de440": {
+    "max_arcsec": 0.14336593393409203,
+    "rms_arcsec": 0.052238398767398365
+   },
+   "ours_vs_inpop": {
+    "max_arcsec": 2.9063992936244176,
+    "rms_arcsec": 1.1032134925694244
+   },
+   "inpop_vs_de440": {
+    "max_arcsec": 2.868404816990733,
+    "rms_arcsec": 1.1223183047375591
+   }
+  }
+ },
+ "moon": {
+  "ours_vs_de440": {
+   "max_arcsec": 16.558176247804113,
+   "rms_arcsec": 6.016149384436454
+  },
+  "ours_vs_inpop": {
+   "max_arcsec": 16.825368645368144,
+   "rms_arcsec": 6.024832909395856
+  },
+  "inpop_vs_de440": {
+   "max_arcsec": 0.32070718847307944,
+   "rms_arcsec": 0.09095413984003882
+  }
+ },
+ "seconds": 16.5
+}

@@ -1,0 +1,16 @@
+{
+ "anchor_arcsec_per_cy2": -25.82,
+ "window": "2000-2100",
+ "tau_test_seconds": 200.0,
+ "ndot_tau0": -170.6181895329747,
+ "ndot_tau_test": -178.72047672490598,
+ "ndot_tidal_at_tau_test": -8.102287191931282,
+ "tau_star_seconds": 637.3508958239106,
+ "ndot_tau_star": -196.2655781014155,
+ "ndot_tidal_at_tau_star": -25.647388568440817,
+ "ndot_de440_fit_reference": -244.30430059305357,
+ "tau_iter2_seconds": 641.6,
+ "ndot_tau_iter2": -196.4377664820229,
+ "ndot_tidal_iter2": -25.819576949048212,
+ "tau_final_seconds": 641.6
+}

@@ -1,0 +1,131 @@
+{
+ "A_legendre_vs_scipy": {
+  "max_abs_P": 2.842170943040401e-14,
+  "max_abs_dP": 8.526512829121202e-14
+ },
+ "B_coefficients": {
+  "max_abs_diff_recomputed_vs_code": 6.776263578034403e-21,
+  "max_abs_diff_json_vs_code": 0.0,
+  "ae_km_json": 1738.0,
+  "ae_km_code": 1738.0,
+  "gm_moon_json": 4902.799967088639,
+  "gm_moon_model": 4902.80011845755,
+  "gm_rel_diff": 3.087397229210413e-08,
+  "normalization_as_distributed": "fully normalized (4pi / Kaula fully-normalized convention as used by EGM96 and GRGM900C .cof files)",
+  "deg2_code": {
+   "(2, 0)": [
+    -0.00020322865242890958,
+    0.0
+   ],
+   "(2, 1)": [
+    -2.516914045131489e-10,
+    1.3856663491519669e-09
+   ],
+   "(2, 2)": [
+    2.2381540911723932e-05,
+    7.041382504599142e-11
+   ]
+  }
+ },
+ "C_attitude": {
+  "max_orthonormality_dev": 2.220446049250313e-16,
+  "max_det_minus_1": 3.3306690738754696e-16,
+  "max_pxform_vs_spkezr_km": 7.275957614183426e-12,
+  "earth_lon_in_PA_deg": [
+   5.0044,
+   0.572,
+   -3.889,
+   -6.8144,
+   -6.4275,
+   -1.8792,
+   4.1303,
+   6.9337,
+   5.1247,
+   0.9958,
+   -5.8762,
+   4.6945
+  ],
+  "earth_lat_in_PA_deg": [
+   -6.6987,
+   -4.3571,
+   0.1637,
+   4.7386,
+   6.8346,
+   4.4447,
+   -1.3226,
+   -5.8862,
+   -6.6689,
+   2.5786,
+   0.3243,
+   6.5878
+  ],
+  "pa_vs_iau_angle_arcsec": [
+   119.2,
+   120.66,
+   123.05,
+   123.33,
+   124.35,
+   126.94,
+   127.17,
+   125.66,
+   124.19,
+   121.44,
+   126.59,
+   124.46
+  ],
+  "kernels": {
+   "fk": "moon_de440_250416.tf (2025-04-16, NAIF; MOON_PA_DE440 = frame 31008, PCK class, rel. ICRF/J2000; MOON_PA=31000 は同一行列の FIXED alias)",
+   "bpc": "moon_pa_de440_200625.bpc (2020-06-25; DE440 の月姿勢そのもの)"
+  }
+ },
+ "D_acceleration_crosscheck": {
+  "degree2": {
+   "max_abs_diff_AU_day2": 1.5460273119794611e-23,
+   "max_rel_diff": 7.694413775080577e-10,
+   "max_potential_rel_diff": 3.5179854668076394e-16
+  },
+  "degree4": {
+   "max_abs_diff_AU_day2": 1.7447898100642146e-23,
+   "max_rel_diff": 8.688411909408952e-10,
+   "max_potential_rel_diff": 2.1475289421385222e-16
+  }
+ },
+ "E_wiring_reaction": {
+  "earth_delta_matches_direct_maxabs": 3.2139160422173822e-21,
+  "reaction_ratio_vs_expected": 1.0000002665927412,
+  "reaction_sign_dot": -0.999999999999993,
+  "momentum_residual": 2.932560461564712e-30,
+  "da_earth_AU_day2": [
+   -9.362770162033712e-15,
+   -1.036405119711481e-14,
+   -5.112690869626957e-16
+  ],
+  "da_moon_AU_day2": [
+   7.611988025579136e-13,
+   8.426034121735565e-13,
+   4.1566576569618263e-14
+  ]
+ },
+ "F_double_count": {
+  "K_mean": 1.8206380639155246e-07,
+  "equiv_static_mean": {
+   "dC20": -8.907570062023775e-08,
+   "dC22": 4.451543751013213e-08,
+   "dS22": -4.0127014925712346e-10
+  },
+  "static": {
+   "C20": -0.00020322865242890958,
+   "C22": 2.2381540911723932e-05,
+   "S22": 7.041382504599142e-11
+  },
+  "ratio_to_static": {
+   "C20": 0.00043830286505194875,
+   "C22": 0.0019889353322770547
+  },
+  "equiv_time_varying_rms": {
+   "C20": 1.1983100238018661e-08,
+   "C22": 5.9678332995790675e-09
+  },
+  "note_earth_side": "地球の静的 C20 は IERS zero-tide 値 (dynamics2 コメント明記)。地球潮汐項は永久潮汐分を含む全応答を足すため zero-tide 規約と整合し二重計上なし。"
+ }
+}

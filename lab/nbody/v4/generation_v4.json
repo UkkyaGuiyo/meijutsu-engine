@@ -1,0 +1,82 @@
+{
+ "meta": {
+  "format_version": 1,
+  "model_id": "nbody-cheb/4.0",
+  "range_start_jd_tdb": 2378497.0,
+  "range_end_jd_tdb": 2597649.0,
+  "epoch_jd_tdb": 2451545.0,
+  "bodies": [
+   "sun",
+   "mercury",
+   "venus",
+   "earth",
+   "moon",
+   "mars_barycenter",
+   "jupiter_barycenter",
+   "saturn_barycenter",
+   "uranus_barycenter",
+   "neptune_barycenter",
+   "pluto_barycenter"
+  ],
+  "segment_days": {
+   "sun": 32.0,
+   "mercury": 8.0,
+   "venus": 16.0,
+   "earth": 16.0,
+   "moon": 8.0,
+   "mars_barycenter": 32.0,
+   "jupiter_barycenter": 64.0,
+   "saturn_barycenter": 96.0,
+   "uranus_barycenter": 128.0,
+   "neptune_barycenter": 192.0,
+   "pluto_barycenter": 128.0
+  },
+  "degree": 13,
+  "integrator": {
+   "method": "DOP853",
+   "rtol": 3e-14,
+   "atol": 1e-15,
+   "note": "condition A (experiments 5/6: at rtol=1e-13 the lunar 600-year error was dominated by integrator drift); continuous integration per direction; checkpoint resumes: fwd=0, bwd=0"
+  },
+  "formulation": "Earth-Moon barycenter + relative state as integration variables (force model identical to nbody-cheb/2.0; see lab/nbody/moon_diag/REPORT_EXP3_600Y.md, REPORT_EXP5.md, REPORT_EXP6.md)",
+  "initial_conditions": "JPL DE440 (de440.bsp), JD 2451545.0 TDB; asteroid J2000 states derived in lab/nbody/final/asteroid_ic.py",
+  "gm_source": "NAIF gm_de440.tpc (DE440 values); asteroid GM from lab/nbody/inputs_v2/asteroids.json",
+  "physics": "EIH 1PN + Earth/Moon harmonic fields (deg 4) + tides (tau_E = 641.6 s calibrated) + 24 asteroids as point masses",
+  "interpolation_max_km": {
+   "sun": 0.0006027231710040061,
+   "mercury": 2.5374210630447203,
+   "venus": 1.2111701828890697,
+   "earth": 1.0467765529242787,
+   "moon": 1.3498500639182038,
+   "mars": 0.9903700272410135,
+   "jupiter": 0.8922218050230795,
+   "saturn": 0.6749905602568058,
+   "uranus": 0.46476452938087115,
+   "neptune": 0.40334036735425766,
+   "pluto": 0.39805599074091047
+  },
+  "interpolation_max_arcsec": {
+   "sun": 8.386714197679204e-07,
+   "mercury": 0.005321538006672843,
+   "venus": 0.006311248928492135,
+   "earth": 0.0014432903480686358,
+   "moon": 0.7807625649742364,
+   "mars": 0.00366743775942667,
+   "jupiter": 0.00031169972340204175,
+   "saturn": 0.00010074318424355907,
+   "uranus": 3.7114294521018316e-05,
+   "neptune": 1.9223227953032395e-05,
+   "pluto": 1.91385654324146e-05
+  },
+  "energy_rel_drift": {
+   "forward_end": 1.126105375443072e-09,
+   "backward_end": 5.278088040417878e-10
+  },
+  "moon_included": true,
+  "generated_by": "lab/nbody/v4/v4_run.py + build_product_v4.py"
+ },
+ "file_size_bytes": 35008874,
+ "sha256": "a7bc8fd11fdc8b5cd85fcc92cc983e15481fec0394718b180a775dd732403bb4",
+ "file": "src/meijutsu_engine/astronomy/ephemeris/data/planets_v4.zip",
+ "seconds": 49.213881492614746
+}

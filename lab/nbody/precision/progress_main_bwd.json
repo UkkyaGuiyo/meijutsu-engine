@@ -1,0 +1,13 @@
+{
+ "mode": "main",
+ "direction": "bwd",
+ "steps": 113303,
+ "resumes": 0,
+ "seconds": 202.02827620506287,
+ "rtol": 3e-14,
+ "atol": 1e-15,
+ "max_step": null,
+ "rhs": "rhs_jit (numba, dynamics2 equivalent)",
+ "n_daily": 73049,
+ "n_h6": 292193
+}

@@ -1,0 +1,9 @@
+{
+ "variant": "kbo_both",
+ "direction": "bwd",
+ "rc": 0,
+ "wall_s": 312.92946767807007,
+ "stdout_tail": "{\"variant\": \"kbo_both\", \"direction\": \"bwd\", \"system\": \"kbo_both\", \"j2\": false, \"lt\": false, \"n_bodies\": 81, \"span_days\": 73048.0, \"step_days\": 2.0, \"nfev\": 1399709, \"n_epochs\": 36525, \"wall_s\": 310.7, \"rtol\": 3e-14, \"atol\": 1e-15}\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/precision/kbo_both_bwd"
+}

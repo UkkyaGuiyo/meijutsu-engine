@@ -1,0 +1,15 @@
+{
+ "variant": "all",
+ "direction": "fwd",
+ "system": "kbo_both",
+ "j2": true,
+ "lt": true,
+ "n_bodies": 81,
+ "span_days": 146104.0,
+ "step_days": 2.0,
+ "nfev": 2799257,
+ "n_epochs": 73053,
+ "wall_s": 1284.1,
+ "rtol": 3e-14,
+ "atol": 1e-15
+}

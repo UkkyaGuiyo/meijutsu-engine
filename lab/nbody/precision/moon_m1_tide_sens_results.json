@@ -1,0 +1,33 @@
+{
+ "tide_on": {
+  "max_abs_arcsec": 24.609804945794167,
+  "mean_abs_arcsec": 6.9847169500456285,
+  "signed_mean_arcsec": 6.984716741133986,
+  "rms_arcsec": 9.412729558157293,
+  "max_dpos_km": 42.391032424556634,
+  "rms_dpos_km": 17.48199956916843,
+  "max_by_century": {
+   "2000s": 24.609804945794167
+  },
+  "steps": 35124,
+  "seconds": 54.8
+ },
+ "tide_off": {
+  "max_abs_arcsec": 24.569360503937787,
+  "mean_abs_arcsec": 6.967071227336367,
+  "signed_mean_arcsec": 6.9670708820931075,
+  "rms_arcsec": 9.392349907960137,
+  "max_dpos_km": 42.321367021156846,
+  "rms_dpos_km": 17.44399907235806,
+  "max_by_century": {
+   "2000s": 24.569360503937787
+  },
+  "steps": 35124,
+  "seconds": 55.5
+ },
+ "tide_effect_on_dlon": {
+  "max_abs_arcsec": 0.040464599555889436,
+  "end_arcsec": 0.0378156417923492,
+  "rms_arcsec": 0.020901401575052308
+ }
+}

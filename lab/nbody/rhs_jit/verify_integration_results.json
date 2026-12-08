@@ -1,0 +1,26 @@
+{
+ "fwd": {
+  "steps_py": 1135,
+  "steps_jit": 1135,
+  "nfev_py": 17027,
+  "nfev_jit": 17027,
+  "seconds_py": 37.007795095443726,
+  "seconds_jit": 2.8730199337005615,
+  "max_abs_dlon_arcsec": 3.9572159948875196e-05,
+  "rms_dlon_arcsec": 1.446096727145312e-05,
+  "end_dlon_arcsec": -3.9572159948875196e-05,
+  "max_pos_diff_km": 7.041267983739138e-05
+ },
+ "bwd": {
+  "steps_py": 1136,
+  "steps_jit": 1136,
+  "nfev_py": 17042,
+  "nfev_jit": 17042,
+  "seconds_py": 37.621026277542114,
+  "seconds_jit": 2.8150031566619873,
+  "max_abs_dlon_arcsec": 2.0792072064068634e-05,
+  "rms_dlon_arcsec": 1.1800044005545351e-05,
+  "end_dlon_arcsec": 1.7232423488167115e-06,
+  "max_pos_diff_km": 3.6533606442863975e-05
+ }
+}

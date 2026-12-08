@@ -1,0 +1,9 @@
+{
+ "variant": "all",
+ "direction": "fwd",
+ "rc": 0,
+ "wall_s": 1287.2398250102997,
+ "stdout_tail": "{\"variant\": \"all\", \"direction\": \"fwd\", \"system\": \"kbo_both\", \"j2\": true, \"lt\": true, \"n_bodies\": 81, \"span_days\": 146104.0, \"step_days\": 2.0, \"nfev\": 2799257, \"n_epochs\": 73053, \"wall_s\": 1284.1, \"rtol\": 3e-14, \"atol\": 1e-15}\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/precision/all_fwd"
+}

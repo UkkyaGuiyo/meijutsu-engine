@@ -1,0 +1,24 @@
+惑星係数データセット (planets_v4.zip) のライセンス
+================================================
+
+この ZIP に収録された惑星係数データセット (meta.json および各天体の
+*_starts.npy / *_coeffs.npy。モデル nbody-cheb/4.0) は、
+クリエイティブ・コモンズ 表示 4.0 国際 (CC BY 4.0) の下で
+提供されます。
+
+  CC BY 4.0: https://creativecommons.org/licenses/by/4.0/deed.ja
+
+クレジット表記の例 (このままお使いいただけます):
+
+  惑星係数データ：UkkyaGuiyo、nbody-cheb/4.0（v0.45.0）、https://github.com/UkkyaGuiyo/meijutsu-engine/releases/tag/v0.45.0、CC BY 4.0
+
+適用範囲について:
+
+- CC BY 4.0 の適用範囲は、本データセット上の権利までです。
+- 入力資料 (JPL DE440、NAIF gm_de440.tpc、SBDB の軌道要素、
+  EGM96、GRGM900C 等) の権利は各提供者に帰属し、本ライセンスに
+  よって再ライセンスされるものではありません。入力資料の来歴と
+  出典は、同梱の SOURCES.md に記録しています。
+- 本データセットは、上記の入力資料を初期条件・物理定数として
+  用い、独自の運動方程式と数値積分によって生成した計算結果です
+  (生成系譜の詳細は SOURCES.md を参照)。

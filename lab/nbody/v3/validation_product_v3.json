@@ -1,0 +1,124 @@
+{
+ "data_file": "planets_v3.zip",
+ "model_id": "nbody-cheb/3.0",
+ "comparison": "product Chebyshev coefficients evaluated through the public data path (provider state_ssb, pure Python Clenshaw) vs DE440, geometric positions, SSB/ICRF, geocentric ecliptic longitude with IAU 2006 obliquity 84381.406 arcsec, TDB, daily sampling, full range",
+ "epochs": 219153,
+ "grid_breakdown": {
+  "daily_grid_1800-01-01_to_2399-12-31_1200tdb": 219145,
+  "extra_2400-01-01_to_2400-01-08_1200tdb": 8,
+  "total_unique_epochs": 219153
+ },
+ "bodies": {
+  "sun": {
+   "product_max_abs_dlon_arcsec": 0.02833870466929511,
+   "product_mean_arcsec": 0.005706526555927478,
+   "product_rms_arcsec": 0.008410665075496798,
+   "product_max_abs_dlat_arcsec": 0.0008990579096451734,
+   "declared_integration_max_arcsec": 0.027020186075787933,
+   "declared_interpolation_max_arcsec": 8.386716580245048e-07,
+   "declared_budget_total_arcsec": 0.027021024747445957,
+   "budget_covers_product_max": false,
+   "budget_excess_arcsec": 0.0013176799218491547,
+   "within_1_arcsec": true
+  },
+  "mercury": {
+   "product_max_abs_dlon_arcsec": 0.10703033467507339,
+   "product_mean_arcsec": 0.012456122563017867,
+   "product_rms_arcsec": 0.018899422531355386,
+   "product_max_abs_dlat_arcsec": 0.009812274717146963,
+   "declared_integration_max_arcsec": 0.10406269136638002,
+   "declared_interpolation_max_arcsec": 0.005321526380684319,
+   "declared_budget_total_arcsec": 0.10938421774706435,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "within_1_arcsec": true
+  },
+  "venus": {
+   "product_max_abs_dlon_arcsec": 0.06357573795412463,
+   "product_mean_arcsec": 0.006649994191727064,
+   "product_rms_arcsec": 0.01007893191739964,
+   "product_max_abs_dlat_arcsec": 0.004065273999032115,
+   "declared_integration_max_arcsec": 0.06374768340720038,
+   "declared_interpolation_max_arcsec": 0.006311248770320505,
+   "declared_budget_total_arcsec": 0.07005893217752089,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "within_1_arcsec": true
+  },
+  "mars": {
+   "product_max_abs_dlon_arcsec": 0.07023862062851549,
+   "product_mean_arcsec": 0.008950935243845498,
+   "product_rms_arcsec": 0.012216680721981284,
+   "product_max_abs_dlat_arcsec": 0.003293767828083105,
+   "declared_integration_max_arcsec": 0.06667607849522028,
+   "declared_interpolation_max_arcsec": 0.0036674378203388003,
+   "declared_budget_total_arcsec": 0.07034351631555909,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "within_1_arcsec": true
+  },
+  "jupiter": {
+   "product_max_abs_dlon_arcsec": 0.04779573836231066,
+   "product_mean_arcsec": 0.01334194641453977,
+   "product_rms_arcsec": 0.01627698469260444,
+   "product_max_abs_dlat_arcsec": 0.0011100724907286974,
+   "declared_integration_max_arcsec": 0.047716099129502254,
+   "declared_interpolation_max_arcsec": 0.0003116997279247568,
+   "declared_budget_total_arcsec": 0.04802779885742701,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "within_1_arcsec": true
+  },
+  "saturn": {
+   "product_max_abs_dlon_arcsec": 0.008673642309986462,
+   "product_mean_arcsec": 0.0019974107311513684,
+   "product_rms_arcsec": 0.0025695475318637485,
+   "product_max_abs_dlat_arcsec": 0.0003620429700035288,
+   "declared_integration_max_arcsec": 0.00860596253460244,
+   "declared_interpolation_max_arcsec": 0.00010074320126912644,
+   "declared_budget_total_arcsec": 0.008706705735871567,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "within_1_arcsec": true
+  },
+  "uranus": {
+   "product_max_abs_dlon_arcsec": 0.058825887163038715,
+   "product_mean_arcsec": 0.018210378919921763,
+   "product_rms_arcsec": 0.02280541106704079,
+   "product_max_abs_dlat_arcsec": 0.0010953374307565156,
+   "declared_integration_max_arcsec": 0.05879555371848255,
+   "declared_interpolation_max_arcsec": 3.711430854916141e-05,
+   "declared_budget_total_arcsec": 0.058832668027031715,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "within_1_arcsec": true
+  },
+  "neptune": {
+   "product_max_abs_dlon_arcsec": 0.20602410253331982,
+   "product_mean_arcsec": 0.06324651077057314,
+   "product_rms_arcsec": 0.07986086294437295,
+   "product_max_abs_dlat_arcsec": 0.0024598624996929885,
+   "declared_integration_max_arcsec": 0.20600495420239895,
+   "declared_interpolation_max_arcsec": 1.9223265267088933e-05,
+   "declared_budget_total_arcsec": 0.20602417746766605,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "within_1_arcsec": true
+  },
+  "pluto": {
+   "product_max_abs_dlon_arcsec": 0.24155656066113806,
+   "product_mean_arcsec": 0.0685383459797541,
+   "product_rms_arcsec": 0.10783552886621826,
+   "product_max_abs_dlat_arcsec": 0.07343398116148592,
+   "declared_integration_max_arcsec": 0.24154673003522475,
+   "declared_interpolation_max_arcsec": 1.913852939706364e-05,
+   "declared_budget_total_arcsec": 0.2415658685646218,
+   "budget_covers_product_max": true,
+   "budget_excess_arcsec": 0.0,
+   "within_1_arcsec": true
+  }
+ },
+ "all_bodies_within_1_arcsec": true,
+ "all_bodies_budget_covers_product_max": false,
+ "seconds": 50.7
+}

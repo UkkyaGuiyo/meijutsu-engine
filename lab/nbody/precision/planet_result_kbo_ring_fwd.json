@@ -1,0 +1,15 @@
+{
+ "variant": "kbo_ring",
+ "direction": "fwd",
+ "system": "kbo_ring",
+ "j2": false,
+ "lt": false,
+ "n_bodies": 71,
+ "span_days": 146104.0,
+ "step_days": 2.0,
+ "nfev": 2820617,
+ "n_epochs": 73053,
+ "wall_s": 588.6,
+ "rtol": 3e-14,
+ "atol": 1e-15
+}

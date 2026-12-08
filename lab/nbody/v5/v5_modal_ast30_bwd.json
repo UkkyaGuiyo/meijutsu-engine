@@ -1,0 +1,14 @@
+{
+ "variant": "ast30",
+ "direction": "bwd",
+ "rc": 0,
+ "wall_s": 721.2986602783203,
+ "stdout_tail": "  ast30 bwd t=13649d steps=20000 moon_max=3.93 elapsed=132s\n  ast30 bwd t=27298d steps=40000 moon_max=6.83 elapsed=265s\n  ast30 bwd t=40950d steps=60000 moon_max=9.01 elapsed=398s\n  ast30 bwd t=54600d steps=80000 moon_max=10.21 elapsed=531s\n  ast30 bwd t=68250d steps=100000 moon_max=10.45 elapsed=664s\n{\n \"variant\": \"ast30\",\n \"direction\": \"bwd\",\n \"steps\": 107032,\n \"resumes\": 0,\n \"seconds\": 710.5539746284485\n}\n  ast30 bwd moon max = 10.450 arcsec\n  ast30 bwd sun      max = 0.0015 arcsec\n  ast30 bwd mercury  max = 0.0122 arcsec\n  ast30 bwd venus    max = 0.0185 arcsec\n  ast30 bwd moon     max = 10.4491 arcsec\n  ast30 bwd mars     max = 0.0394 arcsec\n  ast30 bwd jupiter  max = 0.0210 arcsec\n  ast30 bwd saturn   max = 0.0055 arcsec\n  ast30 bwd uranus   max = 0.0034 arcsec\n  ast30 bwd neptune  max = 0.0021 arcsec\n  ast30 bwd pluto    max = 0.0280 arcsec\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/v5/ast30_bwd",
+ "volume_files": [
+  "samples_v5ast30_bwd.npz",
+  "moon_series_v5ast30_bwd.npz",
+  "validation_v5ast30_partial_bwd.json"
+ ]
+}

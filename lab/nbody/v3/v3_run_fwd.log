@@ -1,0 +1,25 @@
+  fwd t=17423d steps=20000 moon_max=3.80 elapsed=1516s
+  fwd t=34848d steps=40000 moon_max=10.73 elapsed=2994s
+  fwd t=52272d steps=60000 moon_max=20.52 elapsed=4203s
+  fwd t=69697d steps=80000 moon_max=22.46 elapsed=5308s
+  fwd t=87121d steps=100000 moon_max=36.58 elapsed=5770s
+  fwd t=104548d steps=120000 moon_max=65.31 elapsed=6071s
+  fwd t=121973d steps=140000 moon_max=98.57 elapsed=6489s
+  fwd t=139398d steps=160000 moon_max=138.22 elapsed=6932s
+{
+ "direction": "fwd",
+ "steps": 167697,
+ "resumes": 0,
+ "seconds": 7166.90048289299
+}
+  fwd moon max = 150.007 arcsec
+  fwd sun      max = 0.0270 arcsec
+  fwd mercury  max = 0.1041 arcsec
+  fwd venus    max = 0.0637 arcsec
+  fwd moon     max = 149.9951 arcsec
+  fwd mars     max = 0.0667 arcsec
+  fwd jupiter  max = 0.0477 arcsec
+  fwd saturn   max = 0.0086 arcsec
+  fwd uranus   max = 0.0588 arcsec
+  fwd neptune  max = 0.2060 arcsec
+  fwd pluto    max = 0.2415 arcsec

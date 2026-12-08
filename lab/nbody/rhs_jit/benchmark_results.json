@@ -1,0 +1,17 @@
+{
+ "compile_seconds_rhs_b": 18.837047815322876,
+ "eval_us_py": 2251.3767233325175,
+ "eval_us_jit": 57.11464666546817,
+ "eval_ratio": 39.41855294175727,
+ "steps_py": 11331,
+ "nfev_py": 135974,
+ "seconds_py": 277.087707699,
+ "steps_per_sec_py": 40.89318899815235,
+ "fwd400_hours_py": 1.5391995420220634,
+ "steps_jit": 11331,
+ "nfev_jit": 135974,
+ "seconds_jit": 16.685475424999822,
+ "steps_per_sec_jit": 679.0936255267129,
+ "fwd400_hours_jit": 0.09268645060385985,
+ "speedup_steps": 16.60652157887212
+}

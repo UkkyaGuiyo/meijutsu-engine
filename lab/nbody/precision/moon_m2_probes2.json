@@ -1,0 +1,59 @@
+{
+ "DE440_reference_block_diag": {
+  "adot_mm_per_yr": -958.500986171816,
+  "edot_per_yr": 5.410147260297731e-07,
+  "a_mean_AU": 0.0025628587271125784,
+  "e_mean": 0.05553975444561964,
+  "n_blocks": 1325
+ },
+ "PZ": {
+  "tag": "PZ_zero",
+  "tau_e": 0.0,
+  "tau_m": 0.0,
+  "ndot_total_fit": -213.86535908986303,
+  "adot_mm_per_yr": -1003.8741720772741,
+  "edot_per_yr": 5.410603268249911e-07,
+  "a_mean_AU": 0.002562858707148249,
+  "e_mean": 0.0555397512987452,
+  "n_blocks": 1325,
+  "steps": 56649,
+  "seconds": 133.4
+ },
+ "P0": {
+  "tag": "P0_base",
+  "tau_e": 641.6,
+  "tau_m": 0.0,
+  "ndot_total_fit": -239.67028271149155,
+  "adot_mm_per_yr": -965.1003498015306,
+  "edot_per_yr": 5.410684101710677e-07,
+  "a_mean_AU": 0.0025628587198331964,
+  "e_mean": 0.05553975192766809,
+  "n_blocks": 1325,
+  "steps": 56649,
+  "seconds": 95.3
+ },
+ "PM": {
+  "tag": "PM_taum",
+  "tau_e": 641.6,
+  "tau_m": 9971.112090897583,
+  "ndot_total_fit": -239.18714310801914,
+  "adot_mm_per_yr": -965.818077494985,
+  "edot_per_yr": 5.41063549166978e-07,
+  "a_mean_AU": 0.002562858719605924,
+  "e_mean": 0.0555397516840294,
+  "n_blocks": 1325,
+  "steps": 56649,
+  "seconds": 94.9
+ },
+ "tidal_totals": {
+  "P0_tidal_total": -25.804923621628518,
+  "PM_tidal_total": -25.32178401815611,
+  "anchor": -25.82,
+  "P0_minus_anchor": 0.015076378371482235
+ },
+ "moon_tide_contributions": {
+  "d_ndot": 0.48313960347240936,
+  "d_adot_mm_per_yr": -0.7177276934544352,
+  "d_edot_per_yr": -4.861004089638262e-12
+ }
+}

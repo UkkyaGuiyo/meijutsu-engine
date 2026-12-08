@@ -1,0 +1,196 @@
+{
+ "bodies": [
+  {
+   "name": "eris",
+   "horizons_command": "136199",
+   "horizons_target_line": "Target body name: 136199 Eris (2003 UB313)        {source: JPL#103}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 1114.688287,
+   "gm_source": "DE440 header.440 MA8001 (Pitjeva 27.96e-4 Mearth=1114.48±13.15 と整合)",
+   "pos_km": [
+    13222388029.6419,
+    5775026203.505569,
+    -1750945253.659558
+   ],
+   "vel_km_s": [
+    -0.343172717009586,
+    0.9396326150517059,
+    2.047055388659308
+   ]
+  },
+  {
+   "name": "haumea",
+   "horizons_command": "136108",
+   "horizons_target_line": "Target body name: 136108 Haumea (2003 EL61)       {source: JPL#132}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 267.370676,
+   "gm_source": "DE440 header.440 MA8002 (Pitjeva 6.708e-4=267.39±2.67 と整合)",
+   "pos_km": [
+    -6881037003.544248,
+    -2035292363.20724,
+    2767661982.981602
+   ],
+   "vel_km_s": [
+    0.8351326925090976,
+    -3.541647927734863,
+    -0.8411666079826042
+   ]
+  },
+  {
+   "name": "makemake",
+   "horizons_command": "136472",
+   "horizons_target_line": "Target body name: 136472 Makemake (2005 FY9)      {source: JPL#130}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 153.913865,
+   "gm_source": "DE440 header.440 MA8004 (Pitjeva 4.35±0.84e-4 の範囲内の唯一の header 値)",
+   "pos_km": [
+    -6520315272.802882,
+    92246700.47929803,
+    4103008275.845936
+   ],
+   "vel_km_s": [
+    -1.217917684042181,
+    -3.475242813150288,
+    -1.188587304264786
+   ]
+  },
+  {
+   "name": "gonggong",
+   "horizons_command": "225088",
+   "horizons_target_line": "Target body name: 225088 Gonggong (2007 OR10)     {source: JPL#25}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 251.11827436941002,
+   "gm_source": "Pitjeva & Pitjev 2018 Table 1: (6.3±4.5)e-4 Mearth (header 対応は一意でない)",
+   "pos_km": [
+    10510658233.58233,
+    -5608304674.887184,
+    -3698233191.57793
+   ],
+   "vel_km_s": [
+    2.350257939535724,
+    0.5493105918381199,
+    1.495254457677031
+   ]
+  },
+  {
+   "name": "quaoar",
+   "horizons_command": "50000",
+   "horizons_target_line": "Target body name: 50000 Quaoar (2002 LM60)        {source: JPL#52}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 66.566272729669,
+   "gm_source": "Pitjeva & Pitjev 2018 Table 1: (1.67±0.17)e-4 Mearth (MA8003/MA8005 が Sedna と競合)",
+   "pos_km": [
+    -2509303744.136531,
+    -5774443467.827395,
+    -1662258482.574482
+   ],
+   "vel_km_s": [
+    4.219030869850618,
+    -1.550049218810862,
+    -0.336785553392986
+   ]
+  },
+  {
+   "name": "orcus",
+   "horizons_command": "90482",
+   "horizons_target_line": "Target body name: 90482 Orcus (2004 DW)           {source: JPL#61}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 42.200836,
+   "gm_source": "DE440 header.440 MA8007 (Pitjeva 1.0589e-4=42.21±0.33 と整合)",
+   "pos_km": [
+    -5257816339.110148,
+    4739380334.824177,
+    -138288371.2185031
+   ],
+   "vel_km_s": [
+    -2.458035509412313,
+    -2.25179048079334,
+    -1.952547221516756
+   ]
+  },
+  {
+   "name": "az84",
+   "horizons_command": "208996",
+   "horizons_target_line": "Target body name: 208996 Achlys (2003 AZ84)       {source: JPL#52}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 27.503430049983,
+   "gm_source": "Pitjeva & Pitjev 2018 Table 1: (0.69±0.33)e-4 Mearth (header 対応は一意でない)",
+   "pos_km": [
+    -1643794914.827632,
+    6435252798.764043,
+    1840416832.543606
+   ],
+   "vel_km_s": [
+    -3.717459850350198,
+    -0.8820503380395293,
+    -1.207718899184971
+   ]
+  },
+  {
+   "name": "salacia",
+   "horizons_command": "120347",
+   "horizons_target_line": "Target body name: 120347 Salacia (2004 SB60)      {source: JPL#42}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 29.217411922663103,
+   "gm_source": "Pitjeva & Pitjev 2018 Table 1: (0.733±0.027)e-4 Mearth (MA8021=29.204 と 0.06% で一致するが一意でないため公表値を採用)",
+   "pos_km": [
+    5609904286.941515,
+    -2968393308.889805,
+    1193931946.662624
+   ],
+   "vel_km_s": [
+    1.7058242120397,
+    3.248874632685382,
+    2.559951215853259
+   ]
+  },
+  {
+   "name": "varda",
+   "horizons_command": "174567",
+   "horizons_target_line": "Target body name: 174567 Varda (2003 MW12)        {source: JPL#17}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 17.785948,
+   "gm_source": "DE440 header.440 MA8012 (Pitjeva 0.446e-4=17.77±0.44 と整合)",
+   "pos_km": [
+    -3532527593.332758,
+    -6399133643.393319,
+    -313659540.4810748
+   ],
+   "vel_km_s": [
+    3.81945582600906,
+    -1.522799644630998,
+    0.04756507515048824
+   ]
+  },
+  {
+   "name": "ux25",
+   "horizons_command": "55637",
+   "horizons_target_line": "Target body name: 55637 Uni (2002 UX25)           {source: JPL#58}",
+   "reference_frame_line": "Reference frame : ICRF",
+   "gm_km3_s2": 8.343412,
+   "gm_source": "DE440 header.440 MA8009 (Pitjeva 0.2093e-4=8.343±0.199 と整合)",
+   "pos_km": [
+    6031437359.368036,
+    2005467564.959068,
+    1047225469.768765
+   ],
+   "vel_km_s": [
+    -2.044312359028526,
+    4.030902134390949,
+    0.1116977775054232
+   ]
+  }
+ ],
+ "gm_earth_de440_km3_s2": 398600.435507,
+ "epoch": "JD 2451545.0 TDB (J2000.0)",
+ "frame": "SSB, ICRF (J2000 equatorial) — HORIZONS REF_PLANE=FRAME",
+ "retrieved": "2026-12-07",
+ "mass_accounting_km3_s2": {
+  "de440_individual_30_total": 2315.4028647535606,
+  "adopted_individual_10_total": 1978.708413071725,
+  "de440_ring_36_total": 8916.783186240351,
+  "de440_kbo_total_excl_pluto": 11232.18605099391,
+  "pluto_system_in_existing_model": 975.5,
+  "note": "採用した10天体は DE440 個別質量の 85.5% を占める。残り20天体 (直径・密度からの推定質量) は DE440 内の対応と Pitjeva 側の個別値の双方が未公表のため未収録。"
+ }
+}

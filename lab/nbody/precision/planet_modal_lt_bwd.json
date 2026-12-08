@@ -1,0 +1,9 @@
+{
+ "variant": "lt",
+ "direction": "bwd",
+ "rc": 0,
+ "wall_s": 271.34136939048767,
+ "stdout_tail": "{\"variant\": \"lt\", \"direction\": \"bwd\", \"system\": \"base\", \"j2\": false, \"lt\": true, \"n_bodies\": 35, \"span_days\": 73048.0, \"step_days\": 2.0, \"nfev\": 1469213, \"n_epochs\": 36525, \"wall_s\": 269.4, \"rtol\": 3e-14, \"atol\": 1e-15}\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/precision/lt_bwd"
+}

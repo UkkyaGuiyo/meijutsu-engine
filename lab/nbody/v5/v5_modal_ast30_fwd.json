@@ -1,0 +1,14 @@
+{
+ "variant": "ast30",
+ "direction": "fwd",
+ "rc": 0,
+ "wall_s": 1308.0824148654938,
+ "stdout_tail": "  ast30 fwd t=13650d steps=20000 moon_max=3.92 elapsed=121s\n  ast30 fwd t=27301d steps=40000 moon_max=7.01 elapsed=242s\n  ast30 fwd t=40954d steps=60000 moon_max=9.09 elapsed=363s\n  ast30 fwd t=54605d steps=80000 moon_max=10.50 elapsed=484s\n  ast30 fwd t=68257d steps=100000 moon_max=11.35 elapsed=604s\n  ast30 fwd t=81908d steps=120000 moon_max=11.47 elapsed=725s\n  ast30 fwd t=95559d steps=140000 moon_max=11.47 elapsed=846s\n  ast30 fwd t=109211d steps=160000 moon_max=11.47 elapsed=966s\n  ast30 fwd t=122863d steps=180000 moon_max=11.47 elapsed=1087s\n  ast30 fwd t=136515d steps=200000 moon_max=12.50 elapsed=1208s\n{\n \"variant\": \"ast30\",\n \"direction\": \"fwd\",\n \"steps\": 214050,\n \"resumes\": 0,\n \"seconds\": 1293.3294084072113\n}\n  ast30 fwd moon max = 16.589 arcsec\n  ast30 fwd sun      max = 0.0299 arcsec\n  ast30 fwd mercury  max = 0.0507 arcsec\n  ast30 fwd venus    max = 0.0311 arcsec\n  ast30 fwd moon     max = 16.5795 arcsec\n  ast30 fwd mars     max = 0.0944 arcsec\n  ast30 fwd jupiter  max = 0.0489 arcsec\n  ast30 fwd saturn   max = 0.0127 arcsec\n  ast30 fwd uranus   max = 0.0023 arcsec\n  ast30 fwd neptune  max = 0.0134 arcsec\n  ast30 fwd pluto    max = 0.1434 arcsec\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/v5/ast30_fwd",
+ "volume_files": [
+  "samples_v5ast30_fwd.npz",
+  "moon_series_v5ast30_fwd.npz",
+  "validation_v5ast30_partial_fwd.json"
+ ]
+}

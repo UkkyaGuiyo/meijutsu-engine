@@ -1,0 +1,80 @@
+validating Moon 1800-2399, tau_E = 641.6 s, rtol=1e-13 ...
+  fwd t=5000d steps=4703 running max = 2.373 arcsec
+  fwd t=10001d steps=9402 running max = 2.373 arcsec
+  fwd t=15001d steps=14094 running max = 2.373 arcsec
+  fwd t=20002d steps=18793 running max = 3.891 arcsec
+  fwd t=25002d steps=23495 running max = 5.613 arcsec
+  fwd t=30002d steps=28186 running max = 9.294 arcsec
+  fwd t=35002d steps=32876 running max = 17.377 arcsec
+  fwd t=40003d steps=37574 running max = 25.674 arcsec
+  fwd t=45003d steps=42274 running max = 40.037 arcsec
+  fwd t=50004d steps=46965 running max = 56.242 arcsec
+  fwd t=55005d steps=51658 running max = 82.101 arcsec
+  fwd t=60005d steps=56358 running max = 117.615 arcsec
+  fwd t=65006d steps=61056 running max = 148.663 arcsec
+  fwd t=70006d steps=65748 running max = 183.611 arcsec
+  fwd t=75007d steps=70444 running max = 212.787 arcsec
+  fwd t=80008d steps=75150 running max = 242.859 arcsec
+  fwd t=85009d steps=79848 running max = 280.104 arcsec
+  fwd t=90009d steps=84538 running max = 319.146 arcsec
+  fwd t=95010d steps=89230 running max = 369.474 arcsec
+  fwd t=100011d steps=93933 running max = 423.460 arcsec
+  fwd t=105011d steps=98627 running max = 489.894 arcsec
+  fwd t=110012d steps=103315 running max = 559.886 arcsec
+  fwd t=115012d steps=108010 running max = 639.906 arcsec
+  fwd t=120012d steps=112713 running max = 726.975 arcsec
+  fwd t=125013d steps=117407 running max = 814.702 arcsec
+  fwd t=130013d steps=122094 running max = 902.966 arcsec
+  fwd t=135014d steps=126797 running max = 995.048 arcsec
+  fwd t=140014d steps=131501 running max = 1100.944 arcsec
+  fwd t=145014d steps=136195 running max = 1185.143 arcsec
+  fwd done: steps=137215 max = 1204.352 arcsec
+wrote forward partial summary
+  bwd t=5000d steps=4699 running max = 1204.352 arcsec
+  bwd t=10000d steps=9395 running max = 1204.352 arcsec
+  bwd t=15000d steps=14100 running max = 1204.352 arcsec
+  bwd t=20001d steps=18804 running max = 1204.352 arcsec
+  bwd t=25002d steps=23502 running max = 1204.352 arcsec
+  bwd t=30002d steps=28197 running max = 1204.352 arcsec
+  bwd t=35002d steps=32902 running max = 1204.352 arcsec
+  bwd t=40002d steps=37606 running max = 1204.352 arcsec
+  bwd t=45003d steps=42306 running max = 1204.352 arcsec
+  bwd t=50004d steps=47007 running max = 1204.352 arcsec
+  bwd t=55005d steps=51716 running max = 1204.352 arcsec
+  bwd t=60005d steps=56422 running max = 1204.352 arcsec
+  bwd t=65005d steps=61116 running max = 1204.352 arcsec
+  bwd t=70005d steps=65815 running max = 1204.352 arcsec
+  bwd done: steps=68678 max = 1204.352 arcsec
+{
+ "epochs": 876610,
+ "max_arcsec": 1204.3523175909058,
+ "mean_arcsec": 217.69762625977435,
+ "rms_arcsec": 350.1438434639622,
+ "max_abs_dlat_arcsec": 108.34587190496659,
+ "max_pos_diff_km": 2087.231747443071,
+ "max_by_century_arcsec": {
+  "1800s": 379.15368515423324,
+  "1900s": 43.34607020959993,
+  "2000s": 19.273361563580238,
+  "2100s": 201.15254371530682,
+  "2200s": 538.2112428091659,
+  "2300s": 1204.3523175909058
+ },
+ "pass_le_60_arcsec": false,
+ "tau_e_seconds": 641.6,
+ "integrator": {
+  "method": "DOP853",
+  "rtol": 1e-13,
+  "atol": 1e-14
+ },
+ "config": {
+  "eih": true,
+  "earth_field_degree": 4,
+  "moon_field_degree": 4,
+  "tides": true,
+  "tau_m_seconds": 0.0
+ },
+ "seconds": 2295.8718736171722,
+ "comparison": "geometric positions, SSB/ICRF both sides, geocentric ecliptic longitude with IAU 2006 obliquity 84381.406 arcsec, TDB, 6-hour sampling, DE440 oracle (also the IC source)"
+}
+wrote validation_moon_600y.json in 2296s

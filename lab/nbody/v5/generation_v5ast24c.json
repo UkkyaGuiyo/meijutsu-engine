@@ -1,0 +1,90 @@
+{
+ "meta": {
+  "format_version": 1,
+  "model_id": "nbody-cheb/5.0c",
+  "range_start_jd_tdb": 2378497.0,
+  "range_end_jd_tdb": 2597649.0,
+  "epoch_jd_tdb": 2451545.0,
+  "bodies": [
+   "sun",
+   "mercury",
+   "venus",
+   "earth",
+   "moon",
+   "mars_barycenter",
+   "jupiter_barycenter",
+   "saturn_barycenter",
+   "uranus_barycenter",
+   "neptune_barycenter",
+   "pluto_barycenter"
+  ],
+  "segment_days": {
+   "sun": 32.0,
+   "mercury": 8.0,
+   "venus": 16.0,
+   "earth": 16.0,
+   "moon": 8.0,
+   "mars_barycenter": 32.0,
+   "jupiter_barycenter": 64.0,
+   "saturn_barycenter": 96.0,
+   "uranus_barycenter": 128.0,
+   "neptune_barycenter": 192.0,
+   "pluto_barycenter": 128.0
+  },
+  "degree": 13,
+  "integrator": {
+   "method": "DOP853",
+   "rtol": 3e-14,
+   "atol": 1e-15,
+   "note": "condition A; continuous integration per direction; checkpoint resumes: fwd=0, bwd=0"
+  },
+  "formulation": "Earth-Moon barycenter + relative state as integration variables (relative-coordinate formulation of nbody-cheb/4.0)",
+  "initial_conditions": "JPL DE440 (de440.bsp), JD 2451545.0 TDB; asteroid J2000 states derived in lab/nbody/final/asteroid_ic.py; KBO J2000 states from JPL HORIZONS (lab/nbody/precision/planet_kbo_fetch.py)",
+  "gm_source": "NAIF gm_de440.tpc (DE440 values); asteroid GM: lab/nbody/inputs_v2/asteroids.json (24); KBO GM: DE440 header.440 and Pitjeva & Pitjev 2018 (lab/nbody/precision/planet_kbo_inputs.json); ring GM: DE440 header.440",
+  "physics": "EIH 1PN + Earth/Moon harmonic fields (deg 4) + tides (tau_E = 641.6 s calibrated) + solar J2 + solar Lense-Thirring + KBO 10 individual bodies + 36-point residual ring at 44 au + 24 asteroids as point masses (81 bodies total)",
+  "interpolation_max_km": {
+   "sun": 0.0006027238425826925,
+   "mercury": 2.5374213380521575,
+   "venus": 1.2111701607943302,
+   "earth": 1.0467768589990851,
+   "moon": 1.3498494168374133,
+   "mars": 0.9903700201587973,
+   "jupiter": 0.892221738306889,
+   "saturn": 0.6749904971046109,
+   "uranus": 0.46476459183539587,
+   "neptune": 0.4033410515418392,
+   "pluto": 0.39805572058698035
+  },
+  "interpolation_max_arcsec": {
+   "sun": 8.386722784883861e-07,
+   "mercury": 0.005321537646372282,
+   "venus": 0.006311248899977378,
+   "earth": 0.0014432907700830692,
+   "moon": 0.780762743097094,
+   "mars": 0.0036674376854292858,
+   "jupiter": 0.0003116997348260506,
+   "saturn": 0.00010074318439534297,
+   "uranus": 3.711429904578756e-05,
+   "neptune": 1.9223259514548484e-05,
+   "pluto": 1.9138497836270826e-05
+  },
+  "validation_max_abs_dlon_arcsec": {
+   "sun": 0.03015933875758492,
+   "mercury": 0.050540512779662095,
+   "venus": 0.03154735040880041,
+   "moon": 22.988948896045258,
+   "mars": 0.04930378506742272,
+   "jupiter": 0.056366580395206256,
+   "saturn": 0.014499259009426169,
+   "uranus": 0.0035363977985980455,
+   "neptune": 0.01335461671487792,
+   "pluto": 0.14337857319333125
+  },
+  "moon_included": true,
+  "generated_by": "lab/nbody/v5/v5_run.py + build_product_v5.py; RHS = rhs_jit (numba JIT of dynamics2) + planet_physics solar J2/LT; generation on Modal (app meijutsu-v5gen), fwd/bwd in parallel"
+ },
+ "file_size_bytes": 35007909,
+ "sha256": "8e65cac1b563d04c9fb6e83067d166ec8616b107c731cedd921802c554ed329a",
+ "file": "lab/nbody/v5/planets_v5ast24c.zip",
+ "seconds": 50.373080253601074
+}

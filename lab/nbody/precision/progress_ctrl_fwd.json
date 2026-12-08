@@ -1,0 +1,13 @@
+{
+ "mode": "ctrl",
+ "direction": "fwd",
+ "steps": 365262,
+ "resumes": 0,
+ "seconds": 705.5256443023682,
+ "rtol": 3e-14,
+ "atol": 1e-15,
+ "max_step": 0.4,
+ "rhs": "rhs_jit (numba, dynamics2 equivalent)",
+ "n_daily": 146105,
+ "n_h6": 584417
+}

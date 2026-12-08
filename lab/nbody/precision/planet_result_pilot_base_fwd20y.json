@@ -1,0 +1,15 @@
+{
+ "variant": "base",
+ "direction": "fwd",
+ "system": "base",
+ "j2": false,
+ "lt": false,
+ "n_bodies": 35,
+ "span_days": 7305.0,
+ "step_days": 2.0,
+ "nfev": 146933,
+ "n_epochs": 3653,
+ "wall_s": 46.8,
+ "rtol": 3e-14,
+ "atol": 1e-15
+}

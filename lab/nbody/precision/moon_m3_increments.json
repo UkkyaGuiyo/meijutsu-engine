@@ -1,0 +1,12 @@
+{
+ "earth_deg6_increment": {
+  "dlon_diff_max_abs_arcsec": 0.13362622762542742,
+  "dlon_diff_rms_arcsec": 0.03976467770804551,
+  "dlon_diff_signed_mean_arcsec": 0.021954348822226546
+ },
+ "moon_deg6_increment": {
+  "dlon_diff_max_abs_arcsec": 0.12102548319035122,
+  "dlon_diff_rms_arcsec": 0.04181152790314304,
+  "dlon_diff_signed_mean_arcsec": -0.028696726432835114
+ }
+}

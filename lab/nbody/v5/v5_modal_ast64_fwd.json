@@ -1,0 +1,14 @@
+{
+ "variant": "ast64",
+ "direction": "fwd",
+ "rc": 0,
+ "wall_s": 2038.246176958084,
+ "stdout_tail": "  ast64 fwd t=13934d steps=20000 moon_max=3.92 elapsed=195s\n  ast64 fwd t=27871d steps=40000 moon_max=6.99 elapsed=390s\n  ast64 fwd t=41807d steps=60000 moon_max=9.33 elapsed=583s\n  ast64 fwd t=55743d steps=80000 moon_max=10.34 elapsed=776s\n  ast64 fwd t=69679d steps=100000 moon_max=10.44 elapsed=968s\n  ast64 fwd t=83615d steps=120000 moon_max=10.44 elapsed=1160s\n  ast64 fwd t=97552d steps=140000 moon_max=10.44 elapsed=1351s\n  ast64 fwd t=111487d steps=160000 moon_max=10.44 elapsed=1544s\n  ast64 fwd t=125424d steps=180000 moon_max=14.77 elapsed=1737s\n  ast64 fwd t=139359d steps=200000 moon_max=21.75 elapsed=1929s\n{\n \"variant\": \"ast64\",\n \"direction\": \"fwd\",\n \"steps\": 209679,\n \"resumes\": 0,\n \"seconds\": 2022.7744705677032\n}\n  ast64 fwd moon max = 25.406 arcsec\n  ast64 fwd sun      max = 0.0309 arcsec\n  ast64 fwd mercury  max = 0.0511 arcsec\n  ast64 fwd venus    max = 0.0310 arcsec\n  ast64 fwd moon     max = 25.3940 arcsec\n  ast64 fwd mars     max = 0.1128 arcsec\n  ast64 fwd jupiter  max = 0.0110 arcsec\n  ast64 fwd saturn   max = 0.0036 arcsec\n  ast64 fwd uranus   max = 0.0037 arcsec\n  ast64 fwd neptune  max = 0.0145 arcsec\n  ast64 fwd pluto    max = 0.1435 arcsec\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/v5/ast64_fwd",
+ "volume_files": [
+  "samples_v5ast64_fwd.npz",
+  "moon_series_v5ast64_fwd.npz",
+  "validation_v5ast64_partial_fwd.json"
+ ]
+}

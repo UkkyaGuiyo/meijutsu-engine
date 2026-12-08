@@ -1,0 +1,8 @@
+  fwd t=12895d steps=20000 moon_max=3.82 elapsed=410s
+  fwd t=25790d steps=40000 moon_max=6.81 elapsed=821s
+  fwd t=38686d steps=60000 moon_max=9.25 elapsed=1234s
+  fwd t=51581d steps=80000 moon_max=11.04 elapsed=1684s
+  fwd t=64478d steps=100000 moon_max=12.39 elapsed=2303s
+  fwd t=77373d steps=120000 moon_max=13.10 elapsed=2823s
+  fwd t=90269d steps=140000 moon_max=13.29 elapsed=3105s
+  fwd t=103166d steps=160000 moon_max=13.29 elapsed=3392s

@@ -1,0 +1,46 @@
+{
+ "checks": [
+  {
+   "name": "accel_agreement_base_n35",
+   "ok": true,
+   "detail": "max rel diff = 9.284e-17"
+  },
+  {
+   "name": "accel_agreement_kbo_ind_n45",
+   "ok": true,
+   "detail": "max rel diff = 9.284e-17"
+  },
+  {
+   "name": "accel_agreement_kbo_both_n81",
+   "ok": true,
+   "detail": "max rel diff = 9.284e-17"
+  },
+  {
+   "name": "secular_j2_node",
+   "ok": true,
+   "detail": "measured -0.027868 \"/cy vs predicted -0.027868"
+  },
+  {
+   "name": "secular_j2_peri",
+   "ok": true,
+   "detail": "measured +0.055679 \"/cy vs predicted +0.055591 (a=0.3871 au, e=0.2056, i_eq=3.38 deg)"
+  },
+  {
+   "name": "secular_lt_node",
+   "ok": true,
+   "detail": "measured +0.001009 \"/cy vs predicted +0.001009"
+  },
+  {
+   "name": "secular_lt_peri",
+   "ok": true,
+   "detail": "measured -0.002934 \"/cy vs predicted -0.003022 (a=0.3871 au, e=0.2056, i_eq=3.38 deg)"
+  },
+  {
+   "name": "secular_lt_varpi_literature",
+   "ok": true,
+   "detail": "varpi_dot = -0.001925 \"/cy (DE440 文脈の公表値 ≈ -0.0020)"
+  }
+ ],
+ "seconds": 214.2,
+ "all_ok": true
+}

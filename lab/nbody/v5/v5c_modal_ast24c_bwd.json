@@ -1,0 +1,14 @@
+{
+ "variant": "ast24c",
+ "direction": "bwd",
+ "rc": 0,
+ "wall_s": 704.0600485801697,
+ "stdout_tail": "  ast24c bwd t=13588d steps=20000 moon_max=3.61 elapsed=127s\n  ast24c bwd t=27178d steps=40000 moon_max=5.79 elapsed=253s\n  ast24c bwd t=40766d steps=60000 moon_max=6.95 elapsed=383s\n  ast24c bwd t=54356d steps=80000 moon_max=7.24 elapsed=513s\n  ast24c bwd t=67944d steps=100000 moon_max=7.24 elapsed=644s\n{\n \"variant\": \"ast24c\",\n \"direction\": \"bwd\",\n \"steps\": 107511,\n \"resumes\": 0,\n \"seconds\": 691.5842592716217\n}\n  ast24c bwd moon max = 7.243 arcsec\n  ast24c bwd sun      max = 0.0014 arcsec\n  ast24c bwd mercury  max = 0.0122 arcsec\n  ast24c bwd venus    max = 0.0173 arcsec\n  ast24c bwd moon     max = 7.2385 arcsec\n  ast24c bwd mars     max = 0.0451 arcsec\n  ast24c bwd jupiter  max = 0.0247 arcsec\n  ast24c bwd saturn   max = 0.0064 arcsec\n  ast24c bwd uranus   max = 0.0035 arcsec\n  ast24c bwd neptune  max = 0.0021 arcsec\n  ast24c bwd pluto    max = 0.0280 arcsec\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/v5/ast24c_bwd",
+ "volume_files": [
+  "samples_v5ast24c_bwd.npz",
+  "moon_series_v5ast24c_bwd.npz",
+  "validation_v5ast24c_partial_bwd.json"
+ ]
+}

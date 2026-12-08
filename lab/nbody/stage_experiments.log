@@ -1,0 +1,7 @@
+S0 v1 baseline: max|dlon| =   888.628 arcsec (40s)
+S1_eih_only: max|dlon| =  1136.833 arcsec rms =  610.490 (75s, nfev=516185)
+S2_plus_earth_j2: max|dlon| =    82.245 arcsec rms =   29.180 (158s, nfev=516068)
+S3_plus_earth_deg4: max|dlon| =    12.309 arcsec rms =    4.370 (160s, nfev=516191)
+S4_plus_moon_deg4: max|dlon| =   109.700 arcsec rms =   41.501 (218s, nfev=516191)
+S5_plus_tides_tau0: max|dlon| =   109.791 arcsec rms =   41.548 (333s, nfev=516191)
+wrote stage_results.json

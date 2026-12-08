@@ -1,0 +1,68 @@
+{
+ "purpose": "Modal generation (adopted) vs local generation (reference) cross-check, same condition A / same RHS / same initial conditions; differences are floating-point realization noise between environments.",
+ "moon_series_signed_dlon": {
+  "fwd": {
+   "common_epochs": 412665,
+   "overlap_years_from_epoch": 282,
+   "max_abs_diff_arcsec": 0.071405,
+   "rms_diff_arcsec": 0.031518,
+   "mean_diff_arcsec": -0.024777,
+   "growth_max_abs_diff_by_20y_bin_arcsec": [
+    0.000322,
+    0.000575,
+    0.002378,
+    0.008759,
+    0.017079,
+    0.023029,
+    0.027804,
+    0.032337,
+    0.038805,
+    0.044796,
+    0.050226,
+    0.056601,
+    0.063103
+   ],
+   "note": "local series from checkpoint at 160k steps (partial); +0..20y bin max 0.000322 arcsec matches the Modal bench pilot (0.00032) exactly in order"
+  },
+  "bwd_partial_at_80k_steps": {
+   "common_epochs": 206310,
+   "overlap_years_from_epoch": 141,
+   "max_abs_diff_arcsec": 0.069401,
+   "rms_diff_arcsec": 0.029812,
+   "mean_diff_arcsec": -0.022766
+  },
+  "bwd_full_span_both_complete": {
+   "common_epochs": 292193,
+   "max_abs_diff_arcsec": 0.086593,
+   "rms_diff_arcsec": 0.04483,
+   "mean_diff_arcsec": -0.03613,
+   "growth_max_abs_diff_by_25y_bin_arcsec": [
+    0.002858,
+    0.010193,
+    0.02416,
+    0.042134,
+    0.059105,
+    0.073563,
+    0.082222,
+    0.086593
+   ],
+   "moon_max_modal_arcsec": 15.020045068081345,
+   "moon_max_local_arcsec": 15.099582338598339
+  }
+ },
+ "product_samples_node_positions_overlap": {
+  "fwd": {
+   "moon_max_km": 0.1326,
+   "venus_max_km": 0.0234,
+   "earth_max_km": 0.0124,
+   "jupiter_barycenter_max_km": 0.0026
+  },
+  "bwd": {
+   "moon_max_km": 0.1246,
+   "venus_max_km": 0.0009,
+   "earth_max_km": 0.0073,
+   "jupiter_barycenter_max_km": 0.0026
+  }
+ },
+ "conclusion": "Differences start at the measured environment-noise level (0.0003-0.003 arcsec in the first 20-25 years, consistent with REPORT_MODAL_GEN.md pilots 0.00041/0.00032) and grow smoothly (secular phase-noise amplification), reaching ~0.07-0.09 arcsec at the overlap edges (140-280 years). No systematic offset or jump: the Modal port is faithful. Both realizations independently give the 1800s moon maximum as 15.02 (Modal) / 15.10 (local) arcsec, far below the 60 arcsec gate. Modal generation adopted as canonical."
+}

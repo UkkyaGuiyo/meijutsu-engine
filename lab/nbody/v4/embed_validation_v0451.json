@@ -1,0 +1,42 @@
+{
+ "planets_v3.zip": {
+  "old_size_bytes": 25969806,
+  "old_sha256": "431de43713a5ac5fa9995c86b3848954dec45733e7148e0e54ed385ab75a5f92",
+  "new_size_bytes": 25969952,
+  "new_sha256": "a8658a3e17824b51f7a264df731fab43e00feb0686a2be6f3875638f007346d5",
+  "npy_entries_identical": true,
+  "npy_entry_count": 20,
+  "embedded": {
+   "sun": 0.027020186075787933,
+   "mercury": 0.10406269136638002,
+   "venus": 0.06374768340720038,
+   "moon": 149.9950999016164,
+   "mars": 0.06667607849522028,
+   "jupiter": 0.047716099129502254,
+   "saturn": 0.00860596253460244,
+   "uranus": 0.05879555371848255,
+   "neptune": 0.20600495420239895,
+   "pluto": 0.24154673003522475
+  }
+ },
+ "planets_v4.zip": {
+  "old_size_bytes": 35008874,
+  "old_sha256": "a7bc8fd11fdc8b5cd85fcc92cc983e15481fec0394718b180a775dd732403bb4",
+  "new_size_bytes": 35009018,
+  "new_sha256": "940217a4615af55dcd4a0802fd4a3ccaed8fc1e5adeab145f4ff1f8b170541cc",
+  "npy_entries_identical": true,
+  "npy_entry_count": 22,
+  "embedded": {
+   "sun": 0.02296009470228455,
+   "mercury": 0.11164615840471015,
+   "venus": 0.04890299196631531,
+   "mars": 0.05962930977148062,
+   "jupiter": 0.04668511030558875,
+   "saturn": 0.008226797444876865,
+   "uranus": 0.058577025674821925,
+   "neptune": 0.20592776927514933,
+   "pluto": 0.24147826353555502,
+   "moon": 15.020045068081345
+  }
+ }
+}
