@@ -1,0 +1,27 @@
+{
+ "earth_field": {
+  "sum_gm_a_norm": 1.5152561327580967e-28,
+  "relative_to_abs_sum": 8.259556076537804e-08,
+  "max_abs_acc": 3.0048075735488594e-11
+ },
+ "moon_field_full": {
+  "sum_gm_a_norm": 2.1810768180265204e-29,
+  "relative_to_abs_sum": 6.072702100046744e-07,
+  "max_abs_acc": 8.424558251528269e-13
+ },
+ "moon_field_zonal": {
+  "sum_gm_a_norm": 7.533640317553814e-30,
+  "relative_to_abs_sum": 3.448354602618739e-07,
+  "max_abs_acc": 4.983264777387586e-13
+ },
+ "tides_final": {
+  "sum_gm_a_norm": 1.454966233793547e-29,
+  "relative_to_abs_sum": 0.0001865436199388529,
+  "max_abs_acc": 1.9463868451002897e-15
+ },
+ "earth_field_wiring_moon_absdiff": 1.1316616980080858e-20,
+ "earth_field_moon_acc_norm": 4.8465533243700684e-11,
+ "moon_field_wiring_earth_absdiff": 2.461316393293888e-20,
+ "moon_field_earth_acc_norm": 1.3962313424614498e-14,
+ "earth_field_reaction_absdiff": 1.7048926271367929e-19
+}

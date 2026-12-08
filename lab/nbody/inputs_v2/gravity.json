@@ -1,0 +1,283 @@
+{
+  "description": "Low-degree gravity coefficients for Earth and Moon. All .cof RECOEF values as distributed by GMAT are FULLY NORMALIZED (Cbar,Sbar). Unnormalized values are computed with IERS Conventions 2010 eq.(6.3): Cnm = Nnm*Cbar_nm, Nnm = sqrt((n-m)! (2n+1)(2-delta_0m)/(n+m)!). J2 = -C20(unnormalized).",
+  "normalization": {
+    "as_distributed": "fully normalized (4pi / Kaula fully-normalized convention as used by EGM96 and GRGM900C .cof files)",
+    "conversion_formula": "Cnm_unnorm = Nnm * Cbar_nm ; Snm_unnorm = Nnm * Sbar_nm ; Nnm = sqrt( ((n-m)!/(n+m)!) * (2n+1) * (2-delta_{0m}) )",
+    "check_values": {
+      "N20": 2.23606797749979,
+      "N22": 0.6454972243679028,
+      "earth_J2_from_EGM96": 0.0010826266835531513,
+      "moon_J2_from_GRGM900C": 0.00020322865242890958
+    }
+  },
+  "earth": {
+    "adopted_file_set": {
+      "model": "EGM96 (360x360, epoch 1986 tide system as in file header) as distributed in nasa/GMAT application/data/gravity/earth/EGM96.cof",
+      "GM_km3_s2": 398600.4415,
+      "ae_km": 6378.1363,
+      "coefficients_to_degree_4": [
+        {
+          "n": 2,
+          "m": 0,
+          "Cbar_normalized": -0.000484165371736,
+          "Sbar_normalized": 0.0,
+          "C_unnormalized": -0.0010826266835531513,
+          "S_unnormalized": 0.0,
+          "norm_factor_Nnm": 2.23606797749979
+        },
+        {
+          "n": 2,
+          "m": 1,
+          "Cbar_normalized": -1.86987635955e-10,
+          "Sbar_normalized": 1.19528012031e-09,
+          "C_unnormalized": -2.414000000001367e-10,
+          "S_unnormalized": 1.5431000000044758e-09,
+          "norm_factor_Nnm": 1.2909944487358056
+        },
+        {
+          "n": 2,
+          "m": 2,
+          "Cbar_normalized": 2.43914352398e-06,
+          "Sbar_normalized": -1.40016683654e-06,
+          "C_unnormalized": 1.574460374564035e-06,
+          "S_unnormalized": -9.03803806638557e-07,
+          "norm_factor_Nnm": 0.6454972243679028
+        },
+        {
+          "n": 3,
+          "m": 0,
+          "Cbar_normalized": 9.57254173792e-07,
+          "Sbar_normalized": 0.0,
+          "C_unnormalized": 2.5326564853322355e-06,
+          "S_unnormalized": 0.0,
+          "norm_factor_Nnm": 2.6457513110645907
+        },
+        {
+          "n": 3,
+          "m": 1,
+          "Cbar_normalized": 2.02998882184e-06,
+          "Sbar_normalized": 2.48513158716e-07,
+          "C_unnormalized": 2.1926385291685853e-06,
+          "S_unnormalized": 2.6842489029677887e-07,
+          "norm_factor_Nnm": 1.0801234497346435
+        },
+        {
+          "n": 3,
+          "m": 2,
+          "Cbar_normalized": 9.04627768605e-07,
+          "Sbar_normalized": -6.19025944205e-07,
+          "C_unnormalized": 3.0898920688051086e-07,
+          "S_unnormalized": -2.1143761243734292e-07,
+          "norm_factor_Nnm": 0.3415650255319866
+        },
+        {
+          "n": 3,
+          "m": 3,
+          "Cbar_normalized": 7.21072657057e-07,
+          "Sbar_normalized": 1.41435626958e-06,
+          "C_unnormalized": 1.0054877806438434e-07,
+          "S_unnormalized": 1.972225590059065e-07,
+          "norm_factor_Nnm": 0.13944333775567927
+        },
+        {
+          "n": 4,
+          "m": 0,
+          "Cbar_normalized": 5.39873863789e-07,
+          "Sbar_normalized": 0.0,
+          "C_unnormalized": 1.619621591367e-06,
+          "S_unnormalized": 0.0,
+          "norm_factor_Nnm": 3.0
+        },
+        {
+          "n": 4,
+          "m": 1,
+          "Cbar_normalized": -5.36321616971e-07,
+          "Sbar_normalized": -4.73440265853e-07,
+          "C_unnormalized": -5.087993604038327e-07,
+          "S_unnormalized": -4.491448728393361e-07,
+          "norm_factor_Nnm": 0.9486832980505138
+        },
+        {
+          "n": 4,
+          "m": 2,
+          "Cbar_normalized": 3.50694105785e-07,
+          "Sbar_normalized": 6.6267157254e-07,
+          "C_unnormalized": 7.841758598437623e-08,
+          "S_unnormalized": 1.4817786829561232e-07,
+          "norm_factor_Nnm": 0.22360679774997896
+        },
+        {
+          "n": 4,
+          "m": 3,
+          "Cbar_normalized": 9.90771803829e-07,
+          "Sbar_normalized": -2.00928369177e-07,
+          "C_unnormalized": 5.9209940262913216e-08,
+          "S_unnormalized": -1.2007766763362668e-08,
+          "norm_factor_Nnm": 0.05976143046671968
+        },
+        {
+          "n": 4,
+          "m": 4,
+          "Cbar_normalized": -1.88560802735e-07,
+          "Sbar_normalized": 3.08853169333e-07,
+          "C_unnormalized": -3.984074117662744e-09,
+          "S_unnormalized": 6.525714253704298e-09,
+          "norm_factor_Nnm": 0.021128856368212913
+        }
+      ],
+      "J2_unnormalized": 0.0010826266835531513,
+      "J3_unnormalized": 2.5326564853322355e-06,
+      "note_J_sign": "J_n = -C_n0(unnormalized). So J2 above is -C20; the C30/C40 entries in coefficients_to_degree_4 are the raw C values, J3=-C30, J4=-C40.",
+      "rights": "PRODUCT_OK: nasa/GMAT repository is Apache-2.0 (License.txt at repo root, retrieved). EGM96 itself is a U.S. Government (NGA/NASA) model. GMAT file redistribution under Apache-2.0 terms."
+    },
+    "iers_conventional_egm2008_crosscheck": {
+      "source": "IERS Conventions 2010 (Petit & Luzum, TN36) Ch.6, Table 6.2 and eq.(6.5) text; PDF retrieved from iers.org",
+      "GM_km3_s2_TDB_compatible": 398600.4356,
+      "GM_km3_s2_TT_compatible": 398600.4415,
+      "GM_km3_s2_TCG_compatible": 398600.4418,
+      "ae_km": 6378.1363,
+      "Cbar20_zero_tide": -0.00048416948,
+      "Cbar30": 9.571612e-07,
+      "Cbar40": 5.399659e-07,
+      "Cbar22": 2.4393836e-06,
+      "Sbar22": -1.4002737e-06,
+      "rates_per_year": {
+        "Cbar20": 1.16e-11,
+        "Cbar30": 4.9e-12,
+        "Cbar40": 4.7e-12
+      },
+      "J2_unnormalized_from_Cbar20": 0.0010826358699107248,
+      "rights": "PRODUCT_OK for the published conventional values (IERS public document; values are conventional constants). Prefer this set's GM/ae pairing (TDB: 398600.4356) when mixing with DE440-based integration, and do not mix GM/ae across models silently."
+    },
+    "recommendation": "For the n-body integrator (TDB, DE440 initial conditions), use the IERS conventional low-degree set with GM_TDB=398600.4356 km3/s2 and ae=6378.1363 km; EGM96 file set is retained as an independent file-derived cross-check. The two J2 values differ at ~1e-7 relative level (tide system / epoch differences), negligible vs the current point-mass error but must be recorded."
+  },
+  "moon": {
+    "model": "GRAIL GRGM900C (GSFC, from gggrx_0900c_sha.tab; 900x900 truncated to 360x360 in GMAT file)",
+    "file": "nasa/GMAT application/data/gravity/luna/grgm900c.cof (Apache-2.0 repository)",
+    "GM_km3_s2": 4902.799967088639,
+    "ae_km": 1738.0,
+    "coefficients_to_degree_4": [
+      {
+        "n": 2,
+        "m": 0,
+        "Cbar_normalized": -9.08866163613439e-05,
+        "Sbar_normalized": 0.0,
+        "C_unnormalized": -0.00020322865242890958,
+        "S_unnormalized": 0.0,
+        "norm_factor_Nnm": 2.23606797749979
+      },
+      {
+        "n": 2,
+        "m": 1,
+        "Cbar_normalized": -1.94959323612596e-10,
+        "Sbar_normalized": 1.07333253873312e-09,
+        "C_unnormalized": -2.516914045131489e-10,
+        "S_unnormalized": 1.3856663491519669e-09,
+        "norm_factor_Nnm": 1.2909944487358056
+      },
+      {
+        "n": 2,
+        "m": 2,
+        "Cbar_normalized": 3.46733340854267e-05,
+        "Sbar_normalized": 1.09084628698355e-10,
+        "C_unnormalized": 2.2381540911723932e-05,
+        "S_unnormalized": 7.041382504599142e-11,
+        "norm_factor_Nnm": 0.6454972243679028
+      },
+      {
+        "n": 3,
+        "m": 0,
+        "Cbar_normalized": -3.19735296100717e-06,
+        "Sbar_normalized": 0.0,
+        "C_unnormalized": -8.459400788520972e-06,
+        "S_unnormalized": 0.0,
+        "norm_factor_Nnm": 2.6457513110645907
+      },
+      {
+        "n": 3,
+        "m": 1,
+        "Cbar_normalized": 2.6368016319046e-05,
+        "Sbar_normalized": 5.45455126619689e-06,
+        "C_unnormalized": 2.8480712749187343e-05,
+        "S_unnormalized": 5.8915887303990525e-06,
+        "norm_factor_Nnm": 1.0801234497346435
+      },
+      {
+        "n": 3,
+        "m": 2,
+        "Cbar_normalized": 1.41715524336789e-05,
+        "Sbar_normalized": 4.87800381791731e-06,
+        "C_unnormalized": 4.8405066688374205e-06,
+        "S_unnormalized": 1.6661554986120541e-06,
+        "norm_factor_Nnm": 0.3415650255319866
+      },
+      {
+        "n": 3,
+        "m": 3,
+        "Cbar_normalized": 1.22753848162928e-05,
+        "Sbar_normalized": -1.7741560963106e-06,
+        "C_unnormalized": 1.7117206310192537e-06,
+        "S_unnormalized": -2.4739424776913646e-07,
+        "norm_factor_Nnm": 0.13944333775567927
+      },
+      {
+        "n": 4,
+        "m": 0,
+        "Cbar_normalized": 3.23478956066615e-06,
+        "Sbar_normalized": 0.0,
+        "C_unnormalized": 9.704368681998451e-06,
+        "S_unnormalized": 0.0,
+        "norm_factor_Nnm": 3.0
+      },
+      {
+        "n": 4,
+        "m": 1,
+        "Cbar_normalized": -6.01346532706424e-06,
+        "Sbar_normalized": 1.66433293012176e-06,
+        "C_unnormalized": -5.704874119191715e-06,
+        "S_unnormalized": 1.5789248532019865e-06,
+        "norm_factor_Nnm": 0.9486832980505138
+      },
+      {
+        "n": 4,
+        "m": 2,
+        "Cbar_normalized": -7.11618010049359e-06,
+        "Sbar_normalized": -6.77701923819909e-06,
+        "C_unnormalized": -1.5912262444834951e-06,
+        "S_unnormalized": -1.5153875701437006e-06,
+        "norm_factor_Nnm": 0.22360679774997896
+      },
+      {
+        "n": 4,
+        "m": 3,
+        "Cbar_normalized": -1.34993526857577e-06,
+        "Sbar_normalized": -1.34449905000993e-05,
+        "C_unnormalized": -8.067406268756344e-08,
+        "S_unnormalized": -8.034918648973909e-07,
+        "norm_factor_Nnm": 0.05976143046671968
+      },
+      {
+        "n": 4,
+        "m": 4,
+        "Cbar_normalized": -6.00698631172903e-06,
+        "Sbar_normalized": 3.92655412525664e-06,
+        "C_unnormalized": -1.269207509863437e-07,
+        "S_unnormalized": 8.296359813456144e-08,
+        "norm_factor_Nnm": 0.021128856368212913
+      }
+    ],
+    "J2_unnormalized": 0.00020322865242890958,
+    "note_J_sign": "J2 = -C20(unnormalized) = 2.032e-4 approx, consistent with published lunar J2 (EPM2021: (2.0321+/-0.0005)e-4).",
+    "tide_file_note": "grgm900c.tide in GMAT gives lunar k2 = 0.024116 for degrees/orders (2,0),(2,1),(2,2) - see tides.json.",
+    "rights": "PRODUCT_OK: GMAT repository Apache-2.0; underlying GRAIL model is NASA/GSFC U.S. Government work via PDS."
+  },
+  "ssapy_data_grgm1200a_assessment": {
+    "repository": "LLNL/SSAPy-Data (GitHub), packaged as llnl-ssapy-data",
+    "repo_license_file": "LICENSE at repo root = MIT License, Copyright (c) 2018 Lawrence Livermore National Security, LLC (retrieved via raw.githubusercontent.com/LLNL/SSAPy-Data/main/LICENSE)",
+    "file_level_record": "src/ssapy_data/data/sources.json entry id='ssapy_grail_grgm1200a': title 'GRAIL GRGM1200A lunar gravity field', source_title 'NASA PDS GRAIL-L-LGRS-5-RDR-V1.0, product GGGRX_1200A_SHA.TAB (GSFC)', source_url https://pgda.gsfc.nasa.gov/products/50, license 'U.S. Government work (NASA); no copyright restrictions', packaged_files ['ssapy/gggrx_1200a_sha.tab','ssapy/gggrx_1200a_sha.lbl'], transformation 'none'. manifest.json lists gggrx_1200a_sha.tab (88,059,844 bytes, sha256 fa04c3dce9376948ad243f3df74144e2602f12d183ea4d179604ed0a79da7ded) and .lbl (10,637 bytes).",
+    "verdict": "PRODUCT_OK (rights only) - NOT ADOPTED in this collection",
+    "verdict_basis": "(1) Repository license is MIT, which permits commercial use and redistribution of the package. (2) The file-level sources.json record - the authoritative per-file rights statement in that repo - states the GRGM1200A data itself is U.S. Government work (NASA) with no copyright restrictions, sourced from NASA PDS. (3) No per-file restriction, non-commercial clause, or conflicting license was found for this entry (contrast: the same sources.json explicitly flags e.g. earth/moon textures as 'not recorded; confirm before redistributing', showing the repo does mark unresolved files - GRGM1200A is not so marked).",
+    "caveats": "Verdict is about rights, not fitness: GRGM1200A coefficients were NOT downloaded or adopted here (88 MB .tab; task instruction was assessment only). This project uses GRGM900C via GMAT instead. If GRGM1200A is ever adopted, download it directly from NASA PDS (pgda.gsfc.nasa.gov/products/50) rather than via the SSAPy-Data repackaging, and re-verify the PDS label at that time.",
+    "retrieved_utc": "2026-12-06"
+  }
+}

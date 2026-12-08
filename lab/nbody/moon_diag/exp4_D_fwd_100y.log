@@ -1,0 +1,15 @@
+  Dfwd: resuming from checkpoint t=4733d (resume #1)
+  Dfwd t=7067d steps=60000 moon_max=1.15 elapsed=227s
+  Dfwd t=9446d steps=80000 moon_max=1.15 elapsed=408s
+  Dfwd t=11815d steps=100000 moon_max=2.41 elapsed=615s
+  Dfwd t=14172d steps=120000 moon_max=4.55 elapsed=813s
+  Dfwd t=16540d steps=140000 moon_max=7.77 elapsed=1058s
+  Dfwd t=18894d steps=160000 moon_max=11.80 elapsed=1285s
+  Dfwd t=21238d steps=180000 moon_max=16.22 elapsed=1503s
+  Dfwd t=23607d steps=200000 moon_max=21.10 elapsed=1651s
+  Dfwd t=25970d steps=220000 moon_max=27.48 elapsed=1803s
+  Dfwd t=28318d steps=240000 moon_max=33.66 elapsed=2043s
+  Dfwd t=30669d steps=260000 moon_max=41.19 elapsed=2238s
+  Dfwd t=33008d steps=280000 moon_max=48.50 elapsed=2433s
+  Dfwd t=35365d steps=300000 moon_max=55.90 elapsed=2587s
+  Dfwd moon max = 60.406 arcsec steps=309767 nfev=540170 resumes=1 seconds=2672

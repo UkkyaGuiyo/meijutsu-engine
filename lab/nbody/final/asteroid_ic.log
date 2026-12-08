@@ -1,0 +1,10 @@
+adopted 24, excluded 6: ['Astraea', 'Victoria', 'Egeria', 'Irene', 'Eugenia', 'Doris']
+  element round-trip check OK (a recovered to <1e-9 rel)
+back-propagating 9655.5 d ...
+  back-prop done nfev=102686 in 88s
+{
+ "sigma_pos_km_max": 205.06553053092125,
+ "closure_ast_max_km": 0.0003527982061319351,
+ "main_dev_max_km": 77.83770446421357
+}
+EXIT=0

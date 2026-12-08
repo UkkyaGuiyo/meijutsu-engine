@@ -1,0 +1,3 @@
+  Dbwd t=2349d steps=20000 moon_max=0.60 elapsed=225s
+  Dbwd t=4689d steps=40000 moon_max=0.90 elapsed=443s
+  Dbwd t=7059d steps=60000 moon_max=0.90 elapsed=622s

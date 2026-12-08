@@ -1,0 +1,13 @@
+loading samples from cache ...
+  sun                  segments=  6849  interp max = 0.00001 km  (0.00000 arcsec)
+  mercury              segments= 27394  interp max = 0.00163 km  (0.00000 arcsec)
+  venus                segments= 13697  interp max = 0.00000 km  (0.00000 arcsec)
+  earth                segments= 13697  interp max = 0.00690 km  (0.00001 arcsec)
+  mars_barycenter      segments=  6849  interp max = 0.00000 km  (0.00000 arcsec)
+  jupiter_barycenter   segments=  3425  interp max = 0.00000 km  (0.00000 arcsec)
+  saturn_barycenter    segments=  2283  interp max = 0.00000 km  (0.00000 arcsec)
+  uranus_barycenter    segments=  1713  interp max = 0.00000 km  (0.00000 arcsec)
+  neptune_barycenter   segments=  1142  interp max = 0.00001 km  (0.00000 arcsec)
+  pluto_barycenter     segments=  1713  interp max = 0.00001 km  (0.00000 arcsec)
+wrote /home/hatch/workspace/meijutsu-engine/src/meijutsu_engine/astronomy/ephemeris/data/planets_v1.zip (26.1 MB) in 37s
+wrote lab/nbody/generation_product.json

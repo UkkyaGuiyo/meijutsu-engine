@@ -1,0 +1,77 @@
+{
+ "meta": {
+  "format_version": 1,
+  "model_id": "nbody-cheb/2.0",
+  "range_start_jd_tdb": 2378497.0,
+  "range_end_jd_tdb": 2597649.0,
+  "epoch_jd_tdb": 2451545.0,
+  "bodies": [
+   "sun",
+   "mercury",
+   "venus",
+   "earth",
+   "mars_barycenter",
+   "jupiter_barycenter",
+   "saturn_barycenter",
+   "uranus_barycenter",
+   "neptune_barycenter",
+   "pluto_barycenter"
+  ],
+  "segment_days": {
+   "sun": 32.0,
+   "mercury": 8.0,
+   "venus": 16.0,
+   "earth": 16.0,
+   "mars_barycenter": 32.0,
+   "jupiter_barycenter": 64.0,
+   "saturn_barycenter": 96.0,
+   "uranus_barycenter": 128.0,
+   "neptune_barycenter": 192.0,
+   "pluto_barycenter": 128.0
+  },
+  "degree": 13,
+  "integrator": {
+   "method": "DOP853",
+   "rtol": 1e-13,
+   "atol": 1e-14,
+   "note": "no-restart continuous integration per direction"
+  },
+  "initial_conditions": "JPL DE440 (de440.bsp), JD 2451545.0 TDB; asteroid J2000 states derived in lab/nbody/final/asteroid_ic.py",
+  "gm_source": "NAIF gm_de440.tpc (DE440 values); asteroid GM from lab/nbody/inputs_v2/asteroids.json",
+  "physics": "EIH 1PN + Earth/Moon harmonic fields (deg 4) + tides (tau_E = 641.6 s calibrated) + 24 asteroids as point masses",
+  "interpolation_max_km": {
+   "sun": 0.0006027234807188377,
+   "mercury": 2.5374240687524594,
+   "venus": 1.2111701856005246,
+   "earth": 1.046786255415528,
+   "mars": 0.9903700288270706,
+   "jupiter": 0.8922217549285119,
+   "saturn": 0.6749905028293067,
+   "uranus": 0.464764539769702,
+   "neptune": 0.40334062992137404,
+   "pluto": 0.3980556688224332
+  },
+  "interpolation_max_arcsec": {
+   "sun": 8.386712612083785e-07,
+   "mercury": 0.0053216195284196,
+   "venus": 0.006311248555735955,
+   "earth": 0.001443303725815714,
+   "mars": 0.0036674395856023897,
+   "jupiter": 0.0003116997284704505,
+   "saturn": 0.00010074319317120018,
+   "uranus": 3.711428430070241e-05,
+   "neptune": 1.9223240214481494e-05,
+   "pluto": 1.9138514844988245e-05
+  },
+  "energy_rel_drift": {
+   "forward_end": 1.1257627686809095e-09,
+   "backward_end": 5.275171364145271e-10
+  },
+  "moon_included": false,
+  "generated_by": "lab/nbody/final/build_product.py"
+ },
+ "file_size_bytes": 25965680,
+ "sha256": "beac30963a1f11e9c39b84a69984d67bfa23426ad00ac517151aaaf968e55ba7",
+ "file": "src/meijutsu_engine/astronomy/ephemeris/data/planets_v2.zip",
+ "seconds": 36.93035340309143
+}

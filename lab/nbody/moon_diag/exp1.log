@@ -1,0 +1,72 @@
+a_ssb_fwd: max|dlon|=11.908 rms=3.641 nfev=149894 (235.3s)
+a_ssb_bwd: max|dlon|=7.603 rms=2.967 nfev=149699 (213.0s)
+b_rel_fwd: max|dlon|=2.507 rms=1.307 nfev=194969 (270.1s)
+b_rel_bwd: max|dlon|=4.165 rms=1.988 nfev=194984 (267.4s)
+{
+ "a_ssb_fwd": {
+  "tag": "a_ssb_fwd",
+  "max": 11.907735768636485,
+  "mean": 2.35368033721848,
+  "rms": 3.6405340972844216,
+  "end": 10.188858197670925,
+  "max_dpos_km": 20.65351075423541,
+  "nfev": 149894,
+  "seconds": 235.3
+ },
+ "a_ssb_bwd": {
+  "tag": "a_ssb_bwd",
+  "max": 7.60312730892565,
+  "mean": 2.280182014316692,
+  "rms": 2.9674229142425115,
+  "end": -6.688616640030887,
+  "max_dpos_km": 13.362988525393616,
+  "nfev": 149699,
+  "seconds": 213.0
+ },
+ "b_rel_fwd": {
+  "tag": "b_rel_fwd",
+  "max": 2.5074188124335706,
+  "mean": 0.9743128083540172,
+  "rms": 1.3066053119535839,
+  "end": 2.3017420557835067,
+  "max_dpos_km": 4.918495053241425,
+  "nfev": 194969,
+  "seconds": 270.1
+ },
+ "b_rel_bwd": {
+  "tag": "b_rel_bwd",
+  "max": 4.164867727240562,
+  "mean": 1.7081496189663405,
+  "rms": 1.9875693623490824,
+  "end": 2.5317849251450752,
+  "max_dpos_km": 7.2457892838415,
+  "nfev": 194984,
+  "seconds": 267.4
+ },
+ "diff_ab_fwd": {
+  "max_abs_arcsec": 9.68336061662285,
+  "rms_arcsec": 2.5591754946071736,
+  "end_arcsec": 7.887116141887418
+ },
+ "diff_ab_bwd": {
+  "max_abs_arcsec": 11.709931891755332,
+  "rms_arcsec": 4.891876817454758,
+  "end_arcsec": -9.220401565175962
+ },
+ "oddeven_a_ssb": {
+  "max_abs_odd": 9.25056489439271,
+  "max_abs_even": 2.657170874243775,
+  "odd_end": 8.438737418850906,
+  "even_end": 1.750120778820019,
+  "odd_linear_fit_arcsec_per_yr": 0.26321252683867025,
+  "even_quad_fit_arcsec_per_yr2": 0.008918834844882841
+ },
+ "oddeven_b_rel": {
+  "max_abs_odd": 1.0231225489349072,
+  "max_abs_even": 3.2387229170922183,
+  "odd_end": -0.1150214346807843,
+  "even_end": 2.416763490464291,
+  "odd_linear_fit_arcsec_per_yr": -0.0027017678685698106,
+  "even_quad_fit_arcsec_per_yr2": 0.0006307781204433576
+ }
+}

@@ -1,0 +1,15 @@
+scale=0: ndot_total = -170.6182 (tau_calibration.json reference: -170.6182) nfev=516191 (772s)
+scale=1: ndot_total = -196.7203 ndot_tidal = -26.1022 nfev=516191 (601s)
+-> scale* = 0.9892
+scale*: ndot_total = -196.2836, ndot_tidal = -25.6654 (anchor -25.82 +/- 0.13) nfev=516191 (570s)
+{
+ "anchor_arcsec_per_cy2": -25.82,
+ "window": "2000-2100",
+ "method": "same as calibrate_tau.py (difference of quadratic fits), rhs = exp6_freq_tides",
+ "ndot_scale0": -170.6181895329747,
+ "ndot_scale1": -196.72034271437553,
+ "ndot_tidal_at_scale1": -26.102153181400837,
+ "scale_star": 0.9891904250411845,
+ "ndot_scale_star": -196.28358176055082,
+ "ndot_tidal_at_scale_star": -25.66539222757612
+}

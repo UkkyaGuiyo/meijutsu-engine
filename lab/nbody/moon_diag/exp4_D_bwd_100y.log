@@ -1,0 +1,14 @@
+  Dbwd: resuming from checkpoint t=7059d (resume #1)
+  Dbwd t=9395d steps=80000 moon_max=0.90 elapsed=187s
+  Dbwd t=11770d steps=100000 moon_max=1.61 elapsed=405s
+  Dbwd t=14131d steps=120000 moon_max=3.32 elapsed=607s
+  Dbwd t=16468d steps=140000 moon_max=5.39 elapsed=787s
+  Dbwd t=18834d steps=160000 moon_max=8.55 elapsed=990s
+  Dbwd t=21194d steps=180000 moon_max=12.37 elapsed=1174s
+  Dbwd t=23546d steps=200000 moon_max=16.86 elapsed=1376s
+  Dbwd t=25919d steps=220000 moon_max=21.48 elapsed=1524s
+  Dbwd t=28257d steps=240000 moon_max=27.31 elapsed=1714s
+  Dbwd t=30625d steps=260000 moon_max=33.21 elapsed=1918s
+  Dbwd t=32988d steps=280000 moon_max=40.70 elapsed=2129s
+  Dbwd t=35336d steps=300000 moon_max=47.66 elapsed=2306s
+  Dbwd moon max = 51.908 arcsec steps=310250 nfev=501092 resumes=1 seconds=2396

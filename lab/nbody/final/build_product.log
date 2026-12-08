@@ -1,0 +1,24 @@
+moon gate: max=3101.187 arcsec -> FAIL
+  sun      max = 0.1115 arcsec
+  mercury  max = 0.2161 arcsec
+  venus    max = 0.3658 arcsec
+  moon     max = 3100.7048 arcsec
+  mars     max = 0.2581 arcsec
+  jupiter  max = 0.0679 arcsec
+  saturn   max = 0.0160 arcsec
+  uranus   max = 0.0635 arcsec
+  neptune  max = 0.2085 arcsec
+  pluto    max = 0.2429 arcsec
+  sun                  segments=  6849 interp max = 0.00060 km (0.000001 arcsec)
+  mercury              segments= 27394 interp max = 2.53742 km (0.005322 arcsec)
+  venus                segments= 13697 interp max = 1.21117 km (0.006311 arcsec)
+  earth                segments= 13697 interp max = 1.04679 km (0.001443 arcsec)
+  mars_barycenter      segments=  6849 interp max = 0.99037 km (0.003667 arcsec)
+  jupiter_barycenter   segments=  3425 interp max = 0.89222 km (0.000312 arcsec)
+  saturn_barycenter    segments=  2283 interp max = 0.67499 km (0.000101 arcsec)
+  uranus_barycenter    segments=  1713 interp max = 0.46476 km (0.000037 arcsec)
+  neptune_barycenter   segments=  1142 interp max = 0.40334 km (0.000019 arcsec)
+  pluto_barycenter     segments=  1713 interp max = 0.39806 km (0.000019 arcsec)
+wrote /home/hatch/workspace/meijutsu-engine/src/meijutsu_engine/astronomy/ephemeris/data/planets_v2.zip (26.0 MB) sha256=beac30963a1f11e9c39b84a69984d67bfa23426ad00ac517151aaaf968e55ba7
+wrote validation_final.json / generation_final.json
+EXIT=0

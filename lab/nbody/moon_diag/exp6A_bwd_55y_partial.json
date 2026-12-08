@@ -1,0 +1,32 @@
+{
+ "experiment": "exp6_exp6A_bwd_55y",
+ "model": "base",
+ "scale": 1.0,
+ "direction": "bwd",
+ "integrator": "dop853",
+ "rtol": 3e-14,
+ "atol": 1e-15,
+ "max_step_days": null,
+ "span_days": 20000.0,
+ "steps": 31024,
+ "nfev": 465362,
+ "resumes": 0,
+ "resume_points_days": [],
+ "seconds_this_process": 1350.1570301055908,
+ "moon_6h": {
+  "epochs": 80001,
+  "max_arcsec": 6.036775222605684,
+  "mean_arcsec": 2.380185567791187,
+  "rms_arcsec": 2.782519847975549,
+  "max_abs_dlat_arcsec": 0.6914725784516018,
+  "max_pos_diff_km": 10.55641284396307,
+  "max_by_century_arcsec": {
+   "1800s": 0.0,
+   "1900s": 6.036775222605684,
+   "2000s": 0.0,
+   "2100s": 0.0,
+   "2200s": 0.0,
+   "2300s": 0.0
+  }
+ }
+}

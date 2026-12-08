@@ -1,0 +1,16 @@
+continuous: max|dlon| = 3.449
+  block to 1461: worst so far 0.895
+  block to 2922: worst so far 1.604
+  block to 4383: worst so far 1.604
+  block to 5844: worst so far 1.712
+  block to 7305: worst so far 4.249
+  block to 8766: worst so far 7.109
+  block to 10227: worst so far 9.799
+  block to 11688: worst so far 13.227
+  block to 13149: worst so far 17.232
+  block to 14610: worst so far 21.971
+  block to 16071: worst so far 28.483
+  block to 17532: worst so far 35.662
+  block to 18993: worst so far 43.754
+  block to 19000: worst so far 43.754
+blocked: max|dlon| = 43.754

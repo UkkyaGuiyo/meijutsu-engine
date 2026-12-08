@@ -1,0 +1,6 @@
+tau=0: ndot_total = -170.6182 (493s)
+tau=200.0: ndot_total = -178.7205 (359s)
+ndot_tidal(200.0s) = -8.1023 -> tau* = 637.35 s
+tau*: ndot_total = -196.2656, ndot_tidal = -25.6474 (333s)
+DE440 fit (reference): -244.3043
+wrote tau_calibration.json

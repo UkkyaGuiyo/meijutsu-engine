@@ -1,0 +1,15 @@
+[06:10:41] spawned exp6B_bwd_ctrl call_id=fc-01M97J0FEW21TR8FEREWJTEW55
+[06:10:42] spawned exp6A_bwd_55y call_id=fc-01M97J0FKJ552PHT67N5G6KAC5
+[06:10:42] spawned exp6A_bwd_55y_ctrl call_id=fc-01M97J0FR519G56J2Q34P2S81R
+Traceback (most recent call last):
+  File "/home/hatch/workspace/meijutsu-engine/lab/nbody/moon_diag/modal_work/run_via_proxy.py", line 24, in <module>
+    runpy.run_path(script, run_name="__main__")
+  File "<frozen runpy>", line 286, in run_path
+  File "<frozen runpy>", line 98, in _run_module_code
+  File "<frozen runpy>", line 88, in _run_code
+  File "spawn_collect.py", line 57, in <module>
+    main()
+  File "spawn_collect.py", line 39, in main
+    fc = modal.FunctionCall.from_id(pending[tag])
+         ^^^^^
+NameError: name 'modal' is not defined

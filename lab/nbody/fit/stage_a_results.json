@@ -1,0 +1,366 @@
+{
+ "self_check": {
+  "gm_change_effect_max_abs": 4.29053494916127e-15,
+  "inplace_vs_fresh_max_abs": 0.0,
+  "restored_exact": true,
+  "rhs_vs_planet_physics_rel": 0.0
+ },
+ "pluto_state": {
+  "label": "pluto_state",
+  "n_obs_epochs": 233,
+  "n_residuals": 699,
+  "x_start": [
+   1.0,
+   -2.0,
+   0.5,
+   2.0,
+   1.0,
+   -1.0
+  ],
+  "x_hat": [
+   1.0559657728781424e-07,
+   6.103034377608757e-08,
+   1.0731539657534307e-07,
+   6.327393943972477e-07,
+   3.8858004103563965e-07,
+   -2.505011242011964e-07
+  ],
+  "injected_physical": [
+   {
+    "name": "pluto.pos[0]",
+    "value": 1e-07
+   },
+   {
+    "name": "pluto.pos[1]",
+    "value": -2e-07
+   },
+   {
+    "name": "pluto.pos[2]",
+    "value": 5e-08
+   },
+   {
+    "name": "pluto.vel[0]",
+    "value": 2e-10
+   },
+   {
+    "name": "pluto.vel[1]",
+    "value": 1e-10
+   },
+   {
+    "name": "pluto.vel[2]",
+    "value": -1e-10
+   }
+  ],
+  "recovery_errors": [
+   {
+    "name": "pluto.pos[0]",
+    "error_physical": 1.0559657728781424e-14,
+    "error_km": 1.579702311546499e-06,
+    "error_km_per_day": null
+   },
+   {
+    "name": "pluto.pos[1]",
+    "error_physical": 6.103034377608757e-15,
+    "error_km": 9.130009476991697e-07,
+    "error_km_per_day": null
+   },
+   {
+    "name": "pluto.pos[2]",
+    "error_physical": 1.0731539657534306e-14,
+    "error_km": 1.6054154820997391e-06,
+    "error_km_per_day": null
+   },
+   {
+    "name": "pluto.vel[0]",
+    "error_physical": 6.327393943972478e-17,
+    "error_km": null,
+    "error_km_per_day": 9.465646610983577e-09
+   },
+   {
+    "name": "pluto.vel[1]",
+    "error_physical": 3.8858004103563963e-17,
+    "error_km": null,
+    "error_km_per_day": 5.8130746735450306e-09
+   },
+   {
+    "name": "pluto.vel[2]",
+    "error_physical": -2.505011242011964e-17,
+    "error_km": null,
+    "error_km_per_day": -3.747443478845521e-09
+   }
+  ],
+  "max_pos_error_km": 1.6054154820997391e-06,
+  "history": [
+   {
+    "iter": 0,
+    "cost": 2.5971103188621823e-11,
+    "rms_au": 2.725973369678267e-07,
+    "lambda": 0.001,
+    "step_inf": null
+   },
+   {
+    "iter": 1,
+    "cost": 2.591829562261827e-17,
+    "rms_au": 2.7232005712488134e-10,
+    "lambda": 0.0003,
+    "step_inf": 1.9980239542567046
+   },
+   {
+    "iter": 2,
+    "cost": 1.1677421205287063e-24,
+    "rms_au": 5.780293393726615e-14,
+    "lambda": 8.999999999999999e-05,
+    "step_inf": 0.0020251012863642366
+   }
+  ],
+  "final_rms_km": 8.647195837227782e-06,
+  "n_forward_evals": 28,
+  "seconds": 602.4246320724487
+ },
+ "pluto_ceiling": {
+  "linear_step_x": [
+   1.0000017139710922,
+   -1.999997611846971,
+   0.4999981975673062,
+   2.000000429814726,
+   0.9999991521066747,
+   -1.0000028616306587
+  ],
+  "leftover_max_km": 0.00039601946465166513,
+  "leftover_rms_km": 0.00016455707795116803,
+  "leftover_perp_max_arcsec": 1.6243153571747763e-08,
+  "leftover_perp_rms_arcsec": 5.619051782200033e-09,
+  "worst_epoch_offset_days": -2650.0,
+  "start_residual_max_km": 117.1944654745164
+ },
+ "moon_state": {
+  "label": "moon_state",
+  "n_obs_epochs": 1461,
+  "n_residuals": 4383,
+  "x_start": [
+   1.0,
+   -0.7,
+   0.4,
+   0.6,
+   1.0,
+   -0.3
+  ],
+  "x_hat": [
+   -1.1224854111565734e-05,
+   1.0552422237738903e-05,
+   5.480192248482394e-06,
+   -2.914744162678813e-05,
+   -2.4686556388405347e-05,
+   -7.065331741865424e-06
+  ],
+  "injected_physical": [
+   {
+    "name": "moon_rel.pos[0]",
+    "value": 1e-08
+   },
+   {
+    "name": "moon_rel.pos[1]",
+    "value": -7e-09
+   },
+   {
+    "name": "moon_rel.pos[2]",
+    "value": 4e-09
+   },
+   {
+    "name": "moon_rel.vel[0]",
+    "value": 6e-10
+   },
+   {
+    "name": "moon_rel.vel[1]",
+    "value": 1e-09
+   },
+   {
+    "name": "moon_rel.vel[2]",
+    "value": -3e-10
+   }
+  ],
+  "recovery_errors": [
+   {
+    "name": "moon_rel.pos[0]",
+    "error_physical": -1.1224854111565734e-13,
+    "error_km": -1.6792142740083738e-05,
+    "error_km_per_day": null
+   },
+   {
+    "name": "moon_rel.pos[1]",
+    "error_physical": 1.0552422237738904e-13,
+    "error_km": 1.578619897493069e-05,
+    "error_km_per_day": null
+   },
+   {
+    "name": "moon_rel.pos[2]",
+    "error_physical": 5.480192248482394e-14,
+    "error_km": 8.198250913996113e-06,
+    "error_km_per_day": null
+   },
+   {
+    "name": "moon_rel.vel[0]",
+    "error_physical": -2.914744162678813e-14,
+    "error_km": null,
+    "error_km_per_day": -4.360395203720049e-06
+   },
+   {
+    "name": "moon_rel.vel[1]",
+    "error_physical": -2.468655638840535e-14,
+    "error_km": null,
+    "error_km_per_day": -3.693056270620922e-06
+   },
+   {
+    "name": "moon_rel.vel[2]",
+    "error_physical": -7.0653317418654246e-15,
+    "error_km": null,
+    "error_km_per_day": -1.0569585843721896e-06
+   }
+  ],
+  "max_pos_error_km": 1.6792142740083738e-05,
+  "history": [
+   {
+    "iter": 0,
+    "cost": 9.928953798031255e-10,
+    "rms_au": 6.731021959472196e-07,
+    "lambda": 0.001,
+    "step_inf": null
+   },
+   {
+    "iter": 1,
+    "cost": 8.32357482405992e-14,
+    "rms_au": 6.162887024196451e-09,
+    "lambda": 0.0003,
+    "step_inf": 0.367501350442639
+   },
+   {
+    "iter": 2,
+    "cost": 4.669550373313106e-14,
+    "rms_au": 4.616010572837451e-09,
+    "lambda": 8.999999999999999e-05,
+    "step_inf": 0.30217913168637395
+   },
+   {
+    "iter": 3,
+    "cost": 2.7245666426535358e-14,
+    "rms_au": 3.5259648625548456e-09,
+    "lambda": 2.6999999999999996e-05,
+    "step_inf": 0.35168375334413304
+   },
+   {
+    "iter": 4,
+    "cost": 1.5075990641116323e-14,
+    "rms_au": 2.622842378145528e-09,
+    "lambda": 8.099999999999999e-06,
+    "step_inf": 0.24323990767408488
+   },
+   {
+    "iter": 5,
+    "cost": 4.006669697781334e-15,
+    "rms_au": 1.3521380468138207e-09,
+    "lambda": 2.4299999999999996e-06,
+    "step_inf": 0.38304733075862096
+   },
+   {
+    "iter": 6,
+    "cost": 2.390550667501212e-16,
+    "rms_au": 3.3027692993146834e-10,
+    "lambda": 7.289999999999998e-07,
+    "step_inf": 0.3320894903171638
+   },
+   {
+    "iter": 7,
+    "cost": 1.8849258229664036e-18,
+    "rms_au": 2.932759124128162e-11,
+    "lambda": 2.1869999999999994e-07,
+    "step_inf": 0.0992728721689542
+   },
+   {
+    "iter": 8,
+    "cost": 2.350356806800538e-21,
+    "rms_au": 1.0356098230463173e-12,
+    "lambda": 6.560999999999998e-08,
+    "step_inf": 0.009399446180524849
+   },
+   {
+    "iter": 9,
+    "cost": 1.870547000510156e-22,
+    "rms_au": 2.9215516932258e-13,
+    "lambda": 1.9682999999999992e-08,
+    "step_inf": 0.0002486421471047142
+   }
+  ],
+  "final_rms_km": 4.3705791244655925e-05,
+  "n_forward_evals": 119,
+  "seconds": 982.3837316036224
+ },
+ "moon_ceiling": {
+  "linear_step_x": [
+   1.000524266456475,
+   -0.7005505214858107,
+   0.3997596310731892,
+   0.6014652816043755,
+   1.0012811570228108,
+   -0.29961611722032594
+  ],
+  "leftover_max_km": 0.1289774866967907,
+  "leftover_rms_km": 0.05340428866796001,
+  "leftover_perp_max_arcsec": 0.003170447864865865,
+  "leftover_perp_rms_arcsec": 0.0010687918785355285,
+  "worst_epoch_offset_days": -728.0,
+  "start_residual_max_km": 316.6946556114327
+ },
+ "ring_scale": {
+  "label": "ring_scale",
+  "n_obs_epochs": 325,
+  "n_residuals": 1950,
+  "x_start": [
+   30.0
+  ],
+  "x_hat": [
+   3.9260888221086254e-05
+  ],
+  "injected_physical": [
+   {
+    "name": "ring_scale",
+    "value": 0.3
+   }
+  ],
+  "recovery_errors": [
+   {
+    "name": "ring_scale",
+    "error_physical": 3.9260888221086254e-07,
+    "error_km": null,
+    "error_km_per_day": null
+   }
+  ],
+  "max_pos_error_km": null,
+  "history": [
+   {
+    "iter": 0,
+    "cost": 4.219223151832905e-12,
+    "rms_au": 6.578304007002308e-08,
+    "lambda": 0.001,
+    "step_inf": null
+   },
+   {
+    "iter": 1,
+    "cost": 4.282462843291613e-18,
+    "rms_au": 6.627419997905062e-11,
+    "lambda": 0.0003,
+    "step_inf": 29.969746098238314
+   },
+   {
+    "iter": 2,
+    "cost": 2.505996147822183e-23,
+    "rms_au": 1.6032006921483048e-13,
+    "lambda": 8.999999999999999e-05,
+    "step_inf": 0.030214640873464767
+   }
+  ],
+  "final_rms_km": 2.398354098501526e-05,
+  "n_forward_evals": 8,
+  "seconds": 1079.7715463638306,
+  "recovered_scale": 1.0000003926088823
+ }
+}

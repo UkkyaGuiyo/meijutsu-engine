@@ -1,0 +1,73 @@
+{
+ "meta": {
+  "format_version": 1,
+  "model_id": "nbody-cheb/1.0",
+  "range_start_jd_tdb": 2378497.0,
+  "range_end_jd_tdb": 2597649.0,
+  "epoch_jd_tdb": 2451545.0,
+  "bodies": [
+   "sun",
+   "mercury",
+   "venus",
+   "earth",
+   "mars_barycenter",
+   "jupiter_barycenter",
+   "saturn_barycenter",
+   "uranus_barycenter",
+   "neptune_barycenter",
+   "pluto_barycenter"
+  ],
+  "segment_days": {
+   "sun": 32.0,
+   "mercury": 8.0,
+   "venus": 16.0,
+   "earth": 16.0,
+   "mars_barycenter": 32.0,
+   "jupiter_barycenter": 64.0,
+   "saturn_barycenter": 96.0,
+   "uranus_barycenter": 128.0,
+   "neptune_barycenter": 192.0,
+   "pluto_barycenter": 128.0
+  },
+  "degree": 13,
+  "integrator": {
+   "method": "DOP853",
+   "rtol": 1e-12,
+   "atol": 1e-13
+  },
+  "initial_conditions": "JPL DE440 (de440.bsp), JD 2451545.0 TDB",
+  "gm_source": "NAIF gm_de440.tpc (DE440 values)",
+  "interpolation_max_km": {
+   "sun": 5.613715600415214e-06,
+   "mercury": 0.0016267467065958863,
+   "venus": 1.9027656291885806e-07,
+   "earth": 0.006897979305129227,
+   "mars": 3.347590516400543e-07,
+   "jupiter": 8.082142266608708e-07,
+   "saturn": 1.6082162319311688e-06,
+   "uranus": 4.252638106799071e-06,
+   "neptune": 5.316859697731736e-06,
+   "pluto": 7.383533925209575e-06
+  },
+  "interpolation_max_arcsec": {
+   "sun": 7.863711153795442e-09,
+   "mercury": 3.2251909522058924e-06,
+   "venus": 7.819672719769694e-10,
+   "earth": 9.510899842433121e-06,
+   "mars": 8.798420805768901e-10,
+   "jupiter": 2.7135479141870293e-10,
+   "saturn": 2.548078565318917e-10,
+   "uranus": 3.2016655145562475e-10,
+   "neptune": 2.5351503947420476e-10,
+   "pluto": 2.1969905502323636e-10
+  },
+  "energy_rel_drift": {
+   "forward_end": 1.1216101944057544e-09,
+   "backward_end": 5.229994908786178e-10
+  },
+  "moon_included": false,
+  "generated_by": "lab/nbody/generate_product.py"
+ },
+ "file_size_bytes": 26066754,
+ "file": "src/meijutsu_engine/astronomy/ephemeris/data/planets_v1.zip"
+}

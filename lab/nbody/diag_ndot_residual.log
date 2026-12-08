@@ -1,0 +1,3 @@
+max|dlon| 200yr = 201.12 arcsec
+delta_ndot (model - DE440, from dlon fit) = 149.02 arcsec/cy^2
+ndot model = -6.57, ndot DE440 = -155.61

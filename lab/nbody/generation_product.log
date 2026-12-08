@@ -1,0 +1,169 @@
+integrating forward (2000 -> 2400) ...
+  fwd block 1/101 JD 2453006.0 nfev=15800
+  fwd block 2/101 JD 2454467.0 nfev=15854
+  fwd block 3/101 JD 2455928.0 nfev=15638
+  fwd block 4/101 JD 2457389.0 nfev=15845
+  fwd block 5/101 JD 2458850.0 nfev=15602
+  fwd block 6/101 JD 2460311.0 nfev=15662
+  fwd block 7/101 JD 2461772.0 nfev=15872
+  fwd block 8/101 JD 2463233.0 nfev=15569
+  fwd block 9/101 JD 2464694.0 nfev=15812
+  fwd block 10/101 JD 2466155.0 nfev=15659
+  fwd block 11/101 JD 2467616.0 nfev=15797
+  fwd block 12/101 JD 2469077.0 nfev=15857
+  fwd block 13/101 JD 2470538.0 nfev=15554
+  fwd block 14/101 JD 2471999.0 nfev=15827
+  fwd block 15/101 JD 2473460.0 nfev=15689
+  fwd block 16/101 JD 2474921.0 nfev=15698
+  fwd block 17/101 JD 2476382.0 nfev=15845
+  fwd block 18/101 JD 2477843.0 nfev=15512
+  fwd block 19/101 JD 2479304.0 nfev=15734
+  fwd block 20/101 JD 2480765.0 nfev=15806
+  fwd block 21/101 JD 2482226.0 nfev=15704
+  fwd block 22/101 JD 2483687.0 nfev=15866
+  fwd block 23/101 JD 2485148.0 nfev=15584
+  fwd block 24/101 JD 2486609.0 nfev=15731
+  fwd block 25/101 JD 2488070.0 nfev=15794
+  fwd block 26/101 JD 2489531.0 nfev=15611
+  fwd block 27/101 JD 2490992.0 nfev=15812
+  fwd block 28/101 JD 2492453.0 nfev=15578
+  fwd block 29/101 JD 2493914.0 nfev=15686
+  fwd block 30/101 JD 2495375.0 nfev=15971
+  fwd block 31/101 JD 2496836.0 nfev=15647
+  fwd block 32/101 JD 2498297.0 nfev=15830
+  fwd block 33/101 JD 2499758.0 nfev=15632
+  fwd block 34/101 JD 2501219.0 nfev=15704
+  fwd block 35/101 JD 2502680.0 nfev=15872
+  fwd block 36/101 JD 2504141.0 nfev=15566
+  fwd block 37/101 JD 2505602.0 nfev=15758
+  fwd block 38/101 JD 2507063.0 nfev=15638
+  fwd block 39/101 JD 2508524.0 nfev=15671
+  fwd block 40/101 JD 2509985.0 nfev=15857
+  fwd block 41/101 JD 2511446.0 nfev=15488
+  fwd block 42/101 JD 2512907.0 nfev=15764
+  fwd block 43/101 JD 2514368.0 nfev=15743
+  fwd block 44/101 JD 2515829.0 nfev=15704
+  fwd block 45/101 JD 2517290.0 nfev=15896
+  fwd block 46/101 JD 2518751.0 nfev=15572
+  fwd block 47/101 JD 2520212.0 nfev=15776
+  fwd block 48/101 JD 2521673.0 nfev=15740
+  fwd block 49/101 JD 2523134.0 nfev=15707
+  fwd block 50/101 JD 2524595.0 nfev=15839
+  fwd block 51/101 JD 2526056.0 nfev=15527
+  fwd block 52/101 JD 2527517.0 nfev=15818
+  fwd block 53/101 JD 2528978.0 nfev=15845
+  fwd block 54/101 JD 2530439.0 nfev=15668
+  fwd block 55/101 JD 2531900.0 nfev=15860
+  fwd block 56/101 JD 2533361.0 nfev=15659
+  fwd block 57/101 JD 2534822.0 nfev=15746
+  fwd block 58/101 JD 2536283.0 nfev=15845
+  fwd block 59/101 JD 2537744.0 nfev=15620
+  fwd block 60/101 JD 2539205.0 nfev=15782
+  fwd block 61/101 JD 2540666.0 nfev=15659
+  fwd block 62/101 JD 2542127.0 nfev=15722
+  fwd block 63/101 JD 2543588.0 nfev=15872
+  fwd block 64/101 JD 2545049.0 nfev=15539
+  fwd block 65/101 JD 2546510.0 nfev=15779
+  fwd block 66/101 JD 2547971.0 nfev=15698
+  fwd block 67/101 JD 2549432.0 nfev=15659
+  fwd block 68/101 JD 2550893.0 nfev=15884
+  fwd block 69/101 JD 2552354.0 nfev=15590
+  fwd block 70/101 JD 2553815.0 nfev=15668
+  fwd block 71/101 JD 2555276.0 nfev=15770
+  fwd block 72/101 JD 2556737.0 nfev=15704
+  fwd block 73/101 JD 2558198.0 nfev=15884
+  fwd block 74/101 JD 2559659.0 nfev=15551
+  fwd block 75/101 JD 2561120.0 nfev=15743
+  fwd block 76/101 JD 2562581.0 nfev=15863
+  fwd block 77/101 JD 2564042.0 nfev=15641
+  fwd block 78/101 JD 2565503.0 nfev=15899
+  fwd block 79/101 JD 2566964.0 nfev=15608
+  fwd block 80/101 JD 2568425.0 nfev=15701
+  fwd block 81/101 JD 2569886.0 nfev=15887
+  fwd block 82/101 JD 2571347.0 nfev=15584
+  fwd block 83/101 JD 2572808.0 nfev=15785
+  fwd block 84/101 JD 2574269.0 nfev=15593
+  fwd block 85/101 JD 2575730.0 nfev=15779
+  fwd block 86/101 JD 2577191.0 nfev=15896
+  fwd block 87/101 JD 2578652.0 nfev=15617
+  fwd block 88/101 JD 2580113.0 nfev=15827
+  fwd block 89/101 JD 2581574.0 nfev=15650
+  fwd block 90/101 JD 2583035.0 nfev=15722
+  fwd block 91/101 JD 2584496.0 nfev=15848
+  fwd block 92/101 JD 2585957.0 nfev=15542
+  fwd block 93/101 JD 2587418.0 nfev=15815
+  fwd block 94/101 JD 2588879.0 nfev=15707
+  fwd block 95/101 JD 2590340.0 nfev=15707
+  fwd block 96/101 JD 2591801.0 nfev=15896
+  fwd block 97/101 JD 2593262.0 nfev=15650
+  fwd block 98/101 JD 2594723.0 nfev=15737
+  fwd block 99/101 JD 2596184.0 nfev=15791
+  fwd block 100/101 JD 2597645.0 nfev=15653
+  fwd block 101/101 JD 2597649.0 nfev=74
+integrating backward (2000 -> 1800) ...
+  bwd block 1/50 JD 2450084.0 nfev=15590
+  bwd block 2/50 JD 2448623.0 nfev=15890
+  bwd block 3/50 JD 2447162.0 nfev=15734
+  bwd block 4/50 JD 2445701.0 nfev=15764
+  bwd block 5/50 JD 2444240.0 nfev=15821
+  bwd block 6/50 JD 2442779.0 nfev=15587
+  bwd block 7/50 JD 2441318.0 nfev=15869
+  bwd block 8/50 JD 2439857.0 nfev=15785
+  bwd block 9/50 JD 2438396.0 nfev=15728
+  bwd block 10/50 JD 2436935.0 nfev=15821
+  bwd block 11/50 JD 2435474.0 nfev=15587
+  bwd block 12/50 JD 2434013.0 nfev=15923
+  bwd block 13/50 JD 2432552.0 nfev=15791
+  bwd block 14/50 JD 2431091.0 nfev=15644
+  bwd block 15/50 JD 2429630.0 nfev=15872
+  bwd block 16/50 JD 2428169.0 nfev=15653
+  bwd block 17/50 JD 2426708.0 nfev=15875
+  bwd block 18/50 JD 2425247.0 nfev=15863
+  bwd block 19/50 JD 2423786.0 nfev=15674
+  bwd block 20/50 JD 2422325.0 nfev=15860
+  bwd block 21/50 JD 2420864.0 nfev=15677
+  bwd block 22/50 JD 2419403.0 nfev=15887
+  bwd block 23/50 JD 2417942.0 nfev=15788
+  bwd block 24/50 JD 2416481.0 nfev=15605
+  bwd block 25/50 JD 2415020.0 nfev=15890
+  bwd block 26/50 JD 2413559.0 nfev=15653
+  bwd block 27/50 JD 2412098.0 nfev=15791
+  bwd block 28/50 JD 2410637.0 nfev=15887
+  bwd block 29/50 JD 2409176.0 nfev=15641
+  bwd block 30/50 JD 2407715.0 nfev=15893
+  bwd block 31/50 JD 2406254.0 nfev=15782
+  bwd block 32/50 JD 2404793.0 nfev=15725
+  bwd block 33/50 JD 2403332.0 nfev=15851
+  bwd block 34/50 JD 2401871.0 nfev=15599
+  bwd block 35/50 JD 2400410.0 nfev=15848
+  bwd block 36/50 JD 2398949.0 nfev=15812
+  bwd block 37/50 JD 2397488.0 nfev=15782
+  bwd block 38/50 JD 2396027.0 nfev=15899
+  bwd block 39/50 JD 2394566.0 nfev=15566
+  bwd block 40/50 JD 2393105.0 nfev=15857
+  bwd block 41/50 JD 2391644.0 nfev=15830
+  bwd block 42/50 JD 2390183.0 nfev=15638
+  bwd block 43/50 JD 2388722.0 nfev=15860
+  bwd block 44/50 JD 2387261.0 nfev=15620
+  bwd block 45/50 JD 2385800.0 nfev=15851
+  bwd block 46/50 JD 2384339.0 nfev=15866
+  bwd block 47/50 JD 2382878.0 nfev=15617
+  bwd block 48/50 JD 2381417.0 nfev=15872
+  bwd block 49/50 JD 2379956.0 nfev=15650
+  bwd block 50/50 JD 2378497.0 nfev=15830
+energy drift: fwd 1.122e-09  bwd 5.230e-10
+saved sample cache
+  sun                  segments=  6849  interp max = 0.00001 km  (0.00000 arcsec)
+  mercury              segments= 27394  interp max = 0.00163 km  (0.00000 arcsec)
+  venus                segments= 13697  interp max = 0.00000 km  (0.00000 arcsec)
+/home/hatch/workspace/meijutsu-engine/lab/nbody/generate_product.py:227: RuntimeWarning: divide by zero encountered in scalar divide
+  arcsec = res_km / s["min_geo_km"][si] * 206264.80624709636
+  earth                segments= 13697  interp max = 0.00690 km  (inf arcsec)
+  mars_barycenter      segments=  6849  interp max = 0.00000 km  (0.00000 arcsec)
+  jupiter_barycenter   segments=  3425  interp max = 0.00000 km  (0.00000 arcsec)
+  saturn_barycenter    segments=  2283  interp max = 0.00000 km  (0.00000 arcsec)
+  uranus_barycenter    segments=  1713  interp max = 0.00000 km  (0.00000 arcsec)
+  neptune_barycenter   segments=  1142  interp max = 0.00001 km  (0.00000 arcsec)
+  pluto_barycenter     segments=  1713  interp max = 0.00001 km  (0.00000 arcsec)
+wrote /home/hatch/workspace/meijutsu-engine/src/meijutsu_engine/astronomy/ephemeris/data/planets_v1.zip (26.1 MB) in 247s
+wrote lab/nbody/generation_product.json

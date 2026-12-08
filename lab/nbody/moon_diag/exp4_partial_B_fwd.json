@@ -1,0 +1,30 @@
+{
+ "experiment": "exp4_convergence_separation",
+ "condition": "B",
+ "direction": "fwd",
+ "integrator": "dop853",
+ "rtol": 1e-13,
+ "atol": 1e-14,
+ "max_step_days": 0.4,
+ "span_days": 12894.5,
+ "steps": 32238,
+ "nfev": 483572,
+ "resumes": 0,
+ "seconds": 1483.0403916835785,
+ "moon_6h": {
+  "epochs": 51579,
+  "max_arcsec": 4.130537675223422,
+  "mean_arcsec": 1.5879665083523347,
+  "rms_arcsec": 1.8683666200697056,
+  "max_abs_dlat_arcsec": 0.4635051918106734,
+  "max_pos_diff_km": 7.2816885100393,
+  "max_by_century_arcsec": {
+   "1800s": 0.0,
+   "1900s": 0.0,
+   "2000s": 4.130537675223422,
+   "2100s": 0.0,
+   "2200s": 0.0,
+   "2300s": 0.0
+  }
+ }
+}

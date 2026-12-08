@@ -1,0 +1,26 @@
+  exp6A_bwd_55y_ctrl t=799d (2.2yr) steps=2000 moon_max=0.25 elapsed=103s rate=19.4st/s
+  exp6A_bwd_55y_ctrl t=1599d (4.4yr) steps=4000 moon_max=0.51 elapsed=207s rate=19.4st/s
+  exp6A_bwd_55y_ctrl t=2399d (6.6yr) steps=6000 moon_max=0.76 elapsed=285s rate=21.1st/s
+  exp6A_bwd_55y_ctrl t=3199d (8.8yr) steps=8000 moon_max=1.01 elapsed=364s rate=22.0st/s
+  exp6A_bwd_55y_ctrl t=3999d (10.9yr) steps=10000 moon_max=1.27 elapsed=457s rate=21.9st/s
+  exp6A_bwd_55y_ctrl t=4799d (13.1yr) steps=12000 moon_max=1.55 elapsed=554s rate=21.7st/s
+  exp6A_bwd_55y_ctrl t=5599d (15.3yr) steps=14000 moon_max=1.80 elapsed=634s rate=22.1st/s
+  exp6A_bwd_55y_ctrl t=6399d (17.5yr) steps=16000 moon_max=2.03 elapsed=726s rate=22.0st/s
+  exp6A_bwd_55y_ctrl t=7199d (19.7yr) steps=18000 moon_max=2.29 elapsed=812s rate=22.2st/s
+  exp6A_bwd_55y_ctrl t=7999d (21.9yr) steps=20000 moon_max=2.54 elapsed=900s rate=22.2st/s
+  exp6A_bwd_55y_ctrl t=8799d (24.1yr) steps=22000 moon_max=2.79 elapsed=987s rate=22.3st/s
+  exp6A_bwd_55y_ctrl t=9599d (26.3yr) steps=24000 moon_max=3.05 elapsed=1067s rate=22.5st/s
+  exp6A_bwd_55y_ctrl t=10399d (28.5yr) steps=26000 moon_max=3.34 elapsed=1144s rate=22.7st/s
+  exp6A_bwd_55y_ctrl t=11199d (30.7yr) steps=28000 moon_max=3.61 elapsed=1219s rate=23.0st/s
+  exp6A_bwd_55y_ctrl t=11999d (32.9yr) steps=30000 moon_max=3.85 elapsed=1311s rate=22.9st/s
+  exp6A_bwd_55y_ctrl t=12799d (35.0yr) steps=32000 moon_max=4.11 elapsed=1372s rate=23.3st/s
+  exp6A_bwd_55y_ctrl t=13599d (37.2yr) steps=34000 moon_max=4.40 elapsed=1430s rate=23.8st/s
+  exp6A_bwd_55y_ctrl t=14399d (39.4yr) steps=36000 moon_max=4.63 elapsed=1499s rate=24.0st/s
+  exp6A_bwd_55y_ctrl t=15199d (41.6yr) steps=38000 moon_max=4.83 elapsed=1563s rate=24.3st/s
+  exp6A_bwd_55y_ctrl t=15999d (43.8yr) steps=40000 moon_max=5.12 elapsed=1632s rate=24.5st/s
+  exp6A_bwd_55y_ctrl t=16799d (46.0yr) steps=42000 moon_max=5.41 elapsed=1683s rate=25.0st/s
+  exp6A_bwd_55y_ctrl t=17599d (48.2yr) steps=44000 moon_max=5.66 elapsed=1730s rate=25.4st/s
+  exp6A_bwd_55y_ctrl t=18399d (50.4yr) steps=46000 moon_max=5.88 elapsed=1780s rate=25.8st/s
+  exp6A_bwd_55y_ctrl t=19199d (52.6yr) steps=48000 moon_max=6.17 elapsed=1848s rate=26.0st/s
+  exp6A_bwd_55y_ctrl t=19999d (54.8yr) steps=50000 moon_max=6.47 elapsed=1915s rate=26.1st/s
+  exp6A_bwd_55y_ctrl DONE moon max = 6.470 arcsec steps=50002 nfev=750032 resumes=0

@@ -1,0 +1,50 @@
+  exp6 bwd base: resuming from exp4_ckpt_A_bwd.npz t=12893.66d steps=20000 (resume #1)
+  seeded from exp4_ckpt_A_bwd.npz (condition A, stopped at 20,000 steps in exp4)
+  exp6 bwd t=14181d (38.8yr) steps=22000 moon_max=4.38 elapsed=28s rate=790.0st/s
+  exp6 bwd t=15472d (42.4yr) steps=24000 moon_max=4.84 elapsed=56s rate=431.5st/s
+  exp6 bwd t=16762d (45.9yr) steps=26000 moon_max=5.21 elapsed=85s rate=307.4st/s
+  exp6 bwd t=18050d (49.4yr) steps=28000 moon_max=5.56 elapsed=113s rate=248.5st/s
+  exp6 bwd t=19340d (52.9yr) steps=30000 moon_max=5.88 elapsed=140s rate=213.8st/s
+  exp6 bwd t=20629d (56.5yr) steps=32000 moon_max=6.26 elapsed=168s rate=190.3st/s
+  exp6 bwd t=21919d (60.0yr) steps=34000 moon_max=6.63 elapsed=197s rate=172.8st/s
+  exp6 bwd t=23209d (63.5yr) steps=36000 moon_max=6.99 elapsed=224s rate=160.9st/s
+  exp6 bwd t=24498d (67.1yr) steps=38000 moon_max=7.34 elapsed=251s rate=151.2st/s
+  exp6 bwd t=25787d (70.6yr) steps=40000 moon_max=7.64 elapsed=279s rate=143.6st/s
+  exp6 bwd t=27077d (74.1yr) steps=42000 moon_max=7.91 elapsed=306s rate=137.0st/s
+  exp6 bwd t=28366d (77.7yr) steps=44000 moon_max=8.18 elapsed=335s rate=131.5st/s
+  exp6 bwd t=29656d (81.2yr) steps=46000 moon_max=8.53 elapsed=363s rate=126.9st/s
+  exp6 bwd t=30946d (84.7yr) steps=48000 moon_max=8.85 elapsed=390s rate=123.0st/s
+  exp6 bwd t=32234d (88.3yr) steps=50000 moon_max=9.11 elapsed=418s rate=119.5st/s
+  exp6 bwd t=33524d (91.8yr) steps=52000 moon_max=9.31 elapsed=446s rate=116.6st/s
+  exp6 bwd t=34814d (95.3yr) steps=54000 moon_max=9.53 elapsed=475s rate=113.6st/s
+  exp6 bwd t=36103d (98.8yr) steps=56000 moon_max=9.79 elapsed=510s rate=109.8st/s
+  exp6 bwd t=37393d (102.4yr) steps=58000 moon_max=10.06 elapsed=558s rate=104.0st/s
+  exp6 bwd t=38682d (105.9yr) steps=60000 moon_max=10.30 elapsed=622s rate=96.5st/s
+  exp6 bwd t=39970d (109.4yr) steps=62000 moon_max=10.52 elapsed=671s rate=92.3st/s
+  exp6 bwd base: resuming from exp6_ckpt_A_bwd.npz t=39970.37d steps=62000 (resume #2)
+  exp6 bwd t=41260d (113.0yr) steps=64000 moon_max=10.70 elapsed=30s rate=2158.6st/s
+  exp6 bwd t=42550d (116.5yr) steps=66000 moon_max=10.89 elapsed=73s rate=905.1st/s
+  exp6 bwd t=43839d (120.0yr) steps=68000 moon_max=11.09 elapsed=138s rate=491.4st/s
+  exp6 bwd t=45128d (123.6yr) steps=70000 moon_max=11.35 elapsed=210s rate=332.9st/s
+  exp6 bwd t=46417d (127.1yr) steps=72000 moon_max=11.56 elapsed=282s rate=255.1st/s
+  exp6 bwd t=47707d (130.6yr) steps=74000 moon_max=11.75 elapsed=355s rate=208.4st/s
+  exp6 bwd t=48997d (134.1yr) steps=76000 moon_max=11.93 elapsed=408s rate=186.2st/s
+  exp6 bwd t=50287d (137.7yr) steps=78000 moon_max=12.08 elapsed=458s rate=170.4st/s
+  exp6 bwd t=51575d (141.2yr) steps=80000 moon_max=12.34 elapsed=501s rate=159.6st/s
+  exp6 bwd t=52864d (144.7yr) steps=82000 moon_max=12.54 elapsed=548s rate=149.7st/s
+  exp6 bwd t=54155d (148.3yr) steps=84000 moon_max=12.70 elapsed=598s rate=140.4st/s
+  exp6 bwd t=55444d (151.8yr) steps=86000 moon_max=12.85 elapsed=643s rate=133.7st/s
+  exp6 bwd t=56734d (155.3yr) steps=88000 moon_max=12.97 elapsed=687s rate=128.1st/s
+  exp6 bwd t=58023d (158.9yr) steps=90000 moon_max=13.11 elapsed=734s rate=122.6st/s
+  exp6 bwd t=59311d (162.4yr) steps=92000 moon_max=13.27 elapsed=783s rate=117.4st/s
+  exp6 bwd t=60601d (165.9yr) steps=94000 moon_max=13.42 elapsed=827s rate=113.6st/s
+  exp6 bwd t=61891d (169.4yr) steps=96000 moon_max=13.55 elapsed=873s rate=110.0st/s
+  exp6 bwd t=63180d (173.0yr) steps=98000 moon_max=13.64 elapsed=915s rate=107.1st/s
+  exp6 bwd t=64470d (176.5yr) steps=100000 moon_max=13.73 elapsed=959s rate=104.3st/s
+  exp6 bwd t=65759d (180.0yr) steps=102000 moon_max=13.82 elapsed=1003s rate=101.7st/s
+  exp6 bwd t=67048d (183.6yr) steps=104000 moon_max=13.94 elapsed=1045s rate=99.5st/s
+  exp6 bwd t=68339d (187.1yr) steps=106000 moon_max=14.03 elapsed=1089s rate=97.4st/s
+  exp6 bwd t=69628d (190.6yr) steps=108000 moon_max=14.09 elapsed=1135s rate=95.2st/s
+  exp6 bwd t=70917d (194.2yr) steps=110000 moon_max=14.13 elapsed=1191s rate=92.4st/s
+  exp6 bwd t=72207d (197.7yr) steps=112000 moon_max=14.19 elapsed=1235s rate=90.7st/s
+  exp6 bwd base DONE moon max = 14.236 arcsec steps=113306 nfev=769592 resumes=2

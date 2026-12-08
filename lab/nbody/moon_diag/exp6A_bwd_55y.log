@@ -1,0 +1,16 @@
+  exp6A_bwd_55y t=1288d (3.5yr) steps=2000 moon_max=0.41 elapsed=104s rate=19.2st/s
+  exp6A_bwd_55y t=2577d (7.1yr) steps=4000 moon_max=0.82 elapsed=205s rate=19.5st/s
+  exp6A_bwd_55y t=3868d (10.6yr) steps=6000 moon_max=1.22 elapsed=285s rate=21.0st/s
+  exp6A_bwd_55y t=5157d (14.1yr) steps=8000 moon_max=1.63 elapsed=361s rate=22.1st/s
+  exp6A_bwd_55y t=6445d (17.6yr) steps=10000 moon_max=2.04 elapsed=455s rate=22.0st/s
+  exp6A_bwd_55y t=7736d (21.2yr) steps=12000 moon_max=2.44 elapsed=552s rate=21.7st/s
+  exp6A_bwd_55y t=9025d (24.7yr) steps=14000 moon_max=2.85 elapsed=635s rate=22.1st/s
+  exp6A_bwd_55y t=10315d (28.2yr) steps=16000 moon_max=3.27 elapsed=726s rate=22.0st/s
+  exp6A_bwd_55y t=11604d (31.8yr) steps=18000 moon_max=3.64 elapsed=812s rate=22.2st/s
+  exp6A_bwd_55y t=12894d (35.3yr) steps=20000 moon_max=4.01 elapsed=902s rate=22.2st/s
+  exp6A_bwd_55y t=14182d (38.8yr) steps=22000 moon_max=4.38 elapsed=989s rate=22.2st/s
+  exp6A_bwd_55y t=15473d (42.4yr) steps=24000 moon_max=4.83 elapsed=1069s rate=22.5st/s
+  exp6A_bwd_55y t=16763d (45.9yr) steps=26000 moon_max=5.18 elapsed=1144s rate=22.7st/s
+  exp6A_bwd_55y t=18051d (49.4yr) steps=28000 moon_max=5.51 elapsed=1219s rate=23.0st/s
+  exp6A_bwd_55y t=19341d (53.0yr) steps=30000 moon_max=5.80 elapsed=1311s rate=22.9st/s
+  exp6A_bwd_55y DONE moon max = 6.037 arcsec steps=31024 nfev=465362 resumes=0

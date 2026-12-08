@@ -1,0 +1,10 @@
+A rtol=1e-12: vs DE440 max=   296.48 ndot=  2146.84 nfev=337157
+B rtol=1e-13: vs DE440 max=  1131.66 ndot=    48.48 nfev=437297
+C rtol=1e-13 max_step=2d: vs DE440 max=  1131.66 ndot=    48.48 nfev=437297
+/home/hatch/workspace/meijutsu-engine/.venv/lib/python3.12/site-packages/scipy/integrate/_ivp/rk.py:668: UserWarning: At least one element of `rtol` is too small. Setting `rtol = np.maximum(rtol, 2.220446049250313e-14)`.
+  super().__init__(fun, t0, y0, t_bound, max_step, rtol, atol,
+D rtol=1e-14: vs DE440 max=  1215.08 ndot=   -96.56 nfev=533849
+sep A-B: at 50yr=287.285 at 100yr=1069.388 max=1214.928
+sep B-C: at 50yr=0.000 at 100yr=0.000 max=0.000
+sep B-D: at 50yr=19.943 at 100yr=74.077 max=84.150
+sep C-D: at 50yr=19.943 at 100yr=74.077 max=84.150

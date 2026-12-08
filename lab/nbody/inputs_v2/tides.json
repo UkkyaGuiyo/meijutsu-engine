@@ -1,0 +1,87 @@
+{
+  "description": "Tidal / Love-number parameters for a self-derived (no redistributed asset) implementation. All values are published constants/formulae from IERS Conventions 2010 and peer-reviewed LLR literature; the integrator must COMPUTE time-varying coefficients from these, not copy any third-party coefficient time series.",
+  "rights": "PRODUCT_OK: IERS Conventions 2010 is a public IERS Technical Note (TN36); Love numbers and tidal accelerations are published scientific constants with citation. No redistributable lunar time-variable gravity coefficient asset is used (none with confirmed product rights was found - see DATA_NOTES.md).",
+  "earth_solid_tide": {
+    "source": "IERS Conventions 2010, Ch.6 Sec.6.2, Table 6.3 (nominal solid Earth tide external-potential Love numbers) and Ch.7 for displacement (h2/l2 not needed for gravity)",
+    "k2_nominal_by_order_m": {
+      "m0": {
+        "elastic_complex": "0.29525 - 0.00087i",
+        "anelastic_k_plus": "0.30190",
+        "anelastic_imag_k_plus": "-0.00089"
+      },
+      "m1": {
+        "elastic_complex": "0.29470 - 0.00079i",
+        "anelastic_k_plus": "0.29830",
+        "anelastic_imag_k_plus": "-0.00144 (k^(0) part -0.00080)"
+      },
+      "m2": {
+        "elastic_complex": "0.29801 - 0.00057i",
+        "anelastic_k_plus": "0.30102",
+        "anelastic_imag_k_plus": "-0.00130 (k^(0) part -0.00057)"
+      }
+    },
+    "k3_nominal": 0.093,
+    "adopted_scalar_k2_for_simple_model": 0.29525,
+    "adopted_note": "For a first implementation a single real k2=0.29525 (elastic, m=0 nominal) plus a separate dissipation lag (below) is the IERS-consistent simplification. The full IERS model instead uses complex, order-dependent k2m plus frequency-dependent corrections: Step 1 computes Delta Cbar/Sbar_nm (n=2,3) from the tide-generating potential of Moon and Sun with nominal k; Step 2 adds frequency-dependent corrections (Tables 6.5a/b for k21 diurnal resonance, 6.6 for long-period anelasticity). Implementing Step1+Step2 verbatim from TN36 Ch.6.2 is the recommended product route.",
+    "formula_sketch": "Delta C_nm - i Delta S_nm proportional to (k_nm / (2n+1)) * (M_body/M_earth) * (ae/r_body)^(n+1) * Pbar_nm(sin phi_body) * exp(-i m lambda_body)  [IERS TN36 eq.(6.6), for the Moon and the Sun separately, summed]",
+    "frequency_dependence_summary": "Diurnal band (nm=21): strong resonance (Nearly Diurnal Free Wobble / FCN) - use TN36 resonance formula eq.(6.9)+Table 6.5 corrections, nominal k21=(0.29830-0.00144i). Long-period band: anelastic dispersion, Table 6.6. Semidiurnal: near-nominal, small corrections. Magnitude of corrections to Delta C20 is at the 1e-12..1e-11 level in normalized coefficients - small for gravity, but the IMAGINARY parts (phase lag) are what produce secular tidal dissipation and must not be dropped in the Earth-Moon angular-momentum budget."
+  },
+  "earth_tidal_dissipation": {
+    "observable_anchor": {
+      "lunar_mean_longitude_tidal_acceleration_arcsec_per_cy2": -25.82,
+      "sigma": 0.13,
+      "semimajor_axis_rate_mm_per_yr": 38.08,
+      "source": "Williams, Turyshev & Boggs 2014 (LLR 43 yr, DE430 solution): -25.82 +/- 0.13 arcsec/cy^2, da/dt +38.08 +/- 0.19 mm/yr. Earlier LLR values: -25.85 (DE421, 38 yr), -25.88 +/- 0.5 (Dickey et al. 1994, 24 yr). Adopted range for fitting: -26.0 to -25.7 arcsec/cy^2."
+    },
+    "parameterization_options": [
+      {
+        "model": "complex Love number (IERS native)",
+        "params": "Im(k2m) as in Table 6.3 above (elastic: -0.00087/-0.00079/-0.00057 for m=0/1/2)",
+        "pros": "No extra free parameter; dissipation emerges per tidal frequency; IERS-standard",
+        "cons": "Ocean tides dominate Earth's dissipation (solid tide alone under-produces -25.82); a purely solid-Earth complex-k model will NOT reproduce the LLR acceleration - an ocean-tide contribution or an effective scaling/delay is still needed at ephemeris accuracy"
+      },
+      {
+        "model": "constant time delay tau_E (RECOMMENDED for this integrator)",
+        "params": "Evaluate the Earth tidal potential (Moon-raised and Sun-raised) at retarded time t - tau_E, equivalently rotate the tidal bulge by angle delta = omega_rel * tau_E per constituent. Fit tau_E so the integrated model reproduces dn/dt = -25.82 arcsec/cy^2.",
+        "tau_E_status": "UNRESOLVED as a single published constant: JPL DE solutions do not use one tau_E - they fit 3 separate terrestrial tidal time delays (1 diurnal + 2 semidiurnal; Williams & Boggs 2016 / Park et al. 2021 Sec. on LLR solution parameters) plus a lunar tau_M, and the numerical values of those delays are not published as standalone constants in the DE440 paper. EPM ephemerides likewise implement tide delay (Pavlov et al. 2016) without a single canonical tau in the sources retrieved.",
+        "guidance": "Treat tau_E as a FIT parameter of this project, not a literature constant: scan tau_E and calibrate against the -25.82 arcsec/cy^2 anchor and the lunar eccentricity rate (de/dt total (1.9+/-0.2)e-11/yr, of which Earth tides contribute about +1.8e-11/yr and Moon tides about -0.4e-11/yr in DE430 accounting). Order-of-magnitude expectation from the M2 phase lag (Im(k)/Re(k) ~ 0.003 for solid tide; ocean-dominated effective lag is larger): effective delays of order 100-1000 s for semidiurnal constituents - this range is an ESTIMATE for the scan window, not a published value, and must be labelled as such in code."
+      },
+      {
+        "model": "constant phase lag / constant Q per constituent",
+        "params": "Equivalent to complex k with frequency-independent phase; Q_earth_effective ~ 12 is a commonly quoted ocean-dominated order of magnitude for the semidiurnal tide",
+        "status": "Background only - do not adopt a single Q without constituent decomposition; not traced to a primary LLR source in this collection."
+      }
+    ],
+    "warning": "Do not double-count: if complex k (option 1) is used for the solid tide AND tau_E (option 2) is fitted to the full -25.82, the solid-tide dissipation is counted twice. Choose one dissipation channel per tide-raising body/band, and document it."
+  },
+  "moon_tides": {
+    "k2_moon": {
+      "adopted": 0.024116,
+      "source": "GMAT grgm900c.tide (NASA/GMAT, Apache-2.0): 'k 2 0 0.024116 / k 2 1 0.024116 / k 2 2 0.024116' - the value used with the GRGM900C field",
+      "published_range": [
+        0.0227,
+        0.026
+      ],
+      "range_sources": "LLR: k2 = 0.0227 +/- 0.0025 (Williams, Boggs & Ratcliff 2004, data 1970-2003; also h2=0.039+/-0.010); GRAIL/orbiter: k2 = 0.026 +/- 0.003 (Konopliv et al. 2001, tidal gravity variation). Later LLR solutions cluster near 0.024. Adopted 0.024116 sits inside all published intervals.",
+      "rights": "PRODUCT_OK (published constant / Apache-2.0 GMAT data file)"
+    },
+    "dissipation": {
+      "parameterization": "Lunar tidal time delay tau_M in JPL LLR solutions (tide evaluated at t - tau_M), plus a fluid-core/solid-mantle boundary dissipation parameter (Williams et al. 2001). Neither tau_M's numerical value nor the core-mantle dissipation constant is published as a standalone constant in the sources retrieved: UNRESOLVED for direct adoption.",
+      "published_constraints": "Lunar tidal dissipation is strong with weak frequency dependence of Q (Williams et al., LLR reviews); Moon tides contribute about -0.4e-11/yr to de/dt and about 1% of the -25.82 arcsec/cy^2 longitude acceleration (i.e. Earth tides dominate the longitude term, Moon tides matter mainly for eccentricity and libration). k2/Q sensitivity in LLR is at ~11% accuracy for the dissipation combination (older LLR review value).",
+      "guidance": "First implementation: include lunar tide-raising by Earth with real k2_moon=0.024116 and tau_M=0, then fit tau_M (scan) against de/dt if eccentricity accuracy over 600 yr proves insufficient. Flag tau_M as project-fit, not literature."
+    },
+    "h2_moon_note": "h2 ~ 0.039 (LLR) affects reflector displacement, not the gravity potential; not needed for the N-body force model."
+  },
+  "solar_tide_on_earth": {
+    "same_k2": true,
+    "answer": "YES - in the IERS formulation the Sun-raised and Moon-raised solid Earth tides use the SAME Love numbers k_nm: TN36 eq.(6.6) is evaluated for each tide-raising body (its mass ratio, distance and direction) and the Delta C/S contributions are summed. The frequency-dependent corrections differ because solar tidal constituents sit at different frequencies (e.g. S2 vs M2), and ocean-tide response differs strongly (S2 ocean tide is relatively larger), but the solid-Earth k2 itself is body-independent.",
+    "relative_size": "Solar tide-generating potential is ~0.46 of the lunar one; solar-raised Delta C20/C22 terms are correspondingly smaller but not negligible at 1e-11 coefficient level."
+  },
+  "implementation_route_summary": [
+    "1. Static fields: gravity.json (Earth IERS/EGM96 + Moon GRGM900C, unnormalized via Nnm).",
+    "2. Time-varying Earth field: implement IERS TN36 Ch.6.2 Step 1 (nominal complex k2m/k3, Moon+Sun) in code from the published formulae; add Step 2 frequency corrections if coefficient-level accuracy <1e-11 is needed.",
+    "3. Dissipation / secular terms: add ONE fitted constant time delay tau_E on the Earth-raised tidal potential, calibrated so the 600-yr integration reproduces dn/dt = -25.82 +/- 0.13 arcsec/cy^2 (and check de/dt). Record the fitted tau_E and its calibration residuals in the project - it is a project-derived parameter, not a published constant.",
+    "4. Moon: Earth-raised tide on Moon with k2_moon=0.024116 (real), tau_M=0 initially / fitted later.",
+    "5. Validate against DE440 over 1800-2400 exactly as in VALIDATION_600Y.md, with the Moon longitude gate (<=60 arcsec over 600 yr) as the pass criterion."
+  ]
+}
