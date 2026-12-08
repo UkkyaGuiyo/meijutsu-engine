@@ -1,0 +1,31 @@
+{
+ "bodies": {
+  "sun": {
+   "max_abs_dlon_arcsec": 0.5723868719542224
+  },
+  "mercury": {
+   "max_abs_dlon_arcsec": 1.9688251866455175
+  },
+  "venus": {
+   "max_abs_dlon_arcsec": 1.9306506765133236
+  },
+  "mars": {
+   "max_abs_dlon_arcsec": 1.7036966487694372
+  },
+  "jupiter": {
+   "max_abs_dlon_arcsec": 0.17650808589451117
+  },
+  "saturn": {
+   "max_abs_dlon_arcsec": 0.06206028116366724
+  },
+  "uranus": {
+   "max_abs_dlon_arcsec": 0.10278384684170305
+  },
+  "neptune": {
+   "max_abs_dlon_arcsec": 0.22891302718335282
+  },
+  "pluto": {
+   "max_abs_dlon_arcsec": 0.24086255299380355
+  }
+ }
+}

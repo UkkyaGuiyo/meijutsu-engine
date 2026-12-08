@@ -1,0 +1,15 @@
+
+[numerology]
+pyswisseph>=2.10
+
+[sukuyo]
+pyswisseph>=2.10
+
+[sxtwl]
+sxtwl>=2.0
+
+[vedic]
+pyswisseph>=2.10
+
+[western]
+pyswisseph>=2.10

@@ -1,0 +1,14 @@
+epochs: 219153 (2378497.0 .. 2597649.0)
+querying DE440 ...
+evaluating product data ...
+  sun      max|dlon| =    0.5724 arcsec  rms =   0.1180  max|dpos| =      417.0 km
+  mercury  max|dlon| =    1.9688 arcsec  rms =   0.2390  max|dpos| =      995.3 km
+  venus    max|dlon| =    1.9307 arcsec  rms =   0.1670  max|dpos| =      437.7 km
+  earth (SSB) max|dpos| = 496.4 km
+  mars     max|dlon| =    1.7037 arcsec  rms =   0.1132  max|dpos| =      554.6 km
+  jupiter  max|dlon| =    0.1765 arcsec  rms =   0.0288  max|dpos| =      536.5 km
+  saturn   max|dlon| =    0.0621 arcsec  rms =   0.0129  max|dpos| =      461.7 km
+  uranus   max|dlon| =    0.1028 arcsec  rms =   0.0315  max|dpos| =     1394.4 km
+  neptune  max|dlon| =    0.2289 arcsec  rms =   0.0843  max|dpos| =     4918.8 km
+  pluto    max|dlon| =    0.2409 arcsec  rms =   0.1051  max|dpos| =     8055.8 km
+wrote validation_600y.json and /home/hatch/workspace/meijutsu-engine/src/meijutsu_engine/astronomy/ephemeris/data/planets_v1.validation.json in 8s
