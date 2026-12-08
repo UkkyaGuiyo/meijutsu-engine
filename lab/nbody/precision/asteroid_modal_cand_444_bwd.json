@@ -1,0 +1,9 @@
+{
+ "tag": "cand_444",
+ "direction": "bwd",
+ "rc": 0,
+ "wall_s": 140.39682054519653,
+ "stdout_tail": "  cand_444 bwd t=32606/73048d steps=50000 di=32607/73049 elapsed=59s\n  cand_444 bwd t=65210/73048d steps=100000 di=65211/73049 elapsed=116s\n{\n \"tag\": \"cand_444\",\n \"direction\": \"bwd\",\n \"n_bodies\": 42,\n \"steps\": 112018,\n \"resumes\": 0,\n \"seconds\": 130.5529625415802,\n \"rtol\": 3e-14,\n \"atol\": 1e-15,\n \"span_days\": 73048.0,\n \"rhs\": \"rhs_jit (numba, dynamics2 equivalent)\",\n \"n_daily\": 73049,\n \"store_keys\": [\n  \"sun\",\n  \"earth\",\n  \"mars_barycenter\"\n ]\n}\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/asteroid/cand_444_bwd"
+}

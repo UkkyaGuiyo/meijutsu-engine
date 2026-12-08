@@ -1,0 +1,45 @@
+{
+ "part1_grid": {
+  "range_start_jd_tdb": 2378497.0,
+  "range_end_jd_tdb": 2597649.0,
+  "epoch_jd_tdb": 2451545.0,
+  "range_start_date": "1800-01-01 12:00 TDB",
+  "range_end_date": "2400-01-08 12:00 TDB",
+  "integration_validation": {
+   "forward_daily_epochs": 146105,
+   "backward_daily_epochs": 73049,
+   "total_evaluations": 219154,
+   "unique_epochs": 219153,
+   "duplicated_epoch": "JD 2451545.0 (J2000.0) が両方向に含まれる"
+  },
+  "product_validation_grid_epochs": 219153,
+  "calendar_daily_grid_1800-01-01_to_2399-12-31": 219145,
+  "extra_points_beyond_calendar_grid": [
+   "2400-01-01",
+   "2400-01-02",
+   "2400-01-03",
+   "2400-01-04",
+   "2400-01-05",
+   "2400-01-06",
+   "2400-01-07",
+   "2400-01-08"
+  ],
+  "extra_points_note": "検証格子は JD 2378497.0 (1800-01-01 12:00 TDB) から JD 2597649.0 (2400-01-08 12:00 TDB) まで 1 日刻みの 219,153 点。暦の 1800-01-01〜2399-12-31 の日次格子 (219,145 点) との差 8 点は 2400-01-01〜2400-01-08 の 各 12:00 TDB で、範囲終端 RANGE_END_JD_TDB が 2400-01-08 12:00 TDB に置かれていることによる (model.py の定義どおり)。"
+ },
+ "part3_venus": {
+  "scan_seconds": 27.4,
+  "peak_jd_tdb": 2596221.0,
+  "peak_date": "2396-02-10 12:00 TDB",
+  "peak_abs_dlon_arcsec_via_provider": 0.36577162761659565,
+  "signed_total_dlon_arcsec": 0.36577162761659565,
+  "earth_contribution_arcsec": 0.4515514316381086,
+  "venus_contribution_arcsec": -0.08577878104460979,
+  "closure_residual_arcsec": -1.0229769031866454e-06,
+  "earth_ssb_pos_diff_km": 133.2282810318048,
+  "venus_ssb_pos_diff_km": 103.2454849087691,
+  "provider_body_position_longitude_deg": 325.0512594400469,
+  "self_geocentric_longitude_deg": 325.051259440047
+ },
+ "declared_product_venus_max_arcsec": 0.36577162741195934,
+ "declared_product_epochs": 219153
+}

@@ -1,0 +1,81 @@
+{
+ "shard": 0,
+ "n_shards": 16,
+ "epochs": 13698,
+ "model_id": "nbody-cheb/3.0",
+ "bodies": {
+  "sun": {
+   "n": 13698,
+   "max_abs_dlon_arcsec": 0.006539364403579384,
+   "argmax_jd": 2378712.0,
+   "sum_dlon": 33.85676853466748,
+   "sumsq_dlon": 0.10878875567132665,
+   "max_abs_dlat_arcsec": 0.000426735968923897
+  },
+  "mercury": {
+   "n": 13698,
+   "max_abs_dlon_arcsec": 0.06232464006643568,
+   "argmax_jd": 2380118.0,
+   "sum_dlon": 271.00590105948186,
+   "sumsq_dlon": 7.081480149524875,
+   "max_abs_dlat_arcsec": 0.009174853572080366
+  },
+  "venus": {
+   "n": 13698,
+   "max_abs_dlon_arcsec": 0.040049007156994776,
+   "argmax_jd": 2379586.0,
+   "sum_dlon": 104.08598170356527,
+   "sumsq_dlon": 1.2006345876374873,
+   "max_abs_dlat_arcsec": 0.003974624306479768
+  },
+  "mars": {
+   "n": 13698,
+   "max_abs_dlon_arcsec": 0.024953585489129182,
+   "argmax_jd": 2389707.0,
+   "sum_dlon": 71.63861374425551,
+   "sumsq_dlon": 0.48831732546034506,
+   "max_abs_dlat_arcsec": 0.0017454843586506286
+  },
+  "jupiter": {
+   "n": 13698,
+   "max_abs_dlon_arcsec": 0.020498059518558875,
+   "argmax_jd": 2382064.0,
+   "sum_dlon": 199.97103380853787,
+   "sumsq_dlon": 2.9737013173961726,
+   "max_abs_dlat_arcsec": 0.0005247992609980212
+  },
+  "saturn": {
+   "n": 13698,
+   "max_abs_dlon_arcsec": 0.003854218346077687,
+   "argmax_jd": 2378536.0,
+   "sum_dlon": 26.435067271870594,
+   "sumsq_dlon": 0.0553496874022197,
+   "max_abs_dlat_arcsec": 0.00016640994502381545
+  },
+  "uranus": {
+   "n": 13698,
+   "max_abs_dlon_arcsec": 0.0269239242356889,
+   "argmax_jd": 2378568.0,
+   "sum_dlon": 253.76898735028135,
+   "sumsq_dlon": 4.886331645150868,
+   "max_abs_dlat_arcsec": 0.0007694353455378611
+  },
+  "neptune": {
+   "n": 13698,
+   "max_abs_dlon_arcsec": 0.07201200889994652,
+   "argmax_jd": 2391112.0,
+   "sum_dlon": 945.101108134304,
+   "sumsq_dlon": 65.24782206493376,
+   "max_abs_dlat_arcsec": 0.0024598624996929885
+  },
+  "pluto": {
+   "n": 13698,
+   "max_abs_dlon_arcsec": 0.046162330738752644,
+   "argmax_jd": 2390824.0,
+   "sum_dlon": 540.5921056602665,
+   "sumsq_dlon": 21.82375773056733,
+   "max_abs_dlat_arcsec": 0.034629436585476014
+  }
+ },
+ "seconds": 2.3
+}

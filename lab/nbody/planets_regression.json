@@ -1,0 +1,51 @@
+{
+ "window": "2000-2050",
+ "step_days": 10.0,
+ "tau_e_seconds": 641.6,
+ "seconds": 198.1096384525299,
+ "bodies": {
+  "sun": {
+   "max_abs_dlon_arcsec": 0.006948845748411259,
+   "rms_dlon_arcsec": 0.003739226955401889
+  },
+  "mercury": {
+   "max_abs_dlon_arcsec": 0.023507189871452283,
+   "rms_dlon_arcsec": 0.005522466181269983
+  },
+  "venus": {
+   "max_abs_dlon_arcsec": 0.026499181626604695,
+   "rms_dlon_arcsec": 0.005008313262488664
+  },
+  "earth": {
+   "max_pos_diff_km_ssb": 119.08382166950511
+  },
+  "moon": {
+   "max_abs_dlon_arcsec": 2.9052496042822895,
+   "rms_dlon_arcsec": 1.2343484453041658
+  },
+  "mars_barycenter": {
+   "max_abs_dlon_arcsec": 0.046429563144556596,
+   "rms_dlon_arcsec": 0.009572600664317645
+  },
+  "jupiter_barycenter": {
+   "max_abs_dlon_arcsec": 0.006707748161716154,
+   "rms_dlon_arcsec": 0.0021567445310528683
+  },
+  "saturn_barycenter": {
+   "max_abs_dlon_arcsec": 0.0018256380599268596,
+   "rms_dlon_arcsec": 0.0009230989965869329
+  },
+  "uranus_barycenter": {
+   "max_abs_dlon_arcsec": 0.00998116988739639,
+   "rms_dlon_arcsec": 0.003946738577481325
+  },
+  "neptune_barycenter": {
+   "max_abs_dlon_arcsec": 0.008120751431306417,
+   "rms_dlon_arcsec": 0.002965781498713588
+  },
+  "pluto_barycenter": {
+   "max_abs_dlon_arcsec": 0.00507531542552897,
+   "rms_dlon_arcsec": 0.002067978818405823
+  }
+ }
+}

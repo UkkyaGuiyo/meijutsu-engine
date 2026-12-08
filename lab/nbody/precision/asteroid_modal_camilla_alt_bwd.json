@@ -1,0 +1,9 @@
+{
+ "tag": "camilla_alt",
+ "direction": "bwd",
+ "rc": 0,
+ "wall_s": 112.00307178497314,
+ "stdout_tail": "  camilla_alt bwd t=32556/73048d steps=50000 di=32556/73049 elapsed=47s\n  camilla_alt bwd t=65113/73048d steps=100000 di=65113/73049 elapsed=93s\n{\n \"tag\": \"camilla_alt\",\n \"direction\": \"bwd\",\n \"n_bodies\": 41,\n \"steps\": 112187,\n \"resumes\": 0,\n \"seconds\": 104.26933264732361,\n \"rtol\": 3e-14,\n \"atol\": 1e-15,\n \"span_days\": 73048.0,\n \"rhs\": \"rhs_jit (numba, dynamics2 equivalent)\",\n \"n_daily\": 73049,\n \"store_keys\": [\n  \"sun\",\n  \"earth\",\n  \"mars_barycenter\"\n ]\n}\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/asteroid/camilla_alt_bwd"
+}

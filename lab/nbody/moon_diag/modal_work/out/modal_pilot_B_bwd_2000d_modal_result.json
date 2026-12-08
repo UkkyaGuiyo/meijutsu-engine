@@ -1,0 +1,39 @@
+{
+ "tag": "modal_pilot_B_bwd_2000d",
+ "rc": 0,
+ "wall_s": 43.806657791137695,
+ "stdout_tail": "  modal_pilot_B_bwd_2000d t=1288d (3.5yr) steps=2000 moon_max=0.41 elapsed=27s rate=72.8st/s\n  modal_pilot_B_bwd_2000d DONE moon max = 0.626 arcsec steps=3103 nfev=46547 resumes=0\n",
+ "stderr_tail": "",
+ "result": {
+  "experiment": "exp6_modal_pilot_B_bwd_2000d",
+  "model": "freq",
+  "scale": 0.9891886755127064,
+  "direction": "bwd",
+  "integrator": "dop853",
+  "rtol": 3e-14,
+  "atol": 1e-15,
+  "max_step_days": null,
+  "span_days": 2000.0,
+  "steps": 3103,
+  "nfev": 46547,
+  "resumes": 0,
+  "resume_points_days": [],
+  "seconds_this_process": 42.718485832214355,
+  "moon_6h": {
+   "epochs": 8001,
+   "max_arcsec": 0.6257093017666193,
+   "mean_arcsec": 0.246873410500432,
+   "rms_arcsec": 0.290398576653912,
+   "max_abs_dlat_arcsec": 0.07193287254562697,
+   "max_pos_diff_km": 1.1251425509828492,
+   "max_by_century_arcsec": {
+    "1800s": 0.0,
+    "1900s": 0.6257093017666193,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  }
+ }
+}

@@ -1,0 +1,6785 @@
+{
+ "definition": {
+  "gm_floor_km3_s2": 0.3,
+  "main_belt_check": "SBDB elements: 2.0<=a<=4.3 au, q>=1.6 au",
+  "gm_priority": "SBDB phys-par > Baer & Chesley 2017 Average > Carry 2012 average",
+  "carry_G": "6.67428e-20 km^3 kg^-1 s^-2 (CODATA 2010)",
+  "excluded_adopted30": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11,
+   12,
+   13,
+   14,
+   15,
+   16,
+   20,
+   29,
+   31,
+   45,
+   48,
+   52,
+   65,
+   87,
+   88,
+   107,
+   324,
+   511,
+   532,
+   704
+  ]
+ },
+ "pool": [
+  {
+   "number": 19,
+   "name": "Fortuna",
+   "carry": {
+    "gm_km3_s2": 0.57398808,
+    "gm_sigma_km3_s2": 0.09744448800000001,
+    "density_rank": "A"
+   },
+   "bc2017": {
+    "gm_km3_s2": 0.7338997934282752,
+    "gm_sigma_km3_s2": 0.03702677077151696
+   },
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.441509944072874,
+    "e": 0.1581144571294698,
+    "i_deg": 1.573529585781511,
+    "Omega_deg": 210.9922659828297,
+    "omega_deg": 182.4358203745859,
+    "M_deg": 148.2622141754194,
+    "sigma": {
+     "a": 1.2464e-09,
+     "e": 2.9396e-09,
+     "i": 2.8808e-07,
+     "om": 7.922e-06,
+     "w": 7.999e-06,
+     "ma": 1.5693e-06
+    }
+   },
+   "sbdb_sha256": "fcceb25aa89d5409ec155d43ad0067b9da712ec4da7a8166e8afbc000329bf3f",
+   "gm_km3_s2": 0.7338997934282752,
+   "gm_source": "Baer & Chesley 2017 Table 1 Average",
+   "gm_sigma_km3_s2": 0.03702677077151696
+  },
+  {
+   "number": 22,
+   "name": "Kalliope",
+   "carry": {
+    "gm_km3_s2": 0.531272688,
+    "gm_sigma_km3_s2": 0.020690268,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": 0.491,
+   "sbdb_gm_ref": "Margot & Brown, Science 300,  1939-1942 (2003)",
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.909165783133826,
+    "e": 0.0988424401654017,
+    "i_deg": 13.70212718634476,
+    "Omega_deg": 65.96536371272761,
+    "omega_deg": 358.3124076298034,
+    "M_deg": 350.3284069622562,
+    "sigma": {
+     "a": 2.7483e-09,
+     "e": 3.0848e-09,
+     "i": 3.1457e-07,
+     "om": 1.1554e-06,
+     "w": 1.9352e-06,
+     "ma": 2.0902e-06
+    }
+   },
+   "sbdb_sha256": "e0f813e0da8fb7f17b87f86863a73d007a29d5e81169e01f8e65a44a13f5b641",
+   "gm_km3_s2": 0.491,
+   "gm_source": "SBDB phys-par (Margot & Brown, Science 300,  1939-1942 (2003))",
+   "gm_sigma_km3_s2": null
+  },
+  {
+   "number": 24,
+   "name": "Themis",
+   "carry": {
+    "gm_km3_s2": 0.393115092,
+    "gm_sigma_km3_s2": 0.127478748,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.143997721720467,
+    "e": 0.115379978796777,
+    "i_deg": 0.7366196417446064,
+    "Omega_deg": 36.39075346960584,
+    "omega_deg": 109.2217643897621,
+    "M_deg": 92.01695639431603,
+    "sigma": {
+     "a": 3.429e-09,
+     "e": 2.1391e-09,
+     "i": 1.5105e-07,
+     "om": 1.1202e-05,
+     "w": 1.1243e-05,
+     "ma": 9.6514e-07
+    }
+   },
+   "sbdb_sha256": "a7e02e67fa32e7af2663ad406371cc9d3070afc8c80d8b661db36b6322b2a809",
+   "gm_km3_s2": 0.393115092,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.127478748
+  },
+  {
+   "number": 33,
+   "name": "Polyhymnia",
+   "carry": {
+    "gm_km3_s2": 0.41380536,
+    "gm_sigma_km3_s2": 0.049389672,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.87133496806849,
+    "e": 0.3344915245297666,
+    "i_deg": 1.854194735990684,
+    "Omega_deg": 8.126765416786608,
+    "omega_deg": 338.8138529964299,
+    "M_deg": 147.6094435360536,
+    "sigma": {
+     "a": 1.5822e-09,
+     "e": 1.6918e-09,
+     "i": 9.786e-08,
+     "om": 3.0097e-06,
+     "w": 2.9845e-06,
+     "ma": 5.959e-07
+    }
+   },
+   "sbdb_sha256": "a5dce7a937b0daa83223818b9b9a3ea5c09cc356cbcc4e8c1be2b3e1f46cd91c",
+   "gm_km3_s2": 0.41380536,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.049389672
+  },
+  {
+   "number": 38,
+   "name": "Leda",
+   "carry": {
+    "gm_km3_s2": 0.38110138800000004,
+    "gm_sigma_km3_s2": 0.36508311600000004,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.742624603688025,
+    "e": 0.1508912515933588,
+    "i_deg": 6.951591176760764,
+    "Omega_deg": 295.4932263035433,
+    "omega_deg": 169.8270648327152,
+    "M_deg": 209.1024461649889,
+    "sigma": {
+     "a": 2.0364e-09,
+     "e": 2.0279e-09,
+     "i": 1.026e-07,
+     "om": 8.5455e-07,
+     "w": 1.0215e-06,
+     "ma": 9.236e-07
+    }
+   },
+   "sbdb_sha256": "d89a4a7c44709a81528032a639245b3de7ae51dce7428e6e8a2e67ff95ce9909",
+   "gm_km3_s2": 0.38110138800000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.36508311600000004
+  },
+  {
+   "number": 39,
+   "name": "Laetitia",
+   "carry": {
+    "gm_km3_s2": 0.315026016,
+    "gm_sigma_km3_s2": 0.076086792,
+    "density_rank": "C"
+   },
+   "bc2017": {
+    "gm_km3_s2": 0.6078229753890598,
+    "gm_sigma_km3_s2": 0.14465655964499458
+   },
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.769263025168225,
+    "e": 0.1137790538922507,
+    "i_deg": 10.38398229914675,
+    "Omega_deg": 156.8188651371141,
+    "omega_deg": 210.0969923717502,
+    "M_deg": 136.6109564472595,
+    "sigma": {
+     "a": 2.1484e-09,
+     "e": 2.9658e-09,
+     "i": 3.1691e-07,
+     "om": 1.5326e-06,
+     "w": 2.1054e-06,
+     "ma": 1.8909e-06
+    }
+   },
+   "sbdb_sha256": "cc8386f13c115bae315bccee000fdb672ad73307d97fc272ad9bd95594e25993",
+   "gm_km3_s2": 0.6078229753890598,
+   "gm_source": "Baer & Chesley 2017 Table 1 Average",
+   "gm_sigma_km3_s2": 0.14465655964499458
+  },
+  {
+   "number": 41,
+   "name": "Daphne",
+   "carry": {
+    "gm_km3_s2": 0.421147068,
+    "gm_sigma_km3_s2": 0.007341708000000001,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.767228763912388,
+    "e": 0.2702470186051752,
+    "i_deg": 15.7335965968856,
+    "Omega_deg": 177.6031221169218,
+    "omega_deg": 47.01764660931234,
+    "M_deg": 331.1528812513355,
+    "sigma": {
+     "a": 1.4905e-09,
+     "e": 2.0176e-09,
+     "i": 1.7994e-07,
+     "om": 6.1287e-07,
+     "w": 7.2142e-07,
+     "ma": 7.9774e-07
+    }
+   },
+   "sbdb_sha256": "ebb628dc14443e64752c0c9d1af7efcdd9ffa088480127088f5c06863814e832",
+   "gm_km3_s2": 0.421147068,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.007341708000000001
+  },
+  {
+   "number": 46,
+   "name": "Hestia",
+   "carry": {
+    "gm_km3_s2": 0.39978937200000003,
+    "gm_sigma_km3_s2": 0.032703972000000005,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.525671675217442,
+    "e": 0.1718246834166718,
+    "i_deg": 2.351500270702336,
+    "Omega_deg": 181.0541946709778,
+    "omega_deg": 177.0458643790071,
+    "M_deg": 348.8581603799284,
+    "sigma": {
+     "a": 1.3074e-09,
+     "e": 2.6361e-09,
+     "i": 1.829e-07,
+     "om": 4.4549e-06,
+     "w": 4.5588e-06,
+     "ma": 9.8916e-07
+    }
+   },
+   "sbdb_sha256": "bd57e81f0555246b7e0560c69b171a951e7aab88da8d2f37168a1b2b161ff598",
+   "gm_km3_s2": 0.39978937200000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.032703972000000005
+  },
+  {
+   "number": 53,
+   "name": "Kalypso",
+   "carry": {
+    "gm_km3_s2": 0.375761964,
+    "gm_sigma_km3_s2": 0.333714,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.618079225767605,
+    "e": 0.2029842746728789,
+    "i_deg": 5.182155233840094,
+    "Omega_deg": 143.4358127112889,
+    "omega_deg": 314.441556829901,
+    "M_deg": 307.5874483101154,
+    "sigma": {
+     "a": 1.7865e-09,
+     "e": 1.3998e-09,
+     "i": 1.6658e-07,
+     "om": 1.2597e-06,
+     "w": 1.5206e-06,
+     "ma": 7.7384e-07
+    }
+   },
+   "sbdb_sha256": "f2ed5d6c3545d988b2f07b7acbd32a576e01151280b6103bb6dd5521d104e22d",
+   "gm_km3_s2": 0.375761964,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.333714
+  },
+  {
+   "number": 54,
+   "name": "Alexandra",
+   "carry": {
+    "gm_km3_s2": 0.411135648,
+    "gm_sigma_km3_s2": 0.23359980000000002,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.710240261287695,
+    "e": 0.1991501923934585,
+    "i_deg": 11.83625848344951,
+    "Omega_deg": 313.0133765796272,
+    "omega_deg": 346.3581435508511,
+    "M_deg": 230.7782180299525,
+    "sigma": {
+     "a": 1.9701e-09,
+     "e": 1.583e-09,
+     "i": 1.2451e-07,
+     "om": 6.8404e-07,
+     "w": 8.4206e-07,
+     "ma": 8.6563e-07
+    }
+   },
+   "sbdb_sha256": "6a36ea122911108ac746a3edfe8d9837d05c48e860cb5794547fcfc2a3b69b97",
+   "gm_km3_s2": 0.411135648,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.23359980000000002
+  },
+  {
+   "number": 56,
+   "name": "Melete",
+   "carry": {
+    "gm_km3_s2": 0.3076843080000001,
+    "gm_sigma_km3_s2": 0.0,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.598084704537854,
+    "e": 0.236505065595717,
+    "i_deg": 8.079210963660802,
+    "Omega_deg": 192.9041415732761,
+    "omega_deg": 105.030328807674,
+    "M_deg": 139.0533647664504,
+    "sigma": {
+     "a": 1.7554e-09,
+     "e": 2.1887e-09,
+     "i": 9.7224e-08,
+     "om": 8.9187e-07,
+     "w": 9.8044e-07,
+     "ma": 1.0025e-06
+    }
+   },
+   "sbdb_sha256": "21c22178862c83c2f0ed1a5b9ce6cc02b6cd134044afd4deea1ce0b19cbb2094",
+   "gm_km3_s2": 0.3076843080000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0
+  },
+  {
+   "number": 57,
+   "name": "Mnemosyne",
+   "carry": {
+    "gm_km3_s2": 0.8409592800000001,
+    "gm_sigma_km3_s2": 0.16018272,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.156183777091694,
+    "e": 0.1078666911367274,
+    "i_deg": 15.22989908023177,
+    "Omega_deg": 198.8839363750295,
+    "omega_deg": 210.9922014087566,
+    "M_deg": 240.3230229988899,
+    "sigma": {
+     "a": 5.4711e-09,
+     "e": 2.7943e-09,
+     "i": 2.1265e-07,
+     "om": 8.8903e-07,
+     "w": 1.5778e-06,
+     "ma": 2.0932e-06
+    }
+   },
+   "sbdb_sha256": "9ccbacfd85de25d375bb16749adabf02aad925730f114a683eb3ff561a2466de",
+   "gm_km3_s2": 0.8409592800000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.16018272
+  },
+  {
+   "number": 69,
+   "name": "Hesperia",
+   "carry": {
+    "gm_km3_s2": 0.39111280800000003,
+    "gm_sigma_km3_s2": 0.078756504,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.977108083269381,
+    "e": 0.1688527971333706,
+    "i_deg": 8.585461483530867,
+    "Omega_deg": 184.8933118783717,
+    "omega_deg": 288.1750084794506,
+    "M_deg": 81.16128013781068,
+    "sigma": {
+     "a": 2.7524e-09,
+     "e": 2.4001e-09,
+     "i": 2.1581e-07,
+     "om": 1.1384e-06,
+     "w": 1.3282e-06,
+     "ma": 1.3591e-06
+    }
+   },
+   "sbdb_sha256": "9dd7033fd25108020e0d34b6e7345bd89e0e01e812ebcc5d60408144a0007007",
+   "gm_km3_s2": 0.39111280800000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.078756504
+  },
+  {
+   "number": 74,
+   "name": "Galatea",
+   "carry": {
+    "gm_km3_s2": 0.409133364,
+    "gm_sigma_km3_s2": 0.35774140800000004,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.781563681059291,
+    "e": 0.2375007390017851,
+    "i_deg": 4.072941871707552,
+    "Omega_deg": 196.9758140847626,
+    "omega_deg": 175.0231927550861,
+    "M_deg": 106.7162474514419,
+    "sigma": {
+     "a": 2.1611e-09,
+     "e": 1.5819e-09,
+     "i": 9.726e-08,
+     "om": 1.3595e-06,
+     "w": 1.4535e-06,
+     "ma": 1.1117e-06
+    }
+   },
+   "sbdb_sha256": "5a36a734834ea0edb7d452eaf76432c136bed5cac800c17a3758479d71928392",
+   "gm_km3_s2": 0.409133364,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.35774140800000004
+  },
+  {
+   "number": 81,
+   "name": "Terpsichore",
+   "carry": {
+    "gm_km3_s2": 0.41313793200000004,
+    "gm_sigma_km3_s2": 0.354404268,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.851880316281683,
+    "e": 0.2115947700013772,
+    "i_deg": 7.800515093154473,
+    "Omega_deg": 0.8928295599682529,
+    "omega_deg": 51.22998534935714,
+    "M_deg": 159.6069387704557,
+    "sigma": {
+     "a": 1.4657e-09,
+     "e": 1.3381e-09,
+     "i": 1.2625e-07,
+     "om": 6.5087e-07,
+     "w": 8.1262e-07,
+     "ma": 5.5144e-07
+    }
+   },
+   "sbdb_sha256": "8afea907d577f93ff39058ed52bd511ae4fba4fc2853752403fd3571e066be41",
+   "gm_km3_s2": 0.41313793200000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.354404268
+  },
+  {
+   "number": 89,
+   "name": "Julia",
+   "carry": {
+    "gm_km3_s2": 0.44784418800000003,
+    "gm_sigma_km3_s2": 0.12147189600000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.55062083612466,
+    "e": 0.183667437088924,
+    "i_deg": 16.12344006774751,
+    "Omega_deg": 311.5198080804478,
+    "omega_deg": 45.1983071491607,
+    "M_deg": 46.76649464676436,
+    "sigma": {
+     "a": 1.9924e-09,
+     "e": 3.5209e-09,
+     "i": 3.543e-07,
+     "om": 1.0348e-06,
+     "w": 1.337e-06,
+     "ma": 1.3281e-06
+    }
+   },
+   "sbdb_sha256": "9f58bb76b2ffe55077b38237b5011e82cbd9e7ee0fb760940b82fb3a9fef8189",
+   "gm_km3_s2": 0.44784418800000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.12147189600000001
+  },
+  {
+   "number": 94,
+   "name": "Aurora",
+   "carry": {
+    "gm_km3_s2": 0.41580764400000003,
+    "gm_sigma_km3_s2": 0.24294379200000002,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.159058230155814,
+    "e": 0.09727685438054924,
+    "i_deg": 7.970933497679447,
+    "Omega_deg": 2.452932840042878,
+    "omega_deg": 60.61181699442076,
+    "M_deg": 45.70609751293112,
+    "sigma": {
+     "a": 3.8326e-09,
+     "e": 3.5096e-09,
+     "i": 2.1137e-07,
+     "om": 1.4871e-06,
+     "w": 1.9223e-06,
+     "ma": 1.2898e-06
+    }
+   },
+   "sbdb_sha256": "0c40ac61ef5cdb67a7883b84b0277fb14a0555f7b3e341b4e62d65a07411d818",
+   "gm_km3_s2": 0.41580764400000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.24294379200000002
+  },
+  {
+   "number": 96,
+   "name": "Aegle",
+   "carry": {
+    "gm_km3_s2": 0.432493344,
+    "gm_sigma_km3_s2": 0.417809928,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.048160198672664,
+    "e": 0.1425317383934198,
+    "i_deg": 15.98478061678558,
+    "Omega_deg": 321.47143105753,
+    "omega_deg": 207.9654092730796,
+    "M_deg": 226.1706238344151,
+    "sigma": {
+     "a": 3.8442e-09,
+     "e": 2.3017e-09,
+     "i": 1.4025e-07,
+     "om": 5.9247e-07,
+     "w": 8.6334e-07,
+     "ma": 1.24e-06
+    }
+   },
+   "sbdb_sha256": "077768a6a541cb2232e7a179dded4caa18204b63a086a781a593aaeef65d4dd1",
+   "gm_km3_s2": 0.432493344,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.417809928
+  },
+  {
+   "number": 117,
+   "name": "Lomia",
+   "carry": {
+    "gm_km3_s2": 0.40579622400000004,
+    "gm_sigma_km3_s2": 0.042047964,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.991791191632208,
+    "e": 0.02280794189566914,
+    "i_deg": 14.92314414350751,
+    "Omega_deg": 348.6117604547705,
+    "omega_deg": 53.35358047898985,
+    "M_deg": 282.3691763457521,
+    "sigma": {
+     "a": 3.5854e-09,
+     "e": 2.32e-09,
+     "i": 1.3728e-07,
+     "om": 6.1109e-07,
+     "w": 4.3633e-06,
+     "ma": 4.5552e-06
+    }
+   },
+   "sbdb_sha256": "cd07816af6093e28bce1329f73c334c5461777758e8419be6a1321161aee1d43",
+   "gm_km3_s2": 0.40579622400000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.042047964
+  },
+  {
+   "number": 121,
+   "name": "Hermione",
+   "carry": {
+    "gm_km3_s2": 0.33171171600000005,
+    "gm_sigma_km3_s2": 0.022025124,
+    "density_rank": "B"
+   },
+   "bc2017": {
+    "gm_km3_s2": 0.3583235881114544,
+    "gm_sigma_km3_s2": 0.05985331045861702
+   },
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.457772161299754,
+    "e": 0.1244487619502451,
+    "i_deg": 7.565504801874801,
+    "Omega_deg": 72.87630733227122,
+    "omega_deg": 296.9368709991128,
+    "M_deg": 258.7079496569934,
+    "sigma": {
+     "a": 3.3144e-09,
+     "e": 2.2784e-09,
+     "i": 1.9104e-07,
+     "om": 1.21e-06,
+     "w": 1.5482e-06,
+     "ma": 1.6492e-06
+    }
+   },
+   "sbdb_sha256": "086bc45a091b1e3608de3a28e8ff14d3e72d4b9c19d90ac844fba4b733a59eba",
+   "gm_km3_s2": 0.3583235881114544,
+   "gm_source": "Baer & Chesley 2017 Table 1 Average",
+   "gm_sigma_km3_s2": 0.05985331045861702
+  },
+  {
+   "number": 128,
+   "name": "Nemesis",
+   "carry": {
+    "gm_km3_s2": 0.39845451600000004,
+    "gm_sigma_km3_s2": 0.17086156800000002,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.750327691355737,
+    "e": 0.1268707614060766,
+    "i_deg": 6.246301989970132,
+    "Omega_deg": 76.15989375213259,
+    "omega_deg": 302.7683538731977,
+    "M_deg": 275.1461727240684,
+    "sigma": {
+     "a": 2.5069e-09,
+     "e": 2.1203e-09,
+     "i": 1.6477e-07,
+     "om": 1.7648e-06,
+     "w": 2.1213e-06,
+     "ma": 8.7722e-07
+    }
+   },
+   "sbdb_sha256": "bad4b00786c3144a84f6f7fc27c521afd26bfc64992996ac9b08a12643307388",
+   "gm_km3_s2": 0.39845451600000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.17086156800000002
+  },
+  {
+   "number": 130,
+   "name": "Elektra",
+   "carry": {
+    "gm_km3_s2": 0.44050248000000003,
+    "gm_sigma_km3_s2": 0.02669712,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.125302272050694,
+    "e": 0.2096684765168974,
+    "i_deg": 22.78450988881394,
+    "Omega_deg": 144.9648269581853,
+    "omega_deg": 238.027045806016,
+    "M_deg": 49.04663070703022,
+    "sigma": {
+     "a": 3.3433e-09,
+     "e": 3.0167e-09,
+     "i": 2.0511e-07,
+     "om": 4.1979e-07,
+     "w": 7.0159e-07,
+     "ma": 1.2278e-06
+    }
+   },
+   "sbdb_sha256": "7d2df1f07edab7a74fc7c0c9fbd664bae2c5ff0a08a675920a7d0382db449fde",
+   "gm_km3_s2": 0.44050248000000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.02669712
+  },
+  {
+   "number": 137,
+   "name": "Meliboea",
+   "carry": {
+    "gm_km3_s2": 0.485220156,
+    "gm_sigma_km3_s2": 0.204900396,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.129591003700741,
+    "e": 0.2100047189942301,
+    "i_deg": 13.41433107657229,
+    "Omega_deg": 202.0329126215729,
+    "omega_deg": 108.3316026360394,
+    "M_deg": 142.1516633704787,
+    "sigma": {
+     "a": 2.6292e-09,
+     "e": 1.7336e-09,
+     "i": 1.057e-07,
+     "om": 6.1681e-07,
+     "w": 7.8564e-07,
+     "ma": 5.9662e-07
+    }
+   },
+   "sbdb_sha256": "b150ae4539d2395cf7444a9d385dec51789f674b1ff9f38a92195c608968f3fc",
+   "gm_km3_s2": 0.485220156,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.204900396
+  },
+  {
+   "number": 139,
+   "name": "Juewa",
+   "carry": {
+    "gm_km3_s2": 0.369755112,
+    "gm_sigma_km3_s2": 0.14683416000000002,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.786030152394119,
+    "e": 0.1703250818880767,
+    "i_deg": 10.87118125521769,
+    "Omega_deg": 1.660093920054202,
+    "omega_deg": 167.3696434264228,
+    "M_deg": 102.2720957576631,
+    "sigma": {
+     "a": 2.022e-09,
+     "e": 2.3545e-09,
+     "i": 2.0572e-07,
+     "om": 1.2409e-06,
+     "w": 1.4946e-06,
+     "ma": 1.0917e-06
+    }
+   },
+   "sbdb_sha256": "9c607c5f9a21d0defd6a4e2546e975141bf6ce7818516e876989dfcc59fa61ce",
+   "gm_km3_s2": 0.369755112,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.14683416000000002
+  },
+  {
+   "number": 141,
+   "name": "Lumen",
+   "carry": {
+    "gm_km3_s2": 0.5506281000000001,
+    "gm_sigma_km3_s2": 0.385105956,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.666115668912366,
+    "e": 0.2128941428962123,
+    "i_deg": 11.89581175732707,
+    "Omega_deg": 318.4383614092772,
+    "omega_deg": 57.91532273854845,
+    "M_deg": 27.87169554899994,
+    "sigma": {
+     "a": 2.4037e-09,
+     "e": 2.4566e-09,
+     "i": 1.1948e-07,
+     "om": 6.6403e-07,
+     "w": 7.8706e-07,
+     "ma": 1.2539e-06
+    }
+   },
+   "sbdb_sha256": "b3f8517bee829f6f4a5b9a73acb72a43d7afdca93128a36a2ccaa46545ceed98",
+   "gm_km3_s2": 0.5506281000000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.385105956
+  },
+  {
+   "number": 144,
+   "name": "Vibilia",
+   "carry": {
+    "gm_km3_s2": 0.35373684,
+    "gm_sigma_km3_s2": 0.08009136,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.653896324305735,
+    "e": 0.2354486193970834,
+    "i_deg": 4.815787885605129,
+    "Omega_deg": 76.16565772217893,
+    "omega_deg": 294.3998657576199,
+    "M_deg": 240.1866410924046,
+    "sigma": {
+     "a": 1.6641e-09,
+     "e": 1.7179e-09,
+     "i": 1.2117e-07,
+     "om": 1.475e-06,
+     "w": 1.5613e-06,
+     "ma": 9.6688e-07
+    }
+   },
+   "sbdb_sha256": "362144a2bf7ef9828635f43c78d51d20fd80e099a1757b81d792f0a060687f51",
+   "gm_km3_s2": 0.35373684,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.08009136
+  },
+  {
+   "number": 147,
+   "name": "Protogeneia",
+   "carry": {
+    "gm_km3_s2": 0.8209364400000001,
+    "gm_sigma_km3_s2": 0.0333714,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.136579669806565,
+    "e": 0.02181666767506187,
+    "i_deg": 1.932903811816409,
+    "Omega_deg": 248.1925799847745,
+    "omega_deg": 103.4483320425058,
+    "M_deg": 8.77450383797968,
+    "sigma": {
+     "a": 3.277e-09,
+     "e": 1.7275e-09,
+     "i": 1.2745e-07,
+     "om": 4.0128e-06,
+     "w": 6.511e-06,
+     "ma": 5.3347e-06
+    }
+   },
+   "sbdb_sha256": "437a558a13f998ff2babdc2a548a6809355c14068eb53f5c46b25c77ae3f9f42",
+   "gm_km3_s2": 0.8209364400000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0333714
+  },
+  {
+   "number": 148,
+   "name": "Gallia",
+   "carry": {
+    "gm_km3_s2": 0.326372292,
+    "gm_sigma_km3_s2": 0.111460476,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.770531882788834,
+    "e": 0.1877151599664548,
+    "i_deg": 25.28912648524657,
+    "Omega_deg": 144.9496604342665,
+    "omega_deg": 252.4006562986237,
+    "M_deg": 200.180563251217,
+    "sigma": {
+     "a": 1.6449e-09,
+     "e": 2.0085e-09,
+     "i": 1.7177e-07,
+     "om": 5.0868e-07,
+     "w": 7.4705e-07,
+     "ma": 8.8895e-07
+    }
+   },
+   "sbdb_sha256": "94ad3f393a3a6866d610a3d36f94ed4fa1cb54a88c0eb08364ac4f8af21af9f4",
+   "gm_km3_s2": 0.326372292,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.111460476
+  },
+  {
+   "number": 152,
+   "name": "Atala",
+   "carry": {
+    "gm_km3_s2": 0.362413404,
+    "gm_sigma_km3_s2": 0.082761072,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.136344274999039,
+    "e": 0.08281166584529963,
+    "i_deg": 12.1246869840799,
+    "Omega_deg": 39.86237303338741,
+    "omega_deg": 59.25273256878273,
+    "M_deg": 331.1330291158661,
+    "sigma": {
+     "a": 3.8084e-09,
+     "e": 1.6249e-09,
+     "i": 8.1065e-08,
+     "om": 5.0297e-07,
+     "w": 1.4986e-06,
+     "ma": 2.3897e-06
+    }
+   },
+   "sbdb_sha256": "37fbcd53294237e11747a3174ee2a8fec5883ed77a03b76c287c0e6a4cb35d2e",
+   "gm_km3_s2": 0.362413404,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.082761072
+  },
+  {
+   "number": 154,
+   "name": "Bertha",
+   "carry": {
+    "gm_km3_s2": 0.613366332,
+    "gm_sigma_km3_s2": 0.34706256,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.19369621374057,
+    "e": 0.07717097699588374,
+    "i_deg": 21.02089122326955,
+    "Omega_deg": 36.47777207946442,
+    "omega_deg": 168.0207273851514,
+    "M_deg": 17.11742089542032,
+    "sigma": {
+     "a": 4.3642e-09,
+     "e": 2.6005e-09,
+     "i": 1.1182e-07,
+     "om": 3.13e-07,
+     "w": 1.2229e-06,
+     "ma": 1.9006e-06
+    }
+   },
+   "sbdb_sha256": "56ffe73f53a6184c0c1a479373fc08bc0acaa58edb797c11ba9c9f6d921bf66e",
+   "gm_km3_s2": 0.613366332,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.34706256
+  },
+  {
+   "number": 156,
+   "name": "Xanthippe",
+   "carry": {
+    "gm_km3_s2": 0.433160772,
+    "gm_sigma_km3_s2": 0.247615788,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.732662030010368,
+    "e": 0.2215476342737243,
+    "i_deg": 9.762678147377084,
+    "Omega_deg": 241.7033027320759,
+    "omega_deg": 338.9673379558683,
+    "M_deg": 329.1304612772541,
+    "sigma": {
+     "a": 1.8142e-09,
+     "e": 1.5961e-09,
+     "i": 9.6994e-08,
+     "om": 4.9338e-07,
+     "w": 6.0687e-07,
+     "ma": 7.9938e-07
+    }
+   },
+   "sbdb_sha256": "09fe053ba739bf8065a2dc56dd7858bf26944dfcd35cd0c449a7969346af0b63",
+   "gm_km3_s2": 0.433160772,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.247615788
+  },
+  {
+   "number": 165,
+   "name": "Loreley",
+   "carry": {
+    "gm_km3_s2": 1.27478748,
+    "gm_sigma_km3_s2": 0.12681132,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.126368627515765,
+    "e": 0.08347604104513139,
+    "i_deg": 11.23378822280011,
+    "Omega_deg": 302.4265716866919,
+    "omega_deg": 344.3638518837465,
+    "M_deg": 51.00566015499238,
+    "sigma": {
+     "a": 3.6019e-09,
+     "e": 2.4241e-09,
+     "i": 1.0831e-07,
+     "om": 5.0179e-07,
+     "w": 1.2487e-06,
+     "ma": 1.4601e-06
+    }
+   },
+   "sbdb_sha256": "1cbe0fd040b2b147c144d1420fb301420e355438a06f282bf0dfeb73349a3af7",
+   "gm_km3_s2": 1.27478748,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.12681132
+  },
+  {
+   "number": 173,
+   "name": "Ino",
+   "carry": {
+    "gm_km3_s2": 0.31969801200000003,
+    "gm_sigma_km3_s2": 0.207570108,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.742154041704229,
+    "e": 0.209339576630229,
+    "i_deg": 14.19455156979954,
+    "Omega_deg": 148.1188126103644,
+    "omega_deg": 228.5349012166511,
+    "M_deg": 238.8317763992236,
+    "sigma": {
+     "a": 2.0017e-09,
+     "e": 2.3964e-09,
+     "i": 2.2699e-07,
+     "om": 7.9083e-07,
+     "w": 9.4646e-07,
+     "ma": 8.8951e-07
+    }
+   },
+   "sbdb_sha256": "645c62c703cda2c14a57efcf4a83b514399878a70af0ffc76ea9f051b82697c3",
+   "gm_km3_s2": 0.31969801200000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.207570108
+  },
+  {
+   "number": 200,
+   "name": "Dynamene",
+   "carry": {
+    "gm_km3_s2": 0.71414796,
+    "gm_sigma_km3_s2": 0.10678848,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.738286227676037,
+    "e": 0.1340575363289697,
+    "i_deg": 6.903057107185616,
+    "Omega_deg": 324.2085089823162,
+    "omega_deg": 87.11827909777665,
+    "M_deg": 71.78781100183524,
+    "sigma": {
+     "a": 2.9448e-09,
+     "e": 2.0346e-09,
+     "i": 1.2198e-07,
+     "om": 1.2619e-06,
+     "w": 1.6716e-06,
+     "ma": 1.9274e-06
+    }
+   },
+   "sbdb_sha256": "60e05ef2d6e7b476441b98fa8f1b082219ce402ef634e674516073687c06456e",
+   "gm_km3_s2": 0.71414796,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.10678848
+  },
+  {
+   "number": 209,
+   "name": "Dido",
+   "carry": {
+    "gm_km3_s2": 0.306349452,
+    "gm_sigma_km3_s2": 0.495231576,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.153681220435688,
+    "e": 0.0519682516472403,
+    "i_deg": 7.166601450653823,
+    "Omega_deg": 0.4665115727066779,
+    "omega_deg": 250.1313055294785,
+    "M_deg": 225.4689024842086,
+    "sigma": {
+     "a": 3.387e-09,
+     "e": 2.1159e-09,
+     "i": 1.0718e-07,
+     "om": 7.7744e-07,
+     "w": 1.8174e-06,
+     "ma": 2.0425e-06
+    }
+   },
+   "sbdb_sha256": "0ec979139cf6a55ec7b28f90ff1e07dfc66c5ad17e1c5f86e387ded77cddddd6",
+   "gm_km3_s2": 0.306349452,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.495231576
+  },
+  {
+   "number": 212,
+   "name": "Medea",
+   "carry": {
+    "gm_km3_s2": 0.8810049600000001,
+    "gm_sigma_km3_s2": 0.0667428,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.11666989555811,
+    "e": 0.1027565177145571,
+    "i_deg": 4.277949035251677,
+    "Omega_deg": 312.8801504803125,
+    "omega_deg": 105.891243679862,
+    "M_deg": 307.8640906339553,
+    "sigma": {
+     "a": 3.4052e-09,
+     "e": 1.8464e-09,
+     "i": 1.3933e-07,
+     "om": 1.6762e-06,
+     "w": 2.1805e-06,
+     "ma": 2.0465e-06
+    }
+   },
+   "sbdb_sha256": "9920c3af39e3a2091c74aad130666cca267a9640470bf1e2aeb99f6b9830c3bd",
+   "gm_km3_s2": 0.8810049600000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0667428
+  },
+  {
+   "number": 216,
+   "name": "Kleopatra",
+   "carry": {
+    "gm_km3_s2": 0.30968659200000004,
+    "gm_sigma_km3_s2": 0.01334856,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.795272753074668,
+    "e": 0.2501676832686795,
+    "i_deg": 13.11552664581115,
+    "Omega_deg": 215.3098461839713,
+    "omega_deg": 179.7697642293943,
+    "M_deg": 259.8567076625492,
+    "sigma": {
+     "a": 1.5049e-09,
+     "e": 2.3891e-09,
+     "i": 2.1377e-07,
+     "om": 1.1216e-06,
+     "w": 1.2881e-06,
+     "ma": 8.3388e-07
+    }
+   },
+   "sbdb_sha256": "4f2823a559a6fbac0955c34a165677e103bccf214304be1c4c062bee15d3c6ac",
+   "gm_km3_s2": 0.30968659200000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.01334856
+  },
+  {
+   "number": 221,
+   "name": "Eos",
+   "carry": {
+    "gm_km3_s2": 0.391780236,
+    "gm_sigma_km3_s2": 0.022692552,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.011901179820204,
+    "e": 0.1008881723322702,
+    "i_deg": 10.89071954273448,
+    "Omega_deg": 141.7109999877788,
+    "omega_deg": 192.428954778228,
+    "M_deg": 26.70213169054731,
+    "sigma": {
+     "a": 3.9113e-09,
+     "e": 1.904e-09,
+     "i": 1.2692e-07,
+     "om": 6.8853e-07,
+     "w": 1.555e-06,
+     "ma": 2.4467e-06
+    }
+   },
+   "sbdb_sha256": "c93da4b5be91bd542f3ed8a233bf8407f137008f99452cf967a093145fe35302",
+   "gm_km3_s2": 0.391780236,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.022692552
+  },
+  {
+   "number": 238,
+   "name": "Hypatia",
+   "carry": {
+    "gm_km3_s2": 0.32703972000000003,
+    "gm_sigma_km3_s2": 0.11346276000000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.904987318593216,
+    "e": 0.09169880307119407,
+    "i_deg": 12.4064644836153,
+    "Omega_deg": 183.7561008007812,
+    "omega_deg": 209.17904470228,
+    "M_deg": 167.752305867718,
+    "sigma": {
+     "a": 2.0602e-09,
+     "e": 1.3986e-09,
+     "i": 1.1424e-07,
+     "om": 4.9759e-07,
+     "w": 1.2301e-06,
+     "ma": 9.9513e-07
+    }
+   },
+   "sbdb_sha256": "db74b037a6df1eed0a90242ba149d58dd21c5a5f2eeffd6dd010f77b500f55b3",
+   "gm_km3_s2": 0.32703972000000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.11346276000000001
+  },
+  {
+   "number": 259,
+   "name": "Aletheia",
+   "carry": {
+    "gm_km3_s2": 0.519926412,
+    "gm_sigma_km3_s2": 0.028699404,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.133359570842072,
+    "e": 0.1300266613611644,
+    "i_deg": 10.80784437684164,
+    "Omega_deg": 86.77744807834668,
+    "omega_deg": 166.278571805952,
+    "M_deg": 64.00926485778794,
+    "sigma": {
+     "a": 4.3702e-09,
+     "e": 3.0331e-09,
+     "i": 1.602e-07,
+     "om": 1.069e-06,
+     "w": 1.6335e-06,
+     "ma": 1.6754e-06
+    }
+   },
+   "sbdb_sha256": "60f397cf7e71f1b27a1b43c751b7e4c2120c6639b1c9283a6c7cde6d7ef15f1e",
+   "gm_km3_s2": 0.519926412,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.028699404
+  },
+  {
+   "number": 334,
+   "name": "Chicago",
+   "carry": {
+    "gm_km3_s2": 0.337718568,
+    "gm_sigma_km3_s2": 0.375761964,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.940153287203673,
+    "e": 0.02840308359157031,
+    "i_deg": 4.716280594037484,
+    "Omega_deg": 129.0588585825251,
+    "omega_deg": 196.9161680528777,
+    "M_deg": 162.2151534844995,
+    "sigma": {
+     "a": 1.0343e-08,
+     "e": 2.8457e-09,
+     "i": 1.5104e-07,
+     "om": 1.283e-06,
+     "w": 6.2347e-06,
+     "ma": 7.5196e-06
+    }
+   },
+   "sbdb_sha256": "de0ca7c149f851397282df3ffcf99c30262e3e55532a515738932e7b8b5bbf51",
+   "gm_km3_s2": 0.337718568,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.375761964
+  },
+  {
+   "number": 346,
+   "name": "Hermentaria",
+   "carry": {
+    "gm_km3_s2": 0.422481924,
+    "gm_sigma_km3_s2": 0.012013704,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.795545518725141,
+    "e": 0.1025552343812682,
+    "i_deg": 8.757713910342186,
+    "Omega_deg": 91.84899176376122,
+    "omega_deg": 290.6448121321743,
+    "M_deg": 229.2112002241203,
+    "sigma": {
+     "a": 2.816e-09,
+     "e": 1.9162e-09,
+     "i": 1.8901e-07,
+     "om": 1.0698e-06,
+     "w": 1.6187e-06,
+     "ma": 9.6664e-07
+    }
+   },
+   "sbdb_sha256": "0e023e2146fcd4bf6b6ff8c068995ce35d90f1485518a3ab7d31c5b25767b7f3",
+   "gm_km3_s2": 0.422481924,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.012013704
+  },
+  {
+   "number": 354,
+   "name": "Eleonora",
+   "carry": {
+    "gm_km3_s2": 0.479213304,
+    "gm_sigma_km3_s2": 0.17152899600000002,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.800773088975334,
+    "e": 0.1118860451822694,
+    "i_deg": 18.36241201970215,
+    "Omega_deg": 140.2038651349806,
+    "omega_deg": 8.178638528008873,
+    "M_deg": 158.4005001833845,
+    "sigma": {
+     "a": 1.9739e-09,
+     "e": 2.7893e-09,
+     "i": 2.8725e-07,
+     "om": 9.1888e-07,
+     "w": 1.6985e-06,
+     "ma": 1.6969e-06
+    }
+   },
+   "sbdb_sha256": "b1b31021697bcb872c4109d9fdf54b48ebfa320d2fa9cfae6d9695feb1d38764",
+   "gm_km3_s2": 0.479213304,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.17152899600000002
+  },
+  {
+   "number": 356,
+   "name": "Liguria",
+   "carry": {
+    "gm_km3_s2": 0.522596124,
+    "gm_sigma_km3_s2": 0.1001142,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.753760526071217,
+    "e": 0.2420203225551148,
+    "i_deg": 8.207314383079561,
+    "Omega_deg": 354.444605253851,
+    "omega_deg": 79.27112220361875,
+    "M_deg": 83.78899337428896,
+    "sigma": {
+     "a": 2.4764e-09,
+     "e": 1.7624e-09,
+     "i": 1.7771e-07,
+     "om": 1.0567e-06,
+     "w": 1.2293e-06,
+     "ma": 1.4654e-06
+    }
+   },
+   "sbdb_sha256": "adb0595f575c5782a1133d76634e2b1575a62ba6a0205ab6f663f038bf6a3332",
+   "gm_km3_s2": 0.522596124,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.1001142
+  },
+  {
+   "number": 365,
+   "name": "Corduba",
+   "carry": {
+    "gm_km3_s2": 0.38977795200000004,
+    "gm_sigma_km3_s2": 0.06340566,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.803879548799542,
+    "e": 0.1552663368959883,
+    "i_deg": 12.79580450444012,
+    "Omega_deg": 185.1220221847584,
+    "omega_deg": 215.6308460251896,
+    "M_deg": 271.0055625270728,
+    "sigma": {
+     "a": 1.9777e-09,
+     "e": 1.1324e-09,
+     "i": 6.7724e-08,
+     "om": 3.4327e-07,
+     "w": 7.0197e-07,
+     "ma": 5.9607e-07
+    }
+   },
+   "sbdb_sha256": "a762d57fededfc65aa89088244a7fa18163b1796834d1d061d9c3f8344e7fb34",
+   "gm_km3_s2": 0.38977795200000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.06340566
+  },
+  {
+   "number": 372,
+   "name": "Palma",
+   "carry": {
+    "gm_km3_s2": 0.34372542,
+    "gm_sigma_km3_s2": 0.042715392000000005,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.162914137691428,
+    "e": 0.2523009173931769,
+    "i_deg": 23.78161637956993,
+    "Omega_deg": 327.2002166,
+    "omega_deg": 115.4462394362905,
+    "M_deg": 188.5935840802622,
+    "sigma": {
+     "a": 4.2263e-09,
+     "e": 1.9361e-09,
+     "i": 2.165e-07,
+     "om": 3.4187e-07,
+     "w": 6.124e-07,
+     "ma": 1.1076e-06
+    }
+   },
+   "sbdb_sha256": "d75c8ec4b3766c05f6cbd3c58042ab4187441a5dc703105b6dfb6ce99e8f511e",
+   "gm_km3_s2": 0.34372542,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.042715392000000005
+  },
+  {
+   "number": 375,
+   "name": "Ursula",
+   "carry": {
+    "gm_km3_s2": 0.5639766599999999,
+    "gm_sigma_km3_s2": 0.351067128,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.126752932220439,
+    "e": 0.1022269344434386,
+    "i_deg": 15.9415746468154,
+    "Omega_deg": 336.3825414933956,
+    "omega_deg": 341.3446508374436,
+    "M_deg": 40.50013344396248,
+    "sigma": {
+     "a": 3.89e-09,
+     "e": 2.937e-09,
+     "i": 1.7975e-07,
+     "om": 7.5233e-07,
+     "w": 1.6249e-06,
+     "ma": 2.0801e-06
+    }
+   },
+   "sbdb_sha256": "bc9f8a16af092203e116cc75aadd6291a4942304b1f80c9a37120c202bfb2fdf",
+   "gm_km3_s2": 0.5639766599999999,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.351067128
+  },
+  {
+   "number": 381,
+   "name": "Myrrha",
+   "carry": {
+    "gm_km3_s2": 0.612698904,
+    "gm_sigma_km3_s2": 0.05339424,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.229362507355652,
+    "e": 0.08860881405795723,
+    "i_deg": 12.6204656082182,
+    "Omega_deg": 124.7139749219599,
+    "omega_deg": 149.3135685103246,
+    "M_deg": 236.6921753766684,
+    "sigma": {
+     "a": 3.6967e-09,
+     "e": 1.5639e-09,
+     "i": 8.8118e-08,
+     "om": 3.9323e-07,
+     "w": 1.0382e-06,
+     "ma": 1.6383e-06
+    }
+   },
+   "sbdb_sha256": "6d9fbbebc3df453bcfa81e59f6d437d7ebc2e613c8a639a10c5620c1b6f0e56d",
+   "gm_km3_s2": 0.612698904,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.05339424
+  },
+  {
+   "number": 386,
+   "name": "Siegena",
+   "carry": {
+    "gm_km3_s2": 0.5432863920000001,
+    "gm_sigma_km3_s2": 0.10545362400000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.899009102760016,
+    "e": 0.1696377071657825,
+    "i_deg": 20.22161022886571,
+    "Omega_deg": 166.5880221735602,
+    "omega_deg": 221.298746535863,
+    "M_deg": 64.12236281745393,
+    "sigma": {
+     "a": 2.1184e-09,
+     "e": 1.4545e-09,
+     "i": 1.11e-07,
+     "om": 3.7688e-07,
+     "w": 7.1921e-07,
+     "ma": 1.2226e-06
+    }
+   },
+   "sbdb_sha256": "d8db78077b2c7556dc18491a8e8c24a88cbf0547a77a9c8ea3c7a7d67f5483a7",
+   "gm_km3_s2": 0.5432863920000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.10545362400000001
+  },
+  {
+   "number": 409,
+   "name": "Aspasia",
+   "carry": {
+    "gm_km3_s2": 0.78756504,
+    "gm_sigma_km3_s2": 0.15350844,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.57556237789346,
+    "e": 0.07347814270922698,
+    "i_deg": 11.28421775375333,
+    "Omega_deg": 242.0512725094965,
+    "omega_deg": 355.7196031529784,
+    "M_deg": 36.62703781853266,
+    "sigma": {
+     "a": 1.4688e-09,
+     "e": 2.3493e-09,
+     "i": 2.3067e-07,
+     "om": 6.9006e-07,
+     "w": 1.5888e-06,
+     "ma": 1.7932e-06
+    }
+   },
+   "sbdb_sha256": "81886fd40d70c6ed73315fe53b9fcc9537b5604551b55ac69f5216dfab2db5a4",
+   "gm_km3_s2": 0.78756504,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.15350844
+  },
+  {
+   "number": 410,
+   "name": "Chloris",
+   "carry": {
+    "gm_km3_s2": 0.416475072,
+    "gm_sigma_km3_s2": 0.02002284,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.728168652995956,
+    "e": 0.2389988726751897,
+    "i_deg": 10.9591437151967,
+    "Omega_deg": 96.91784703631656,
+    "omega_deg": 172.9169479872128,
+    "M_deg": 194.9879160814284,
+    "sigma": {
+     "a": 2.284e-09,
+     "e": 2.5824e-09,
+     "i": 1.309e-07,
+     "om": 6.0035e-07,
+     "w": 7.0675e-07,
+     "ma": 7.801e-07
+    }
+   },
+   "sbdb_sha256": "6c0f0debe7d2da3109bf64f3cf48c398327fff31a22e2f38bb4921105bed6721",
+   "gm_km3_s2": 0.416475072,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.02002284
+  },
+  {
+   "number": 420,
+   "name": "Bertholda",
+   "carry": {
+    "gm_km3_s2": 0.98779344,
+    "gm_sigma_km3_s2": 0.06006852,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.417658864253278,
+    "e": 0.02054918917796198,
+    "i_deg": 6.713201217323804,
+    "Omega_deg": 242.3084326139678,
+    "omega_deg": 221.2286146640427,
+    "M_deg": 76.17789221681623,
+    "sigma": {
+     "a": 5.1938e-09,
+     "e": 2.0839e-09,
+     "i": 1.5373e-07,
+     "om": 1.3483e-06,
+     "w": 7.073e-06,
+     "ma": 6.3047e-06
+    }
+   },
+   "sbdb_sha256": "17f8e1922196dc673a3a75d884f32c3ed1e68938cb107ff17dfa092f6eef4b75",
+   "gm_km3_s2": 0.98779344,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.06006852
+  },
+  {
+   "number": 423,
+   "name": "Diotima",
+   "carry": {
+    "gm_km3_s2": 0.46119274800000004,
+    "gm_sigma_km3_s2": 0.128813604,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.068328214044826,
+    "e": 0.03334784998044781,
+    "i_deg": 11.23947775913456,
+    "Omega_deg": 69.34769476592055,
+    "omega_deg": 199.2075847965479,
+    "M_deg": 178.6550416706666,
+    "sigma": {
+     "a": 2.776e-09,
+     "e": 1.9066e-09,
+     "i": 1.683e-07,
+     "om": 8.5943e-07,
+     "w": 3.7995e-06,
+     "ma": 3.2884e-06
+    }
+   },
+   "sbdb_sha256": "14a05f5fd9c015d7a95bebab8d72b2747251ae9bdf33fd202ae00c6b3d4c5668",
+   "gm_km3_s2": 0.46119274800000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.128813604
+  },
+  {
+   "number": 444,
+   "name": "Gyptis",
+   "carry": {
+    "gm_km3_s2": 0.70747368,
+    "gm_sigma_km3_s2": 0.18687984000000005,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.770907026907143,
+    "e": 0.1733239043732972,
+    "i_deg": 10.27309170178128,
+    "Omega_deg": 195.5887658028936,
+    "omega_deg": 154.8344377076347,
+    "M_deg": 61.52055148431429,
+    "sigma": {
+     "a": 2.7206e-09,
+     "e": 2.0578e-09,
+     "i": 1.7978e-07,
+     "om": 8.3347e-07,
+     "w": 1.0737e-06,
+     "ma": 1.616e-06
+    }
+   },
+   "sbdb_sha256": "91a62afd58645bbfa17a94bc2b993600b88ccb052b895419190d9ba62747a46a",
+   "gm_km3_s2": 0.70747368,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.18687984000000005
+  },
+  {
+   "number": 451,
+   "name": "Patientia",
+   "carry": {
+    "gm_km3_s2": 0.7274965200000001,
+    "gm_sigma_km3_s2": 0.35373684,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.064549440197316,
+    "e": 0.06946892307309008,
+    "i_deg": 15.20536616235175,
+    "Omega_deg": 88.99601802273945,
+    "omega_deg": 337.2313015814927,
+    "M_deg": 221.200830024932,
+    "sigma": {
+     "a": 3.4062e-09,
+     "e": 2.7214e-09,
+     "i": 2.2668e-07,
+     "om": 1.0158e-06,
+     "w": 2.3823e-06,
+     "ma": 2.3231e-06
+    }
+   },
+   "sbdb_sha256": "84e72d13475a8a8beac02e76cbed5c70e83fe7530a807426fab8b7d2e2bc407d",
+   "gm_km3_s2": 0.7274965200000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.35373684
+  },
+  {
+   "number": 469,
+   "name": "Argentina",
+   "carry": {
+    "gm_km3_s2": 0.30234488400000004,
+    "gm_sigma_km3_s2": 0.11746732800000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.179238277581448,
+    "e": 0.1616662345360539,
+    "i_deg": 11.45411079478729,
+    "Omega_deg": 332.6630272278447,
+    "omega_deg": 215.753027092153,
+    "M_deg": 51.68821828653014,
+    "sigma": {
+     "a": 3.8219e-09,
+     "e": 2.0214e-09,
+     "i": 8.631e-08,
+     "om": 4.962e-07,
+     "w": 7.1472e-07,
+     "ma": 8.5571e-07
+    }
+   },
+   "sbdb_sha256": "6003a95b252e93cee42a32bbc84d7023a7595822675384ebaa7c9b940ae62874",
+   "gm_km3_s2": 0.30234488400000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.11746732800000001
+  },
+  {
+   "number": 481,
+   "name": "Emita",
+   "carry": {
+    "gm_km3_s2": 0.385773384,
+    "gm_sigma_km3_s2": 0.09677706000000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.740629868141888,
+    "e": 0.1570045648110532,
+    "i_deg": 9.847815404251255,
+    "Omega_deg": 66.69444517372415,
+    "omega_deg": 348.9152213858983,
+    "M_deg": 204.2779051384688,
+    "sigma": {
+     "a": 1.0773e-09,
+     "e": 1.2151e-09,
+     "i": 9.5667e-08,
+     "om": 4.1286e-07,
+     "w": 4.6919e-07,
+     "ma": 6.4116e-07
+    }
+   },
+   "sbdb_sha256": "e5bd7cb549308a9735656eb1ab039f39b5ff6a7b2be94b83f8898414ac4ade75",
+   "gm_km3_s2": 0.385773384,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.09677706000000001
+  },
+  {
+   "number": 490,
+   "name": "Veritas",
+   "carry": {
+    "gm_km3_s2": 0.39978937200000003,
+    "gm_sigma_km3_s2": 0.148836444,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.175489543369528,
+    "e": 0.08838490781719929,
+    "i_deg": 9.2904696761313,
+    "Omega_deg": 178.0153911466139,
+    "omega_deg": 193.6204922627906,
+    "M_deg": 299.7147809746745,
+    "sigma": {
+     "a": 4.8922e-09,
+     "e": 1.5033e-09,
+     "i": 9.1923e-08,
+     "om": 4.9141e-07,
+     "w": 1.4284e-06,
+     "ma": 2.6271e-06
+    }
+   },
+   "sbdb_sha256": "17e718d632c1b940fb801b8452aad6b7043f37d10efed6fc12ef9dc0596c5a66",
+   "gm_km3_s2": 0.39978937200000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.148836444
+  },
+  {
+   "number": 491,
+   "name": "Carina",
+   "carry": {
+    "gm_km3_s2": 0.321700296,
+    "gm_sigma_km3_s2": 0.13014846,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.192727424389044,
+    "e": 0.0828413791923767,
+    "i_deg": 18.86437167621521,
+    "Omega_deg": 175.3116531524631,
+    "omega_deg": 230.3261511880629,
+    "M_deg": 200.867291884842,
+    "sigma": {
+     "a": 3.3842e-09,
+     "e": 1.9008e-09,
+     "i": 1.0487e-07,
+     "om": 2.3119e-07,
+     "w": 8.2191e-07,
+     "ma": 1.2701e-06
+    }
+   },
+   "sbdb_sha256": "4653b1610f91ab0d1b6076dc95bb3540a00ffcee3c052b6d7ff8dd1eb929a204",
+   "gm_km3_s2": 0.321700296,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.13014846
+  },
+  {
+   "number": 536,
+   "name": "Merapi",
+   "carry": {
+    "gm_km3_s2": 1.7419870800000001,
+    "gm_sigma_km3_s2": 0.31369116,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.506628213682359,
+    "e": 0.09096389753079363,
+    "i_deg": 19.35313354896425,
+    "Omega_deg": 58.99899281271217,
+    "omega_deg": 298.1339518245219,
+    "M_deg": 122.2823905344029,
+    "sigma": {
+     "a": 5.7793e-09,
+     "e": 2.5074e-09,
+     "i": 1.6878e-07,
+     "om": 3.8357e-07,
+     "w": 1.0308e-06,
+     "ma": 1.4402e-06
+    }
+   },
+   "sbdb_sha256": "e6cb339a19f0aa753c7ea4ffe00b0737b9f9ae8bf9c3e4cc0a62dd387f6a014e",
+   "gm_km3_s2": 1.7419870800000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.31369116
+  },
+  {
+   "number": 602,
+   "name": "Marianna",
+   "carry": {
+    "gm_km3_s2": 0.6807765600000001,
+    "gm_sigma_km3_s2": 0.0333714,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.079941850830811,
+    "e": 0.2519111193104534,
+    "i_deg": 15.11636462638957,
+    "Omega_deg": 331.387960141846,
+    "omega_deg": 45.54288758874593,
+    "M_deg": 171.6873356688123,
+    "sigma": {
+     "a": 3.033e-09,
+     "e": 1.7543e-09,
+     "i": 1.6814e-07,
+     "om": 3.9136e-07,
+     "w": 5.8809e-07,
+     "ma": 7.1636e-07
+    }
+   },
+   "sbdb_sha256": "3957a17221772528d7f4abe9ca85a68950e0552bfe08242fe7bd16a3477ec589",
+   "gm_km3_s2": 0.6807765600000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0333714
+  },
+  {
+   "number": 675,
+   "name": "Ludmilla",
+   "carry": {
+    "gm_km3_s2": 0.8009136,
+    "gm_sigma_km3_s2": 0.16018272,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.76726705392353,
+    "e": 0.2048416011448134,
+    "i_deg": 9.810812005638665,
+    "Omega_deg": 262.9879306865828,
+    "omega_deg": 152.3393975696633,
+    "M_deg": 149.2572869193396,
+    "sigma": {
+     "a": 1.4576e-09,
+     "e": 1.5966e-09,
+     "i": 1.4908e-07,
+     "om": 8.4043e-07,
+     "w": 9.2101e-07,
+     "ma": 5.9491e-07
+    }
+   },
+   "sbdb_sha256": "a8d2cc87cf6a26ea3bcaa1f5da216d67d8fc1f4325d5125193654fb6fcc529eb",
+   "gm_km3_s2": 0.8009136,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.16018272
+  },
+  {
+   "number": 690,
+   "name": "Wratislavia",
+   "carry": {
+    "gm_km3_s2": 0.85430784,
+    "gm_sigma_km3_s2": 0.02002284,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.152238320409291,
+    "e": 0.1757666909270071,
+    "i_deg": 11.24352526274033,
+    "Omega_deg": 253.0254229527476,
+    "omega_deg": 114.6206041870397,
+    "M_deg": 328.5036905892142,
+    "sigma": {
+     "a": 4.1365e-09,
+     "e": 1.7273e-09,
+     "i": 1.3098e-07,
+     "om": 6.016e-07,
+     "w": 9.7309e-07,
+     "ma": 1.7836e-06
+    }
+   },
+   "sbdb_sha256": "f3e53b65ca1726761593a80ea2a04a5b18dc6cad32d569151dbc2c5d993cc87b",
+   "gm_km3_s2": 0.85430784,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.02002284
+  },
+  {
+   "number": 702,
+   "name": "Alauda",
+   "carry": {
+    "gm_km3_s2": 0.40446136800000004,
+    "gm_sigma_km3_s2": 0.24027408,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.192259279464972,
+    "e": 0.01530795899426125,
+    "i_deg": 20.60267147332669,
+    "Omega_deg": 289.7115663410622,
+    "omega_deg": 352.2061045787191,
+    "M_deg": 141.4938414059353,
+    "sigma": {
+     "a": 3.4928e-09,
+     "e": 1.6361e-09,
+     "i": 1.1838e-07,
+     "om": 3.8567e-07,
+     "w": 7.9303e-06,
+     "ma": 7.3163e-06
+    }
+   },
+   "sbdb_sha256": "9cafcf05d467439f1335513f48e9bb4b47b727fe450e5a72d688c4ce46152e92",
+   "gm_km3_s2": 0.40446136800000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.24027408
+  },
+  {
+   "number": 769,
+   "name": "Tatjana",
+   "carry": {
+    "gm_km3_s2": 0.421147068,
+    "gm_sigma_km3_s2": 0.042715392000000005,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.169675269852662,
+    "e": 0.1865676829608234,
+    "i_deg": 7.367874610860795,
+    "Omega_deg": 38.3695452794657,
+    "omega_deg": 252.8762108881046,
+    "M_deg": 1.26449443930242,
+    "sigma": {
+     "a": 3.6423e-09,
+     "e": 1.4831e-09,
+     "i": 7.8415e-08,
+     "om": 4.7166e-07,
+     "w": 6.782e-07,
+     "ma": 1.5048e-06
+    }
+   },
+   "sbdb_sha256": "bce08d8ff65cc608965df5073c3df66c7a647ee67d60aa7d64531fda5074d79d",
+   "gm_km3_s2": 0.421147068,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.042715392000000005
+  },
+  {
+   "number": 790,
+   "name": "Pretoria",
+   "carry": {
+    "gm_km3_s2": 0.305682024,
+    "gm_sigma_km3_s2": 0.018687984000000005,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.401044973028204,
+    "e": 0.1564468044462535,
+    "i_deg": 20.56580527879378,
+    "Omega_deg": 251.7984684918095,
+    "omega_deg": 37.47451863225345,
+    "M_deg": 292.6712016529564,
+    "sigma": {
+     "a": 5.1887e-09,
+     "e": 2.4382e-09,
+     "i": 1.6182e-07,
+     "om": 3.8541e-07,
+     "w": 7.6808e-07,
+     "ma": 1.7456e-06
+    }
+   },
+   "sbdb_sha256": "c4a296f6f065e468b5f11e0ae4b880dac7bce1212ab31cbf856e7228a4fb925f",
+   "gm_km3_s2": 0.305682024,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.018687984000000005
+  },
+  {
+   "number": 804,
+   "name": "Hispania",
+   "carry": {
+    "gm_km3_s2": 0.333714,
+    "gm_sigma_km3_s2": 0.118802184,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.8376031031082,
+    "e": 0.1415578776182301,
+    "i_deg": 15.38610275605695,
+    "Omega_deg": 347.5368147990517,
+    "omega_deg": 343.7698703542541,
+    "M_deg": 300.6955742196147,
+    "sigma": {
+     "a": 3.2211e-09,
+     "e": 2.4623e-09,
+     "i": 1.8308e-07,
+     "om": 6.159e-07,
+     "w": 9.6324e-07,
+     "ma": 1.3137e-06
+    }
+   },
+   "sbdb_sha256": "1ecb5d3fd0e980acfbf3d3434ff4928d96741e0fe1643651cb539d79c637b697",
+   "gm_km3_s2": 0.333714,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.118802184
+  },
+  {
+   "number": 895,
+   "name": "Helio",
+   "carry": {
+    "gm_km3_s2": 0.6587514360000001,
+    "gm_sigma_km3_s2": 0.40379394,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.204153396499608,
+    "e": 0.1423496571097941,
+    "i_deg": 26.08641840055616,
+    "Omega_deg": 264.5430016695293,
+    "omega_deg": 177.0903903605531,
+    "M_deg": 141.3536056614826,
+    "sigma": {
+     "a": 3.761e-09,
+     "e": 1.6969e-09,
+     "i": 1.302e-07,
+     "om": 2.397e-07,
+     "w": 7.6292e-07,
+     "ma": 6.2001e-07
+    }
+   },
+   "sbdb_sha256": "c6239b29591e5db22f63aa60ec9c13d56d57c0c1e9aa3c90d3dc1326cd03142e",
+   "gm_km3_s2": 0.6587514360000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.40379394
+  },
+  {
+   "number": 1015,
+   "name": "Christa",
+   "carry": {
+    "gm_km3_s2": 0.31836315600000004,
+    "gm_sigma_km3_s2": 0.045385104,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.204343670021659,
+    "e": 0.08925408233402535,
+    "i_deg": 9.448613586870762,
+    "Omega_deg": 120.1151769216373,
+    "omega_deg": 287.4895484733296,
+    "M_deg": 26.38220080939611,
+    "sigma": {
+     "a": 2.6298e-09,
+     "e": 1.8159e-09,
+     "i": 8.2002e-08,
+     "om": 3.6593e-07,
+     "w": 7.423e-07,
+     "ma": 1.0336e-06
+    }
+   },
+   "sbdb_sha256": "92b2629beaf73e1bacd56b2c4b7a3f87655fb9db77da4f74acb6a89ea37715ad",
+   "gm_km3_s2": 0.31836315600000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.045385104
+  },
+  {
+   "number": 1021,
+   "name": "Flammario",
+   "carry": {
+    "gm_km3_s2": 0.34305799200000003,
+    "gm_sigma_km3_s2": 0.008009136,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.739680984682626,
+    "e": 0.2837410306058176,
+    "i_deg": 15.85882644338548,
+    "Omega_deg": 115.3855158282994,
+    "omega_deg": 286.7702455303042,
+    "M_deg": 303.7068872104899,
+    "sigma": {
+     "a": 1.9225e-09,
+     "e": 1.4721e-09,
+     "i": 6.6462e-08,
+     "om": 2.6151e-07,
+     "w": 3.5501e-07,
+     "ma": 6.6525e-07
+    }
+   },
+   "sbdb_sha256": "34090cdfe69238977c49b47376705cd88bec762d807d5777e1b84b6558541fb9",
+   "gm_km3_s2": 0.34305799200000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.008009136
+  },
+  {
+   "number": 1686,
+   "name": "De Sitter",
+   "carry": {
+    "gm_km3_s2": 0.45118132800000005,
+    "gm_sigma_km3_s2": 0.21224210400000001,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.163504684017963,
+    "e": 0.1582199022864261,
+    "i_deg": 0.6159180511061498,
+    "Omega_deg": 6.317854752291995,
+    "omega_deg": 294.5266387814207,
+    "M_deg": 98.47509302940745,
+    "sigma": {
+     "a": 1.4763e-09,
+     "e": 6.4184e-10,
+     "i": 4.662e-08,
+     "om": 3.303e-06,
+     "w": 3.3574e-06,
+     "ma": 2.6318e-07
+    }
+   },
+   "sbdb_sha256": "c92c1203a72dc958c7631a639cf8e40fc1e691e4d3d25f26e27d583121163f5c",
+   "gm_km3_s2": 0.45118132800000005,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.21224210400000001
+  }
+ ],
+ "dropped": [
+  {
+   "number": 17,
+   "name": "Thetis",
+   "carry": {
+    "gm_km3_s2": 0.088767924,
+    "gm_sigma_km3_s2": 0.008009136,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.472940913497992,
+    "e": 0.1308313112496651,
+    "i_deg": 5.596114790681483,
+    "Omega_deg": 125.4957513050139,
+    "omega_deg": 136.1611177282177,
+    "M_deg": 243.0705750331506,
+    "sigma": {
+     "a": 1.3424e-09,
+     "e": 2.224e-09,
+     "i": 2.0443e-07,
+     "om": 2.113e-06,
+     "w": 2.3654e-06,
+     "ma": 1.4195e-06
+    }
+   },
+   "sbdb_sha256": "41a10e49f234692acba33d70a7a0475420c2af0383d8bca64a2bbfba5073bb02",
+   "gm_km3_s2": 0.088767924,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.008009136,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 18,
+   "name": "Melpomene",
+   "carry": {
+    "gm_km3_s2": 0.214911816,
+    "gm_sigma_km3_s2": 0.08543078400000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.295822282563513,
+    "e": 0.2178488509329465,
+    "i_deg": 10.1310163819829,
+    "Omega_deg": 150.3244290841689,
+    "omega_deg": 228.030483417504,
+    "M_deg": 283.9541873221012,
+    "sigma": {
+     "a": 1.0614e-09,
+     "e": 2.885e-09,
+     "i": 2.7281e-07,
+     "om": 1.8902e-06,
+     "w": 2.0477e-06,
+     "ma": 1.1118e-06
+    }
+   },
+   "sbdb_sha256": "ae187004ff9181f7957cad2db03bb69c4a35b5c1709b70c669ec016786cb07bb",
+   "gm_km3_s2": 0.214911816,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.08543078400000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 21,
+   "name": "Lutetia",
+   "carry": {
+    "gm_km3_s2": 0.11346276000000001,
+    "gm_sigma_km3_s2": 0.0006674280000000001,
+    "density_rank": "A"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": 0.1134,
+   "sbdb_gm_ref": "Patzold et al., Science 334, 491, 2011",
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.434430742712361,
+    "e": 0.1647703512177245,
+    "i_deg": 3.064452891064415,
+    "Omega_deg": 80.83855721319993,
+    "omega_deg": 249.8802780888828,
+    "M_deg": 298.7726414605465,
+    "sigma": {
+     "a": 1.3696e-09,
+     "e": 2.0501e-09,
+     "i": 2.2544e-07,
+     "om": 3.2721e-06,
+     "w": 3.3777e-06,
+     "ma": 1.0716e-06
+    }
+   },
+   "sbdb_sha256": "c1cca68770e706dba18c22a9962c1c00fdc1996e33081f75410c362356ba93f4",
+   "gm_km3_s2": 0.1134,
+   "gm_source": "SBDB phys-par (Patzold et al., Science 334, 491, 2011)",
+   "gm_sigma_km3_s2": null,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 23,
+   "name": "Thalia",
+   "carry": {
+    "gm_km3_s2": 0.13081588800000002,
+    "gm_sigma_km3_s2": 0.006006852,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.628661689016325,
+    "e": 0.2313134694258691,
+    "i_deg": 10.10773332538056,
+    "Omega_deg": 66.47953992678453,
+    "omega_deg": 61.67082422213203,
+    "M_deg": 216.4025307348911,
+    "sigma": {
+     "a": 1.7743e-09,
+     "e": 2.4213e-09,
+     "i": 2.6872e-07,
+     "om": 1.346e-06,
+     "w": 1.5297e-06,
+     "ma": 1.2531e-06
+    }
+   },
+   "sbdb_sha256": "af5e829ee4671b4f86e8ab22a0fdf4f9c1578d95b9ef3337efe04528c2e4bf0e",
+   "gm_km3_s2": 0.13081588800000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.006006852,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 25,
+   "name": "Phocaea",
+   "carry": {
+    "gm_km3_s2": 0.0399789372,
+    "gm_sigma_km3_s2": 0.004004568,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.40114332427306,
+    "e": 0.2537701746035801,
+    "i_deg": 21.59941426226993,
+    "Omega_deg": 214.06371877054,
+    "omega_deg": 90.32439007231996,
+    "M_deg": 142.1223943702816,
+    "sigma": {
+     "a": 1.1903e-09,
+     "e": 2.5658e-09,
+     "i": 1.387e-07,
+     "om": 5.9953e-07,
+     "w": 7.3236e-07,
+     "ma": 9.755e-07
+    }
+   },
+   "sbdb_sha256": "09909c2455b0c798c244201a50e11e299f8fe3bfcfeabb1a1a9406f9ab48008a",
+   "gm_km3_s2": 0.0399789372,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.004004568,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 26,
+   "name": "Proserpina",
+   "carry": {
+    "gm_km3_s2": 0.0499236144,
+    "gm_sigma_km3_s2": 0.059734805999999994,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.655079521758144,
+    "e": 0.08870767585577567,
+    "i_deg": 3.554542314548987,
+    "Omega_deg": 45.68422654237695,
+    "omega_deg": 196.120522604508,
+    "M_deg": 335.1035019975895,
+    "sigma": {
+     "a": 2.1478e-09,
+     "e": 1.8436e-09,
+     "i": 1.5523e-07,
+     "om": 2.288e-06,
+     "w": 2.5215e-06,
+     "ma": 1.1665e-06
+    }
+   },
+   "sbdb_sha256": "64a51d958a84d4e54cac3b73521530e6e4bbe63a920a231db7aca8d6e76c2fa8",
+   "gm_km3_s2": 0.0499236144,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.059734805999999994,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 27,
+   "name": "Euterpe",
+   "carry": {
+    "gm_km3_s2": 0.111460476,
+    "gm_sigma_km3_s2": 0.067410228,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.346884024467284,
+    "e": 0.1715623980860491,
+    "i_deg": 1.583321156588389,
+    "Omega_deg": 94.76696742244124,
+    "omega_deg": 356.6133131742698,
+    "M_deg": 327.7244816373419,
+    "sigma": {
+     "a": 1.2299e-09,
+     "e": 2.763e-09,
+     "i": 2.8402e-07,
+     "om": 1.1085e-05,
+     "w": 1.1127e-05,
+     "ma": 1.2401e-06
+    }
+   },
+   "sbdb_sha256": "85f5f7985cd716d77433eaeea2952821746dcc2f1a51c3fe30e87085a82174c8",
+   "gm_km3_s2": 0.111460476,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.067410228,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 28,
+   "name": "Bellona",
+   "carry": {
+    "gm_km3_s2": 0.174866136,
+    "gm_sigma_km3_s2": 0.01001142,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.777833435241482,
+    "e": 0.1489547589190286,
+    "i_deg": 9.42321884188491,
+    "Omega_deg": 144.1471861459711,
+    "omega_deg": 343.5423222031744,
+    "M_deg": 107.9669976346639,
+    "sigma": {
+     "a": 1.9382e-09,
+     "e": 2.0308e-09,
+     "i": 1.897e-07,
+     "om": 1.1845e-06,
+     "w": 1.4148e-06,
+     "ma": 1.287e-06
+    }
+   },
+   "sbdb_sha256": "d0bd59071fae0f3dec650374d7075a091132fd0bab17028e436fb191c2d137eb",
+   "gm_km3_s2": 0.174866136,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.01001142,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 30,
+   "name": "Urania",
+   "carry": {
+    "gm_km3_s2": 0.116132472,
+    "gm_sigma_km3_s2": 0.032703972000000005,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.365359113065851,
+    "e": 0.1266409983482966,
+    "i_deg": 2.093694210980174,
+    "Omega_deg": 307.3953466216514,
+    "omega_deg": 87.22809491859155,
+    "M_deg": 13.67314014299938,
+    "sigma": {
+     "a": 1.28e-09,
+     "e": 2.2694e-09,
+     "i": 2.3002e-07,
+     "om": 6.4684e-06,
+     "w": 6.5896e-06,
+     "ma": 1.2172e-06
+    }
+   },
+   "sbdb_sha256": "a47ce7696d5c924a30129913e18f905b79ca58bac5017b48466f56cd18454ae4",
+   "gm_km3_s2": 0.116132472,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.032703972000000005,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 34,
+   "name": "Circe",
+   "carry": {
+    "gm_km3_s2": 0.24427864800000001,
+    "gm_sigma_km3_s2": 0.002002284,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.687844372557575,
+    "e": 0.1064972432050406,
+    "i_deg": 5.497416761706275,
+    "Omega_deg": 184.2457185289159,
+    "omega_deg": 329.2602276707605,
+    "M_deg": 350.0924951152569,
+    "sigma": {
+     "a": 2.0772e-09,
+     "e": 1.5703e-09,
+     "i": 1.0432e-07,
+     "om": 1.4515e-06,
+     "w": 1.6862e-06,
+     "ma": 1.1125e-06
+    }
+   },
+   "sbdb_sha256": "a31a0f5dd2d0e7883087bb636a0f215f577d043aadd1763660e2b9c9c55f33a7",
+   "gm_km3_s2": 0.24427864800000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.002002284,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 36,
+   "name": "Atalante",
+   "carry": {
+    "gm_km3_s2": 0.28832889600000006,
+    "gm_sigma_km3_s2": 0.25362264,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.744679178114011,
+    "e": 0.3061958546323982,
+    "i_deg": 18.3735908772913,
+    "Omega_deg": 358.1622489750873,
+    "omega_deg": 47.75951693374971,
+    "M_deg": 142.9368363985319,
+    "sigma": {
+     "a": 1.8994e-09,
+     "e": 1.7553e-09,
+     "i": 1.2826e-07,
+     "om": 3.157e-07,
+     "w": 4.277e-07,
+     "ma": 7.7193e-07
+    }
+   },
+   "sbdb_sha256": "d4495922ba779c09352fb954215162041edbae9cb7194597e7d7a5e54733a575",
+   "gm_km3_s2": 0.28832889600000006,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.25362264,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 42,
+   "name": "Isis",
+   "carry": {
+    "gm_km3_s2": 0.10545362400000001,
+    "gm_sigma_km3_s2": 0.034706256000000005,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.444824294898606,
+    "e": 0.2220266867918745,
+    "i_deg": 8.503353806348457,
+    "Omega_deg": 84.14514538470614,
+    "omega_deg": 237.6169681639933,
+    "M_deg": 154.3578773888165,
+    "sigma": {
+     "a": 1.3893e-09,
+     "e": 2.3612e-09,
+     "i": 2.077e-07,
+     "om": 1.655e-06,
+     "w": 1.7327e-06,
+     "ma": 1.0719e-06
+    }
+   },
+   "sbdb_sha256": "d9b33fa2446b672a24d3a0b49f5b6286df9d5fe4acc01ebc06ef20795cf4d628",
+   "gm_km3_s2": 0.10545362400000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.034706256000000005,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 43,
+   "name": "Ariadne",
+   "carry": {
+    "gm_km3_s2": 0.080758788,
+    "gm_sigma_km3_s2": 0.014683416000000001,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.204374883093808,
+    "e": 0.1676991165387822,
+    "i_deg": 3.468667281325155,
+    "Omega_deg": 264.7390407910616,
+    "omega_deg": 16.30999193486588,
+    "M_deg": 201.5447684432557,
+    "sigma": {
+     "a": 1.3656e-09,
+     "e": 2.0546e-09,
+     "i": 1.8819e-07,
+     "om": 2.5088e-06,
+     "w": 2.6146e-06,
+     "ma": 1.2727e-06
+    }
+   },
+   "sbdb_sha256": "4a63b579fd8e73c9d50d03c988cbd166db18b36a18f78b17dbea4e38ae1e2c50",
+   "gm_km3_s2": 0.080758788,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.014683416000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 47,
+   "name": "Aglaja",
+   "carry": {
+    "gm_km3_s2": 0.2169141,
+    "gm_sigma_km3_s2": 0.112127904,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.879257574140958,
+    "e": 0.1340448578355385,
+    "i_deg": 4.972414108319288,
+    "Omega_deg": 2.672536371149811,
+    "omega_deg": 316.2821350252433,
+    "M_deg": 214.6088619915926,
+    "sigma": {
+     "a": 2.522e-09,
+     "e": 1.7332e-09,
+     "i": 1.0945e-07,
+     "om": 1.2812e-06,
+     "w": 1.5105e-06,
+     "ma": 8.6198e-07
+    }
+   },
+   "sbdb_sha256": "d8d57ee0fabc1a031d183cb0d3d09164980fe6fea79195923ca09e4ca35100fd",
+   "gm_km3_s2": 0.2169141,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.112127904,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 49,
+   "name": "Pales",
+   "carry": {
+    "gm_km3_s2": 0.281654616,
+    "gm_sigma_km3_s2": 0.14349702,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.097300693957786,
+    "e": 0.221306950927048,
+    "i_deg": 3.201599010467216,
+    "Omega_deg": 284.9836521464374,
+    "omega_deg": 113.4832657254078,
+    "M_deg": 349.0858321084791,
+    "sigma": {
+     "a": 3.4342e-09,
+     "e": 2.1768e-09,
+     "i": 1.1889e-07,
+     "om": 3.0856e-06,
+     "w": 3.1997e-06,
+     "ma": 1.4522e-06
+    }
+   },
+   "sbdb_sha256": "14f0701ec1fe1bb7d34c1c2cc86692d4bfb6ae0894fcf4a9bf4040676db0590d",
+   "gm_km3_s2": 0.281654616,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.14349702,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 50,
+   "name": "Virginia",
+   "carry": {
+    "gm_km3_s2": 0.15417586800000002,
+    "gm_sigma_km3_s2": 0.046719960000000005,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.651001572157452,
+    "e": 0.2845060892091339,
+    "i_deg": 2.839166950111937,
+    "Omega_deg": 173.4474858722075,
+    "omega_deg": 200.0973155869434,
+    "M_deg": 32.27864425081964,
+    "sigma": {
+     "a": 1.5245e-09,
+     "e": 1.4398e-09,
+     "i": 7.8353e-08,
+     "om": 1.067e-06,
+     "w": 1.0596e-06,
+     "ma": 7.5454e-07
+    }
+   },
+   "sbdb_sha256": "b95baa43f35c1c37f163208eda4a317841449830890d6d1878fdbc51babf47d0",
+   "gm_km3_s2": 0.15417586800000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.046719960000000005,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 51,
+   "name": "Nemausa",
+   "carry": {
+    "gm_km3_s2": 0.165522144,
+    "gm_sigma_km3_s2": 0.057398808,
+    "density_rank": "C"
+   },
+   "bc2017": {
+    "gm_km3_s2": 0.2747147508854484,
+    "gm_sigma_km3_s2": 0.04047729421259023
+   },
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.365929555916726,
+    "e": 0.0660170463552315,
+    "i_deg": 9.972592787646118,
+    "Omega_deg": 175.8752489209926,
+    "omega_deg": 2.397711531037389,
+    "M_deg": 80.61019213271818,
+    "sigma": {
+     "a": 9.4409e-10,
+     "e": 1.8711e-09,
+     "i": 1.7455e-07,
+     "om": 1.1139e-06,
+     "w": 1.9086e-06,
+     "ma": 1.6776e-06
+    }
+   },
+   "sbdb_sha256": "9fa030aa2f7dd41565dbc7dab3ad6574e5b6171610b19ed78e0b99c1f03be825",
+   "gm_km3_s2": 0.2747147508854484,
+   "gm_source": "Baer & Chesley 2017 Table 1 Average",
+   "gm_sigma_km3_s2": 0.04047729421259023,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 59,
+   "name": "Elpis",
+   "carry": {
+    "gm_km3_s2": 0.2002284,
+    "gm_sigma_km3_s2": 0.0333714,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.713148246917561,
+    "e": 0.1164669406989657,
+    "i_deg": 8.648807440022068,
+    "Omega_deg": 169.9099501700256,
+    "omega_deg": 211.1667320131904,
+    "M_deg": 12.36735559980319,
+    "sigma": {
+     "a": 2.203e-09,
+     "e": 1.9176e-09,
+     "i": 1.4619e-07,
+     "om": 7.3576e-07,
+     "w": 1.0825e-06,
+     "ma": 1.2351e-06
+    }
+   },
+   "sbdb_sha256": "4769028107e6801e7b4796af2a8a34ab40f89d234d911b3ac4c699432b9d6942",
+   "gm_km3_s2": 0.2002284,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0333714,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 60,
+   "name": "Echo",
+   "carry": {
+    "gm_km3_s2": 0.021023982,
+    "gm_sigma_km3_s2": 0.0021357696000000002,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.392965318908073,
+    "e": 0.1843626927698913,
+    "i_deg": 3.600036667323514,
+    "Omega_deg": 191.5141603553946,
+    "omega_deg": 270.9033691566357,
+    "M_deg": 181.2985198322722,
+    "sigma": {
+     "a": 1.5687e-09,
+     "e": 2.2484e-09,
+     "i": 1.1399e-07,
+     "om": 1.7377e-06,
+     "w": 1.7866e-06,
+     "ma": 1.0084e-06
+    }
+   },
+   "sbdb_sha256": "181f86f22257b02eb4c3a804a18dd98fe374541b5a7d2cf599ef6db4d222aa28",
+   "gm_km3_s2": 0.021023982,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0021357696000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 61,
+   "name": "Danae",
+   "carry": {
+    "gm_km3_s2": 0.192886692,
+    "gm_sigma_km3_s2": 0.18554498400000002,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.984345021241406,
+    "e": 0.1636408930579798,
+    "i_deg": 18.20613258275143,
+    "Omega_deg": 333.5438212780651,
+    "omega_deg": 12.88165233511756,
+    "M_deg": 48.64916964313294,
+    "sigma": {
+     "a": 3.6187e-09,
+     "e": 2.2215e-09,
+     "i": 1.5716e-07,
+     "om": 5.9501e-07,
+     "w": 1.0702e-06,
+     "ma": 1.8181e-06
+    }
+   },
+   "sbdb_sha256": "d2809a42e5972d985ac01af0da0f922cba824be916cefa3190cb86e5a7051017",
+   "gm_km3_s2": 0.192886692,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.18554498400000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 63,
+   "name": "Ausonia",
+   "carry": {
+    "gm_km3_s2": 0.10211648400000001,
+    "gm_sigma_km3_s2": 0.01001142,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.394202358351729,
+    "e": 0.1281448673622239,
+    "i_deg": 5.773499312340844,
+    "Omega_deg": 337.6839381773927,
+    "omega_deg": 295.5511288649556,
+    "M_deg": 111.3841108395656,
+    "sigma": {
+     "a": 1.4279e-09,
+     "e": 1.9727e-09,
+     "i": 1.8822e-07,
+     "om": 2.0084e-06,
+     "w": 2.2785e-06,
+     "ma": 1.6314e-06
+    }
+   },
+   "sbdb_sha256": "f11ffbf7b74ad161e1c36d3f10f9ed9a7e11e22c91b23edccd8083aae90f5acb",
+   "gm_km3_s2": 0.10211648400000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.01001142,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 67,
+   "name": "Asia",
+   "carry": {
+    "gm_km3_s2": 0.068745084,
+    "gm_sigma_km3_s2": 0.00667428,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.421169242561504,
+    "e": 0.186183706507439,
+    "i_deg": 6.026379638626945,
+    "Omega_deg": 202.2244983612501,
+    "omega_deg": 107.6780991645414,
+    "M_deg": 237.7590365782546,
+    "sigma": {
+     "a": 1.3928e-09,
+     "e": 2.1115e-09,
+     "i": 1.5286e-07,
+     "om": 1.1241e-06,
+     "w": 1.2536e-06,
+     "ma": 8.9866e-07
+    }
+   },
+   "sbdb_sha256": "6cf68723adbd2e4691cc779f8e9e38f84680e0f36d888f82f8118ffb1ea6c46e",
+   "gm_km3_s2": 0.068745084,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.00667428,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 68,
+   "name": "Leto",
+   "carry": {
+    "gm_km3_s2": 0.21891638400000002,
+    "gm_sigma_km3_s2": 0.12681132,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.784554482930353,
+    "e": 0.1844379754287187,
+    "i_deg": 7.957207397005328,
+    "Omega_deg": 44.02616709105022,
+    "omega_deg": 305.1071115469616,
+    "M_deg": 92.90623323441685,
+    "sigma": {
+     "a": 2.4806e-09,
+     "e": 1.8693e-09,
+     "i": 1.5058e-07,
+     "om": 1.2991e-06,
+     "w": 1.4766e-06,
+     "ma": 1.5829e-06
+    }
+   },
+   "sbdb_sha256": "b9bb690501c9f7bb9bf52487ed4ff0cc196bfb4f9b9462c37e170f70d981305f",
+   "gm_km3_s2": 0.21891638400000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.12681132,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 70,
+   "name": "Panopaea",
+   "carry": {
+    "gm_km3_s2": 0.288996324,
+    "gm_sigma_km3_s2": 0.07274965200000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.613971849818913,
+    "e": 0.1831104857559199,
+    "i_deg": 11.59605213234428,
+    "Omega_deg": 47.6384047527252,
+    "omega_deg": 255.4013247244292,
+    "M_deg": 316.2647666787974,
+    "sigma": {
+     "a": 1.4143e-09,
+     "e": 2.1134e-09,
+     "i": 1.71e-07,
+     "om": 7.6394e-07,
+     "w": 9.879e-07,
+     "ma": 8.5107e-07
+    }
+   },
+   "sbdb_sha256": "3a772e8647470c74b9fed575780b97f547496778813dd9febe6612c0b2c5737e",
+   "gm_km3_s2": 0.288996324,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.07274965200000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 72,
+   "name": "Feronia",
+   "carry": {
+    "gm_km3_s2": 0.221586096,
+    "gm_sigma_km3_s2": 0.566646372,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.265949724220728,
+    "e": 0.1213305393394305,
+    "i_deg": 5.418060632884509,
+    "Omega_deg": 207.9253574169567,
+    "omega_deg": 102.6782034373694,
+    "M_deg": 38.12231131324369,
+    "sigma": {
+     "a": 1.0929e-09,
+     "e": 1.5385e-09,
+     "i": 1.2874e-07,
+     "om": 1.2664e-06,
+     "w": 1.456e-06,
+     "ma": 1.1317e-06
+    }
+   },
+   "sbdb_sha256": "8d2abb080d6600b06ee7b09d7eac6a54cb6d4cfe16a94de5d6b70f777b62d37f",
+   "gm_km3_s2": 0.221586096,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.566646372,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 76,
+   "name": "Freia",
+   "carry": {
+    "gm_km3_s2": 0.13148331600000002,
+    "gm_sigma_km3_s2": 0.28031976000000003,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.408418372098532,
+    "e": 0.1677050828681318,
+    "i_deg": 2.123646662318344,
+    "Omega_deg": 204.2705686484267,
+    "omega_deg": 252.2840974555892,
+    "M_deg": 330.7604508584464,
+    "sigma": {
+     "a": 5.1261e-09,
+     "e": 3.2248e-09,
+     "i": 1.1732e-07,
+     "om": 5.0119e-06,
+     "w": 5.0551e-06,
+     "ma": 1.3945e-06
+    }
+   },
+   "sbdb_sha256": "537e45b580798e618d91364ee413a1ec10352753d0a0149977e6df891c31339d",
+   "gm_km3_s2": 0.13148331600000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.28031976000000003,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 77,
+   "name": "Frigga",
+   "carry": {
+    "gm_km3_s2": 0.116132472,
+    "gm_sigma_km3_s2": 0.045385104,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.667697014133035,
+    "e": 0.1333978875541836,
+    "i_deg": 2.421051436650346,
+    "Omega_deg": 1.04719429255203,
+    "omega_deg": 61.13316917381107,
+    "M_deg": 152.0852978616649,
+    "sigma": {
+     "a": 1.8913e-09,
+     "e": 2.0934e-09,
+     "i": 9.6872e-08,
+     "om": 3.0595e-06,
+     "w": 3.1489e-06,
+     "ma": 1.2608e-06
+    }
+   },
+   "sbdb_sha256": "fe25bdab125fb6ac5648c0489c87e3b3da5304214bd307432ca5647324d5e85c",
+   "gm_km3_s2": 0.116132472,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.045385104,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 78,
+   "name": "Diana",
+   "carry": {
+    "gm_km3_s2": 0.084763356,
+    "gm_sigma_km3_s2": 0.008676564000000001,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.62254755849618,
+    "e": 0.2035329971843806,
+    "i_deg": 8.679488626390867,
+    "Omega_deg": 333.2839444269683,
+    "omega_deg": 153.3191429720882,
+    "M_deg": 201.4250721485529,
+    "sigma": {
+     "a": 2.2422e-09,
+     "e": 1.7826e-09,
+     "i": 1.9963e-07,
+     "om": 1.2734e-06,
+     "w": 1.5563e-06,
+     "ma": 1.604e-06
+    }
+   },
+   "sbdb_sha256": "5dc3c99483b82782baaa138f46d0645a033ae20dacb227e3ec49ffcd09610973",
+   "gm_km3_s2": 0.084763356,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.008676564000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 84,
+   "name": "Klio",
+   "carry": {
+    "gm_km3_s2": 0.0365083116,
+    "gm_sigma_km3_s2": 0.0270975768,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.363289941901141,
+    "e": 0.2354807479382093,
+    "i_deg": 9.314304690981094,
+    "Omega_deg": 327.4864830955402,
+    "omega_deg": 15.19102274911641,
+    "M_deg": 93.07421225321939,
+    "sigma": {
+     "a": 9.9185e-10,
+     "e": 1.4388e-09,
+     "i": 1.1823e-07,
+     "om": 5.0247e-07,
+     "w": 5.8786e-07,
+     "ma": 8.9013e-07
+    }
+   },
+   "sbdb_sha256": "2ac833b14fd413d8a2b0aca10754d3aeadc12d12837125c30e3ba3268efab4ca",
+   "gm_km3_s2": 0.0365083116,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0270975768,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 85,
+   "name": "Io",
+   "carry": {
+    "gm_km3_s2": 0.17152899600000002,
+    "gm_sigma_km3_s2": 0.098779344,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.653506703108166,
+    "e": 0.192988998360535,
+    "i_deg": 11.95949614447063,
+    "Omega_deg": 203.0359427344125,
+    "omega_deg": 122.9626573663393,
+    "M_deg": 93.83603160975231,
+    "sigma": {
+     "a": 1.5782e-09,
+     "e": 1.7486e-09,
+     "i": 1.3731e-07,
+     "om": 5.3093e-07,
+     "w": 6.9035e-07,
+     "ma": 9.3099e-07
+    }
+   },
+   "sbdb_sha256": "84f349b1a26db974b4a85a61ffeb263cd2427f2fb116ed7d1cc8e13f4eba2ee4",
+   "gm_km3_s2": 0.17152899600000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.098779344,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 90,
+   "name": "Antiope",
+   "carry": {
+    "gm_km3_s2": 0.05539652400000001,
+    "gm_sigma_km3_s2": 0.0013348560000000002,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.140656864146724,
+    "e": 0.1727452854298038,
+    "i_deg": 2.205423425787778,
+    "Omega_deg": 69.88563760208591,
+    "omega_deg": 244.3791532887398,
+    "M_deg": 244.5300509432576,
+    "sigma": {
+     "a": 3.2673e-09,
+     "e": 2.0393e-09,
+     "i": 1.0726e-07,
+     "om": 2.9382e-06,
+     "w": 3.0085e-06,
+     "ma": 1.2286e-06
+    }
+   },
+   "sbdb_sha256": "60f9a1ba4b5ffbe2c9eaad9d2baae0cbd78c78704b44f534979783c4a3acf2d8",
+   "gm_km3_s2": 0.05539652400000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0013348560000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 92,
+   "name": "Undina",
+   "carry": {
+    "gm_km3_s2": 0.295670604,
+    "gm_sigma_km3_s2": 0.0166857,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.186214072968625,
+    "e": 0.1047890077311614,
+    "i_deg": 9.923128109117863,
+    "Omega_deg": 101.3930422279473,
+    "omega_deg": 236.560409833954,
+    "M_deg": 272.9505507116672,
+    "sigma": {
+     "a": 5.2806e-09,
+     "e": 2.3905e-09,
+     "i": 2.487e-07,
+     "om": 1.1025e-06,
+     "w": 1.9303e-06,
+     "ma": 2.7739e-06
+    }
+   },
+   "sbdb_sha256": "fc117c85d249f3fa4a246ccfcdaa05d3cf3970922eac6b4612c35824d260143b",
+   "gm_km3_s2": 0.295670604,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0166857,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 93,
+   "name": "Minerva",
+   "carry": {
+    "gm_km3_s2": 0.23359980000000002,
+    "gm_sigma_km3_s2": 0.02669712,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.753285432594034,
+    "e": 0.1430228925053215,
+    "i_deg": 8.539432103078337,
+    "Omega_deg": 3.812658157961029,
+    "omega_deg": 275.9030399294539,
+    "M_deg": 316.2855179231801,
+    "sigma": {
+     "a": 1.9715e-09,
+     "e": 2.0902e-09,
+     "i": 1.2904e-07,
+     "om": 1.2804e-06,
+     "w": 1.4793e-06,
+     "ma": 1.0374e-06
+    }
+   },
+   "sbdb_sha256": "0a66aa8b758d7767fe23fbfa41db7c47e0a02e883daa07b4c24df7d1e835d9ef",
+   "gm_km3_s2": 0.23359980000000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.02669712,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 97,
+   "name": "Klotho",
+   "carry": {
+    "gm_km3_s2": 0.088767924,
+    "gm_sigma_km3_s2": 0.008676564000000001,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.668721395933794,
+    "e": 0.2574189691730235,
+    "i_deg": 11.7749761307233,
+    "Omega_deg": 159.5791795124999,
+    "omega_deg": 268.4554010876491,
+    "M_deg": 179.2625162865355,
+    "sigma": {
+     "a": 1.6074e-09,
+     "e": 2.0803e-09,
+     "i": 1.9155e-07,
+     "om": 8.9205e-07,
+     "w": 1.0288e-06,
+     "ma": 5.918e-07
+    }
+   },
+   "sbdb_sha256": "cfd44f4b34569b7c253560c6112d1d7cfe9d3cedd3973fcf49058cdfb1715cc9",
+   "gm_km3_s2": 0.088767924,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.008676564000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 98,
+   "name": "Ianthe",
+   "carry": {
+    "gm_km3_s2": 0.059601320400000005,
+    "gm_sigma_km3_s2": 0.0132818172,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.687800393275506,
+    "e": 0.1878298960866701,
+    "i_deg": 15.57837092054311,
+    "Omega_deg": 353.8466396669917,
+    "omega_deg": 158.0742116483098,
+    "M_deg": 348.1982053971909,
+    "sigma": {
+     "a": 1.8033e-09,
+     "e": 1.8382e-09,
+     "i": 1.312e-07,
+     "om": 4.2721e-07,
+     "w": 5.3217e-07,
+     "ma": 8.8332e-07
+    }
+   },
+   "sbdb_sha256": "06eecf1de79743bafaad676ba6f8c661c77f57535c5e9a991c06a7fb18d3d298",
+   "gm_km3_s2": 0.059601320400000005,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0132818172,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 105,
+   "name": "Artemis",
+   "carry": {
+    "gm_km3_s2": 0.10211648400000001,
+    "gm_sigma_km3_s2": 0.03604111200000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.372183967632048,
+    "e": 0.1790867111917403,
+    "i_deg": 21.45696649108066,
+    "Omega_deg": 188.2142127163805,
+    "omega_deg": 56.91289099761361,
+    "M_deg": 147.4923237452793,
+    "sigma": {
+     "a": 1.7779e-09,
+     "e": 3.6301e-09,
+     "i": 2.5274e-07,
+     "om": 8.1515e-07,
+     "w": 1.279e-06,
+     "ma": 1.548e-06
+    }
+   },
+   "sbdb_sha256": "bedbe4a62ad53126940d9562b0152d4f8b64bb07872166c243db6191f97cb143",
+   "gm_km3_s2": 0.10211648400000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.03604111200000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 106,
+   "name": "Dione",
+   "carry": {
+    "gm_km3_s2": 0.20423296800000001,
+    "gm_sigma_km3_s2": 0.102783912,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.182085789847609,
+    "e": 0.1587166708631218,
+    "i_deg": 4.574835930957805,
+    "Omega_deg": 61.97652342040425,
+    "omega_deg": 331.7748914047351,
+    "M_deg": 314.6166059711039,
+    "sigma": {
+     "a": 4.4614e-09,
+     "e": 1.8847e-09,
+     "i": 1.5015e-07,
+     "om": 2.1764e-06,
+     "w": 2.3699e-06,
+     "ma": 1.9818e-06
+    }
+   },
+   "sbdb_sha256": "2de673b0c669015ce7f589fef0e27787b452e40b234e3c93af5bab5f004a0b73",
+   "gm_km3_s2": 0.20423296800000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.102783912,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 111,
+   "name": "Ate",
+   "carry": {
+    "gm_km3_s2": 0.11746732800000001,
+    "gm_sigma_km3_s2": 0.029366832000000002,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.592662606626071,
+    "e": 0.1035803276055195,
+    "i_deg": 4.932434597936122,
+    "Omega_deg": 305.6614902725464,
+    "omega_deg": 168.4634177903461,
+    "M_deg": 317.8807544162281,
+    "sigma": {
+     "a": 1.4392e-09,
+     "e": 1.4081e-09,
+     "i": 1.3307e-07,
+     "om": 1.9835e-06,
+     "w": 2.5744e-06,
+     "ma": 1.2875e-06
+    }
+   },
+   "sbdb_sha256": "9a4e8e5d00d33116843b5dcd555ea9ff2d3992b11b159cc684380c83b08ba8c8",
+   "gm_km3_s2": 0.11746732800000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.029366832000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 112,
+   "name": "Iphigenia",
+   "carry": {
+    "gm_km3_s2": 0.13148331600000002,
+    "gm_sigma_km3_s2": 0.45251618400000004,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.433476306929781,
+    "e": 0.127779180563683,
+    "i_deg": 2.597079673040794,
+    "Omega_deg": 323.347832097985,
+    "omega_deg": 16.83456325501809,
+    "M_deg": 24.44416301328349,
+    "sigma": {
+     "a": 1.0556e-09,
+     "e": 1.3521e-09,
+     "i": 7.0766e-08,
+     "om": 1.5827e-06,
+     "w": 1.6858e-06,
+     "ma": 7.6588e-07
+    }
+   },
+   "sbdb_sha256": "7f52d5bb6edf7689bc44d7521804f5ca7c1018af7284f899174052bc4452443e",
+   "gm_km3_s2": 0.13148331600000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.45251618400000004,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 126,
+   "name": "Velleda",
+   "carry": {
+    "gm_km3_s2": 0.031369116,
+    "gm_sigma_km3_s2": 0.386440812,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.43962953904224,
+    "e": 0.1061489471820682,
+    "i_deg": 2.922408054612307,
+    "Omega_deg": 23.13885857779871,
+    "omega_deg": 328.7541063370085,
+    "M_deg": 153.3076252784496,
+    "sigma": {
+     "a": 1.6151e-09,
+     "e": 1.7273e-09,
+     "i": 1.112e-07,
+     "om": 1.6706e-06,
+     "w": 1.9437e-06,
+     "ma": 1.5112e-06
+    }
+   },
+   "sbdb_sha256": "5e172ebb1893bd23fc9d02a1b4592c53c903643c3be88737c44350b6f72587f6",
+   "gm_km3_s2": 0.031369116,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.386440812,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 127,
+   "name": "Johanna",
+   "carry": {
+    "gm_km3_s2": 0.205567824,
+    "gm_sigma_km3_s2": 0.09010278000000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.756402877004801,
+    "e": 0.0632754568473793,
+    "i_deg": 8.237143620821612,
+    "Omega_deg": 31.09455361817447,
+    "omega_deg": 92.85266700779705,
+    "M_deg": 125.1904575191814,
+    "sigma": {
+     "a": 2.5931e-09,
+     "e": 1.9913e-09,
+     "i": 1.2346e-07,
+     "om": 1.0662e-06,
+     "w": 2.2335e-06,
+     "ma": 2.7732e-06
+    }
+   },
+   "sbdb_sha256": "146214ee70d72d87946ea593d4ef15acf4a1c5544f8955b5004128e228a4fc5d",
+   "gm_km3_s2": 0.205567824,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.09010278000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 129,
+   "name": "Antigone",
+   "carry": {
+    "gm_km3_s2": 0.17686842,
+    "gm_sigma_km3_s2": 0.059401092,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.867788583022361,
+    "e": 0.2131575114926357,
+    "i_deg": 12.27021816917761,
+    "Omega_deg": 135.6552244426148,
+    "omega_deg": 110.4777359984817,
+    "M_deg": 108.2656594705436,
+    "sigma": {
+     "a": 2.3797e-09,
+     "e": 2.5137e-09,
+     "i": 1.9551e-07,
+     "om": 1.1438e-06,
+     "w": 1.3251e-06,
+     "ma": 1.2644e-06
+    }
+   },
+   "sbdb_sha256": "e89073b2954c968f3269838ad73ba28a08a53c0e1284f5f65aef3a56201d0529",
+   "gm_km3_s2": 0.17686842,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.059401092,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 132,
+   "name": "Aethra",
+   "carry": {
+    "gm_km3_s2": 0.027364548000000002,
+    "gm_sigma_km3_s2": 0.180872988,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.612002685821875,
+    "e": 0.3871141686509731,
+    "i_deg": 24.98148330819949,
+    "Omega_deg": 258.0437487537999,
+    "omega_deg": 255.632875634003,
+    "M_deg": 159.7324924510207,
+    "sigma": {
+     "a": 1.4025e-09,
+     "e": 1.8125e-09,
+     "i": 8.6468e-08,
+     "om": 3.0204e-07,
+     "w": 3.453e-07,
+     "ma": 7.1312e-07
+    }
+   },
+   "sbdb_sha256": "ceb410ad9f353d673adf64c15b6ab7dd1eb8b25d3b1be014919d7a1f964a3e83",
+   "gm_km3_s2": 0.027364548000000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.180872988,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 135,
+   "name": "Hertha",
+   "carry": {
+    "gm_km3_s2": 0.080758788,
+    "gm_sigma_km3_s2": 0.010678848000000001,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.427251046522813,
+    "e": 0.2083884612198237,
+    "i_deg": 2.30319417958446,
+    "Omega_deg": 343.4319249334569,
+    "omega_deg": 340.2749368224194,
+    "M_deg": 295.3553080875124,
+    "sigma": {
+     "a": 1.2962e-09,
+     "e": 2.3906e-09,
+     "i": 2.0164e-07,
+     "om": 4.4587e-06,
+     "w": 4.4448e-06,
+     "ma": 6.3629e-07
+    }
+   },
+   "sbdb_sha256": "90edfd8feb1a058e7df015d704b8c4a912e795d5e9b3cc886eb8be780c64ba25",
+   "gm_km3_s2": 0.080758788,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.010678848000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 138,
+   "name": "Tolosa",
+   "carry": {
+    "gm_km3_s2": 0.0329042004,
+    "gm_sigma_km3_s2": 0.0172863852,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.450047153042661,
+    "e": 0.1625284898398051,
+    "i_deg": 3.197562550713191,
+    "Omega_deg": 54.62266159129301,
+    "omega_deg": 261.3192297095741,
+    "M_deg": 193.4743205557293,
+    "sigma": {
+     "a": 1.7163e-09,
+     "e": 1.5761e-09,
+     "i": 8.8489e-08,
+     "om": 1.5714e-06,
+     "w": 1.6374e-06,
+     "ma": 1.1928e-06
+    }
+   },
+   "sbdb_sha256": "77790dcf20d8cc21fca23cfad3958090a1c1d01596c76e39112611daeb633378",
+   "gm_km3_s2": 0.0329042004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0172863852,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 145,
+   "name": "Adeona",
+   "carry": {
+    "gm_km3_s2": 0.13882502400000002,
+    "gm_sigma_km3_s2": 0.038043396,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.671124122618039,
+    "e": 0.1476268606648753,
+    "i_deg": 12.62136232635715,
+    "Omega_deg": 77.32012880654763,
+    "omega_deg": 45.26379494555593,
+    "M_deg": 324.4759812506845,
+    "sigma": {
+     "a": 2.2606e-09,
+     "e": 2.5414e-09,
+     "i": 2.0749e-07,
+     "om": 5.9595e-07,
+     "w": 1.0709e-06,
+     "ma": 1.0849e-06
+    }
+   },
+   "sbdb_sha256": "3d335c115d778f7947086773f0222d7a5d85ebbe64011608a907cbc29381b53e",
+   "gm_km3_s2": 0.13882502400000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.038043396,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 150,
+   "name": "Nuwa",
+   "carry": {
+    "gm_km3_s2": 0.108123336,
+    "gm_sigma_km3_s2": 0.01334856,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.987576478265623,
+    "e": 0.1244188340409517,
+    "i_deg": 2.200455781254973,
+    "Omega_deg": 205.9755105382103,
+    "omega_deg": 155.0138557691212,
+    "M_deg": 102.8610236966658,
+    "sigma": {
+     "a": 1.8089e-09,
+     "e": 2.0333e-09,
+     "i": 1.5505e-07,
+     "om": 3.1807e-06,
+     "w": 3.245e-06,
+     "ma": 6.7259e-07
+    }
+   },
+   "sbdb_sha256": "710cf3293250bbafcca02f27252eca65fb93b144c62c9e88f28daa9585de04f5",
+   "gm_km3_s2": 0.108123336,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.01334856,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 163,
+   "name": "Erigone",
+   "carry": {
+    "gm_km3_s2": 0.13415302799999998,
+    "gm_sigma_km3_s2": 0.045385104,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.366958465938368,
+    "e": 0.1918608784872625,
+    "i_deg": 4.815115996598907,
+    "Omega_deg": 160.0017491900433,
+    "omega_deg": 298.4772599466504,
+    "M_deg": 174.3635205562756,
+    "sigma": {
+     "a": 1.2078e-09,
+     "e": 1.2951e-09,
+     "i": 6.3986e-08,
+     "om": 9.8723e-07,
+     "w": 1.177e-06,
+     "ma": 9.5704e-07
+    }
+   },
+   "sbdb_sha256": "fc9a9932149dded744cc5e4f3c8fc395deb0660e58c44993245c7efceaccb496",
+   "gm_km3_s2": 0.13415302799999998,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.045385104,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 164,
+   "name": "Eva",
+   "carry": {
+    "gm_km3_s2": 0.062004061199999995,
+    "gm_sigma_km3_s2": 0.0517924128,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.632780374738609,
+    "e": 0.346248761796944,
+    "i_deg": 24.47309767415978,
+    "Omega_deg": 76.77958491361835,
+    "omega_deg": 284.0069754140225,
+    "M_deg": 330.5937636424125,
+    "sigma": {
+     "a": 1.6495e-09,
+     "e": 1.2868e-09,
+     "i": 8.6048e-08,
+     "om": 2.9533e-07,
+     "w": 4.6409e-07,
+     "ma": 7.2292e-07
+    }
+   },
+   "sbdb_sha256": "714820319ff7bd77b36fe1c72d4342bc6c16cce9f3786d54a040c1f4fa0f1f64",
+   "gm_km3_s2": 0.062004061199999995,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0517924128,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 168,
+   "name": "Sibylla",
+   "carry": {
+    "gm_km3_s2": 0.26163177600000004,
+    "gm_sigma_km3_s2": 0.12013704,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.371287705682008,
+    "e": 0.07424907182961114,
+    "i_deg": 4.671785024271663,
+    "Omega_deg": 205.9051137262229,
+    "omega_deg": 176.7555587933812,
+    "M_deg": 21.06772189573001,
+    "sigma": {
+     "a": 5.4373e-09,
+     "e": 2.4589e-09,
+     "i": 1.538e-07,
+     "om": 1.8768e-06,
+     "w": 2.3193e-06,
+     "ma": 1.2532e-06
+    }
+   },
+   "sbdb_sha256": "53b6b65771b9cd1ce677be62e7890e1456ff01ddf001847a5ced86828c84e4e2",
+   "gm_km3_s2": 0.26163177600000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.12013704,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 179,
+   "name": "Klytaemnestra",
+   "carry": {
+    "gm_km3_s2": 0.016618957200000003,
+    "gm_sigma_km3_s2": 0.0079423932,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.972481378957661,
+    "e": 0.1091482774996442,
+    "i_deg": 7.817623209997119,
+    "Omega_deg": 251.8202743689489,
+    "omega_deg": 104.5176256363833,
+    "M_deg": 50.14774352652098,
+    "sigma": {
+     "a": 3.5443e-09,
+     "e": 2.0977e-09,
+     "i": 1.3879e-07,
+     "om": 1.1947e-06,
+     "w": 1.7689e-06,
+     "ma": 2.1174e-06
+    }
+   },
+   "sbdb_sha256": "126c2aa8732ba305003d45156137691b4c898769341685bc9a2d864e9283015c",
+   "gm_km3_s2": 0.016618957200000003,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0079423932,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 185,
+   "name": "Eunike",
+   "carry": {
+    "gm_km3_s2": 0.237604368,
+    "gm_sigma_km3_s2": 0.174198708,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.738160022732707,
+    "e": 0.1267587955541568,
+    "i_deg": 23.25300863917084,
+    "Omega_deg": 153.7363663074072,
+    "omega_deg": 224.0467098810498,
+    "M_deg": 30.42495250557537,
+    "sigma": {
+     "a": 2.7616e-09,
+     "e": 2.4331e-09,
+     "i": 1.6727e-07,
+     "om": 5.5735e-07,
+     "w": 1.0993e-06,
+     "ma": 1.5622e-06
+    }
+   },
+   "sbdb_sha256": "df333881e64f0063ab68dc40ed43f2ba10bb7948bedc412a32e3dfac51dff14c",
+   "gm_km3_s2": 0.237604368,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.174198708,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 187,
+   "name": "Lamberta",
+   "carry": {
+    "gm_km3_s2": 0.12013704,
+    "gm_sigma_km3_s2": 0.056731380000000005,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.732373201003783,
+    "e": 0.2382561390460275,
+    "i_deg": 10.56604715623773,
+    "Omega_deg": 21.55741992768484,
+    "omega_deg": 196.5763852432977,
+    "M_deg": 285.3425026193545,
+    "sigma": {
+     "a": 2.1618e-09,
+     "e": 1.9195e-09,
+     "i": 1.3171e-07,
+     "om": 5.5364e-07,
+     "w": 6.1405e-07,
+     "ma": 7.1206e-07
+    }
+   },
+   "sbdb_sha256": "7645fdfa0676b5d2cb9ea56920c698358748c5ef160a10a2dd9297861859d22d",
+   "gm_km3_s2": 0.12013704,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.056731380000000005,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 189,
+   "name": "Phthia",
+   "carry": {
+    "gm_km3_s2": 0.00256292352,
+    "gm_sigma_km3_s2": 0.00054061668,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.449932439699511,
+    "e": 0.03741431434730561,
+    "i_deg": 5.17370460399575,
+    "Omega_deg": 203.2661726281199,
+    "omega_deg": 169.0157603212567,
+    "M_deg": 180.9674432410679,
+    "sigma": {
+     "a": 1.1781e-09,
+     "e": 1.4464e-09,
+     "i": 1.2489e-07,
+     "om": 8.8645e-07,
+     "w": 2.1926e-06,
+     "ma": 2.1546e-06
+    }
+   },
+   "sbdb_sha256": "fb1858025d6e2ac5ab4052276fdd7e478f15a074fdd3c215515d8400221aaf81",
+   "gm_km3_s2": 0.00256292352,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.00054061668,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 192,
+   "name": "Nausikaa",
+   "carry": {
+    "gm_km3_s2": 0.119469612,
+    "gm_sigma_km3_s2": 0.028031976,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.403355374298034,
+    "e": 0.2451732728181147,
+    "i_deg": 6.795704081989848,
+    "Omega_deg": 343.0703767802622,
+    "omega_deg": 30.57689050436031,
+    "M_deg": 326.2748976479749,
+    "sigma": {
+     "a": 1.2293e-09,
+     "e": 2.2024e-09,
+     "i": 2.3312e-07,
+     "om": 2.2502e-06,
+     "w": 2.3187e-06,
+     "ma": 1.0243e-06
+    }
+   },
+   "sbdb_sha256": "c74014b855450dfa2d35f576684c2fecae19883b51a5d98204e20c19be4cdabb",
+   "gm_km3_s2": 0.119469612,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.028031976,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 194,
+   "name": "Prokne",
+   "carry": {
+    "gm_km3_s2": 0.17887070400000002,
+    "gm_sigma_km3_s2": 0.019355412000000002,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.618623671635721,
+    "e": 0.2374715291764497,
+    "i_deg": 18.53457864623753,
+    "Omega_deg": 159.1217336077691,
+    "omega_deg": 163.6792449664542,
+    "M_deg": 160.4336395903178,
+    "sigma": {
+     "a": 1.9222e-09,
+     "e": 2.0259e-09,
+     "i": 1.9339e-07,
+     "om": 7.9717e-07,
+     "w": 9.4458e-07,
+     "ma": 1.3325e-06
+    }
+   },
+   "sbdb_sha256": "8bba3911167838d7f04fc3f5fbfd447139b6667baac0118bf32ea12873caec7f",
+   "gm_km3_s2": 0.17887070400000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.019355412000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 196,
+   "name": "Philomela",
+   "carry": {
+    "gm_km3_s2": 0.2669712,
+    "gm_sigma_km3_s2": 0.10211648400000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.118120603333123,
+    "e": 0.01260691488063637,
+    "i_deg": 7.254490018528673,
+    "Omega_deg": 72.2783610230761,
+    "omega_deg": 207.7890572063868,
+    "M_deg": 190.0824509378419,
+    "sigma": {
+     "a": 3.4435e-09,
+     "e": 2.8837e-09,
+     "i": 2.8017e-07,
+     "om": 2.0964e-06,
+     "w": 1.3208e-05,
+     "ma": 1.2721e-05
+    }
+   },
+   "sbdb_sha256": "8c1b9b244d4c4127144693c096a3a2fadf900285bc08a1ce36d854de6d2ccf09",
+   "gm_km3_s2": 0.2669712,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.10211648400000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 204,
+   "name": "Kallisto",
+   "carry": {
+    "gm_km3_s2": 0.04004568,
+    "gm_sigma_km3_s2": 0.12080446800000001,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.669694678755778,
+    "e": 0.1761360228993352,
+    "i_deg": 8.271082956508137,
+    "Omega_deg": 204.8954080243701,
+    "omega_deg": 56.98948462775253,
+    "M_deg": 321.5703764847842,
+    "sigma": {
+     "a": 1.3978e-09,
+     "e": 1.3782e-09,
+     "i": 8.7177e-08,
+     "om": 5.7758e-07,
+     "w": 7.0595e-07,
+     "ma": 7.1986e-07
+    }
+   },
+   "sbdb_sha256": "40664ea7238188a7e40b828c7e132713e19d4c74f76656a23bfbd3170787318b",
+   "gm_km3_s2": 0.04004568,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.12080446800000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 210,
+   "name": "Isabella",
+   "carry": {
+    "gm_km3_s2": 0.22759294800000002,
+    "gm_sigma_km3_s2": 0.07274965200000001,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.722273344628685,
+    "e": 0.1230850269864822,
+    "i_deg": 5.258155506179885,
+    "Omega_deg": 32.54644586438058,
+    "omega_deg": 13.86467811085029,
+    "M_deg": 224.7959397098432,
+    "sigma": {
+     "a": 1.4383e-09,
+     "e": 1.2207e-09,
+     "i": 6.9246e-08,
+     "om": 8.1735e-07,
+     "w": 8.9091e-07,
+     "ma": 7.0598e-07
+    }
+   },
+   "sbdb_sha256": "9074a10168c9c0aab6a6acc2ea165d137688e4225d340e2d886d3fa3a17ad329",
+   "gm_km3_s2": 0.22759294800000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.07274965200000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 211,
+   "name": "Isolda",
+   "carry": {
+    "gm_km3_s2": 0.299675172,
+    "gm_sigma_km3_s2": 0.16218500400000002,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.048372917658353,
+    "e": 0.1544036451052572,
+    "i_deg": 3.873287837738722,
+    "Omega_deg": 263.1644241915183,
+    "omega_deg": 173.7261611628001,
+    "M_deg": 207.9883813429984,
+    "sigma": {
+     "a": 4.2982e-09,
+     "e": 2.1481e-09,
+     "i": 1.148e-07,
+     "om": 1.9514e-06,
+     "w": 1.9889e-06,
+     "ma": 1.1675e-06
+    }
+   },
+   "sbdb_sha256": "e95a051aa6b9ec8a1ccaaa9fd856837f4d5f5e852ca59b1babb68928367613c8",
+   "gm_km3_s2": 0.299675172,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.16218500400000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 217,
+   "name": "Eudora",
+   "carry": {
+    "gm_km3_s2": 0.10144905600000001,
+    "gm_sigma_km3_s2": 0.004004568,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.868406542144566,
+    "e": 0.3096797312788988,
+    "i_deg": 10.51916029855729,
+    "Omega_deg": 162.562519858607,
+    "omega_deg": 155.0526602317161,
+    "M_deg": 0.449692867730455,
+    "sigma": {
+     "a": 1.3895e-09,
+     "e": 1.0149e-09,
+     "i": 6.8007e-08,
+     "om": 2.8196e-07,
+     "w": 3.0817e-07,
+     "ma": 5.8242e-07
+    }
+   },
+   "sbdb_sha256": "0cc3e2f2132bf7916bf62761a61f838958e9f548de3e5ebf5f0f97e4aceda864",
+   "gm_km3_s2": 0.10144905600000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.004004568,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 230,
+   "name": "Athamantis",
+   "carry": {
+    "gm_km3_s2": 0.126143892,
+    "gm_sigma_km3_s2": 0.012681132000000001,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.38196798912938,
+    "e": 0.06095147903848073,
+    "i_deg": 9.454974496572113,
+    "Omega_deg": 239.7622599965941,
+    "omega_deg": 139.2120448921127,
+    "M_deg": 1.125766780307561,
+    "sigma": {
+     "a": 1.2355e-09,
+     "e": 1.9883e-09,
+     "i": 2.0558e-07,
+     "om": 1.2097e-06,
+     "w": 2.1585e-06,
+     "ma": 1.9299e-06
+    }
+   },
+   "sbdb_sha256": "4174259c3101997071f69d78821092918634420aa2142bced09b3b08292f25df",
+   "gm_km3_s2": 0.126143892,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.012681132000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 234,
+   "name": "Barbara",
+   "carry": {
+    "gm_km3_s2": 0.029366832000000002,
+    "gm_sigma_km3_s2": 0.09677706000000001,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.384535051363256,
+    "e": 0.2461538044624887,
+    "i_deg": 15.38436316982325,
+    "Omega_deg": 144.4336117754453,
+    "omega_deg": 192.2883179008904,
+    "M_deg": 260.1298231680018,
+    "sigma": {
+     "a": 1.1904e-09,
+     "e": 1.3131e-09,
+     "i": 1.1773e-07,
+     "om": 4.013e-07,
+     "w": 4.506e-07,
+     "ma": 7.8186e-07
+    }
+   },
+   "sbdb_sha256": "336addb378afce11284a22c07607e6ca338601c175184af6f59f3204026550ea",
+   "gm_km3_s2": 0.029366832000000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.09677706000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 240,
+   "name": "Vanadis",
+   "carry": {
+    "gm_km3_s2": 0.07341708000000001,
+    "gm_sigma_km3_s2": 0.061403376,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.662791415306227,
+    "e": 0.2087531118389477,
+    "i_deg": 2.106272822808427,
+    "Omega_deg": 115.0478302579764,
+    "omega_deg": 300.7031743678412,
+    "M_deg": 155.8494599356205,
+    "sigma": {
+     "a": 1.2471e-09,
+     "e": 1.7058e-09,
+     "i": 9.1351e-08,
+     "om": 2.4812e-06,
+     "w": 2.4862e-06,
+     "ma": 6.9583e-07
+    }
+   },
+   "sbdb_sha256": "7af2dc0b39f9c89c7a36e2be65d139d531bc4cc13d8d9eddbe0fc0efedbb8b9d",
+   "gm_km3_s2": 0.07341708000000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.061403376,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 241,
+   "name": "Germania",
+   "carry": {
+    "gm_km3_s2": 0.057398808,
+    "gm_sigma_km3_s2": 0.333714,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.04595081398136,
+    "e": 0.1062238221152094,
+    "i_deg": 5.517893267694847,
+    "Omega_deg": 270.1340283488689,
+    "omega_deg": 78.91458499098573,
+    "M_deg": 226.3694187506666,
+    "sigma": {
+     "a": 3.0522e-09,
+     "e": 2.2902e-09,
+     "i": 1.0747e-07,
+     "om": 1.3856e-06,
+     "w": 1.5375e-06,
+     "ma": 1.0401e-06
+    }
+   },
+   "sbdb_sha256": "cd0d66d85c884c0c403e5cd48244d407e5866b22ab784c3f000ce6f9e98a2f03",
+   "gm_km3_s2": 0.057398808,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.333714,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 243,
+   "name": "Ida",
+   "carry": {
+    "gm_km3_s2": 0.0025228778400000003,
+    "gm_sigma_km3_s2": 0.00013348560000000002,
+    "density_rank": "A"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": 0.00275,
+   "sbdb_gm_ref": "Belton et al. (1996) Icarus v.120, pp.185-199",
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.863348031699649,
+    "e": 0.04610962795708528,
+    "i_deg": 1.130363094271507,
+    "Omega_deg": 323.5366609419851,
+    "omega_deg": 113.2571826848795,
+    "M_deg": 49.64769088009876,
+    "sigma": {
+     "a": 1.7807e-09,
+     "e": 1.0226e-09,
+     "i": 6.2439e-08,
+     "om": 3.9529e-06,
+     "w": 4.3509e-06,
+     "ma": 2.059e-06
+    }
+   },
+   "sbdb_sha256": "52ea9953cda29e66ec885be9667715ef867f781e42c9e544981ac35bd59f7047",
+   "gm_km3_s2": 0.00275,
+   "gm_source": "SBDB phys-par (Belton et al. (1996) Icarus v.120, pp.185-199)",
+   "gm_sigma_km3_s2": null,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 253,
+   "name": "Mathilde",
+   "carry": {
+    "gm_km3_s2": 0.006874508400000001,
+    "gm_sigma_km3_s2": 0.00026697120000000003,
+    "density_rank": "A"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": 0.00689,
+   "sbdb_gm_ref": "Yeomans et al. (1997) Science v.278, pp.2106-2109",
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.646901224932316,
+    "e": 0.2643478593847533,
+    "i_deg": 6.74046762132457,
+    "Omega_deg": 179.4942079651114,
+    "omega_deg": 157.5640226350525,
+    "M_deg": 273.5338756003301,
+    "sigma": {
+     "a": 7.654e-10,
+     "e": 9.2877e-10,
+     "i": 4.9106e-08,
+     "om": 4.4462e-07,
+     "w": 5.0217e-07,
+     "ma": 3.6143e-07
+    }
+   },
+   "sbdb_sha256": "2d5f59175fbaed2f1849009171b387b35d4e917cbc4d534c16d9c9072fb9ce0e",
+   "gm_km3_s2": 0.00689,
+   "gm_source": "SBDB phys-par (Yeomans et al. (1997) Science v.278, pp.2106-2109)",
+   "gm_sigma_km3_s2": null,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 266,
+   "name": "Aline",
+   "carry": {
+    "gm_km3_s2": 0.27698262000000007,
+    "gm_sigma_km3_s2": 0.028031976,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.806616350573594,
+    "e": 0.1553627007692042,
+    "i_deg": 13.39215300521453,
+    "Omega_deg": 235.7577009913066,
+    "omega_deg": 152.2582759372741,
+    "M_deg": 86.29457626115877,
+    "sigma": {
+     "a": 2.2508e-09,
+     "e": 1.5549e-09,
+     "i": 7.643e-08,
+     "om": 3.5131e-07,
+     "w": 7.2627e-07,
+     "ma": 1.3901e-06
+    }
+   },
+   "sbdb_sha256": "9eca272026ac8cf8b821d50ea159bbdfdf6caa0deaf66a0ce29d0b1254aa3ae9",
+   "gm_km3_s2": 0.27698262000000007,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.028031976,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 268,
+   "name": "Adorea",
+   "carry": {
+    "gm_km3_s2": 0.2169141,
+    "gm_sigma_km3_s2": 0.15083872799999998,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.090575318697251,
+    "e": 0.1373385580213375,
+    "i_deg": 2.440907731649853,
+    "Omega_deg": 120.8512231339453,
+    "omega_deg": 67.9532659047126,
+    "M_deg": 236.4058634084311,
+    "sigma": {
+     "a": 3.2503e-09,
+     "e": 2.0204e-09,
+     "i": 9.4877e-08,
+     "om": 1.9833e-06,
+     "w": 2.0944e-06,
+     "ma": 1.2111e-06
+    }
+   },
+   "sbdb_sha256": "6bc88d8a948960bf18a0c14fc8883e15f0381465bebb30be58a6c327c5e49607",
+   "gm_km3_s2": 0.2169141,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.15083872799999998,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 283,
+   "name": "Emma",
+   "carry": {
+    "gm_km3_s2": 0.092105064,
+    "gm_sigma_km3_s2": 0.002002284,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.049394884889468,
+    "e": 0.1440187132780392,
+    "i_deg": 7.988794026037584,
+    "Omega_deg": 303.8555888221132,
+    "omega_deg": 56.0978822713501,
+    "M_deg": 71.18083377742711,
+    "sigma": {
+     "a": 1.9884e-09,
+     "e": 1.9026e-09,
+     "i": 1.1676e-07,
+     "om": 8.9163e-07,
+     "w": 1.0967e-06,
+     "ma": 8.4017e-07
+    }
+   },
+   "sbdb_sha256": "07563b0be19bded7b28556accd1f66a14c4d50f36e1dfce716a1eac5060124a0",
+   "gm_km3_s2": 0.092105064,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.002002284,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 304,
+   "name": "Olga",
+   "carry": {
+    "gm_km3_s2": 0.07675422,
+    "gm_sigma_km3_s2": 0.07475193600000002,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.402683026434232,
+    "e": 0.2224958394510678,
+    "i_deg": 15.84850528518143,
+    "Omega_deg": 158.955011306131,
+    "omega_deg": 172.3515946733384,
+    "M_deg": 296.2089664181905,
+    "sigma": {
+     "a": 7.4e-10,
+     "e": 1.1542e-09,
+     "i": 7.6595e-08,
+     "om": 3.2471e-07,
+     "w": 4.3223e-07,
+     "ma": 4.9129e-07
+    }
+   },
+   "sbdb_sha256": "a7dda67af98ce0211c020199a39cda875d1d246b2418dfd16d77c54558d8ef1f",
+   "gm_km3_s2": 0.07675422,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.07475193600000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 306,
+   "name": "Unitas",
+   "carry": {
+    "gm_km3_s2": 0.035573912400000005,
+    "gm_sigma_km3_s2": 0.0385105956,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.357746597728489,
+    "e": 0.1521156117548596,
+    "i_deg": 7.27825773682251,
+    "Omega_deg": 141.7795923489741,
+    "omega_deg": 167.8770072725103,
+    "M_deg": 349.1133891031219,
+    "sigma": {
+     "a": 1.1684e-09,
+     "e": 1.6989e-09,
+     "i": 1.3484e-07,
+     "om": 1.094e-06,
+     "w": 1.2222e-06,
+     "ma": 9.0486e-07
+    }
+   },
+   "sbdb_sha256": "d32c0611d4907c5ce4a0934cd084da59e550fc9f253d794ca7711d14bef0a1da",
+   "gm_km3_s2": 0.035573912400000005,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0385105956,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 322,
+   "name": "Phaeo",
+   "carry": {
+    "gm_km3_s2": 0.124141608,
+    "gm_sigma_km3_s2": 0.0026697120000000003,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.78340435031359,
+    "e": 0.2439072781317331,
+    "i_deg": 8.045780138342579,
+    "Omega_deg": 252.2800654450174,
+    "omega_deg": 114.9252129904988,
+    "M_deg": 27.45686762825908,
+    "sigma": {
+     "a": 2.5771e-09,
+     "e": 2.0738e-09,
+     "i": 8.8236e-08,
+     "om": 6.9311e-07,
+     "w": 7.6734e-07,
+     "ma": 1.2341e-06
+    }
+   },
+   "sbdb_sha256": "8e4686d247257978f9cb6ba1e876eeead705859ce108d8764962bcbaeace1cf0",
+   "gm_km3_s2": 0.124141608,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0026697120000000003,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 328,
+   "name": "Gudrun",
+   "carry": {
+    "gm_km3_s2": 0.21090724800000002,
+    "gm_sigma_km3_s2": 0.030701688,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.109071040116837,
+    "e": 0.107762554551708,
+    "i_deg": 16.13322451166257,
+    "Omega_deg": 351.8549532395888,
+    "omega_deg": 107.7334014482159,
+    "M_deg": 248.5374653405636,
+    "sigma": {
+     "a": 3.0522e-09,
+     "e": 1.8797e-09,
+     "i": 9.1715e-08,
+     "om": 3.6487e-07,
+     "w": 6.4336e-07,
+     "ma": 1.1413e-06
+    }
+   },
+   "sbdb_sha256": "89035b519c0a0aec707f2461f29d40cc578110031eb8bde9b8403fe32a315a86",
+   "gm_km3_s2": 0.21090724800000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.030701688,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 337,
+   "name": "Devosa",
+   "carry": {
+    "gm_km3_s2": 0.07208222400000001,
+    "gm_sigma_km3_s2": 0.010678848000000001,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.383134516798658,
+    "e": 0.1371742963678649,
+    "i_deg": 7.861176103672447,
+    "Omega_deg": 355.29459413239,
+    "omega_deg": 99.35245105847233,
+    "M_deg": 53.26053178651703,
+    "sigma": {
+     "a": 9.7284e-10,
+     "e": 1.6625e-09,
+     "i": 1.0782e-07,
+     "om": 8.5755e-07,
+     "w": 1.0288e-06,
+     "ma": 9.3169e-07
+    }
+   },
+   "sbdb_sha256": "26f8a752b28d2ff37b151efd2d678a1af4a95a592d73b86716b8e6c375cf4222",
+   "gm_km3_s2": 0.07208222400000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.010678848000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 344,
+   "name": "Desiderata",
+   "carry": {
+    "gm_km3_s2": 0.09277249200000001,
+    "gm_sigma_km3_s2": 0.032036544,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.595917521035521,
+    "e": 0.3137888563560128,
+    "i_deg": 18.35233063773222,
+    "Omega_deg": 47.99037292781939,
+    "omega_deg": 237.3473747784271,
+    "M_deg": 69.38150571824714,
+    "sigma": {
+     "a": 2.0404e-09,
+     "e": 2.2371e-09,
+     "i": 1.6816e-07,
+     "om": 6.8434e-07,
+     "w": 6.9193e-07,
+     "ma": 1.097e-06
+    }
+   },
+   "sbdb_sha256": "10169fc1a20e4da8283d066220ad64566fd72d156c0ce0298691ca38963c6cea",
+   "gm_km3_s2": 0.09277249200000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.032036544,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 345,
+   "name": "Tercidina",
+   "carry": {
+    "gm_km3_s2": 0.17887070400000002,
+    "gm_sigma_km3_s2": 0.078756504,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.325576626312974,
+    "e": 0.06114432435143612,
+    "i_deg": 9.742724832276728,
+    "Omega_deg": 212.5698201478483,
+    "omega_deg": 230.3135949518317,
+    "M_deg": 209.2703240398672,
+    "sigma": {
+     "a": 1.0727e-09,
+     "e": 1.4555e-09,
+     "i": 1.1839e-07,
+     "om": 5.938e-07,
+     "w": 1.5684e-06,
+     "ma": 1.5092e-06
+    }
+   },
+   "sbdb_sha256": "f3ff32fe139376251ffa6cc549d4a75b1695b5dc47875dfdd4e0a6884140341d",
+   "gm_km3_s2": 0.17887070400000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.078756504,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 349,
+   "name": "Dembowska",
+   "carry": {
+    "gm_km3_s2": 0.238939224,
+    "gm_sigma_km3_s2": 0.068745084,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.92549346108827,
+    "e": 0.08845444981068881,
+    "i_deg": 8.247821681901026,
+    "Omega_deg": 32.1835483826604,
+    "omega_deg": 344.4790904428388,
+    "M_deg": 298.2906582127601,
+    "sigma": {
+     "a": 2.9124e-09,
+     "e": 3.9839e-09,
+     "i": 2.829e-07,
+     "om": 2.1743e-06,
+     "w": 3.0543e-06,
+     "ma": 2.4112e-06
+    }
+   },
+   "sbdb_sha256": "6db6b2a963c5d1f99009e09a6c0a5a09f22fc78bf6aee0d95842aa3c290e6166",
+   "gm_km3_s2": 0.238939224,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.068745084,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 379,
+   "name": "Huenna",
+   "carry": {
+    "gm_km3_s2": 0.0255624924,
+    "gm_sigma_km3_s2": 0.0013348560000000002,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.141389414277389,
+    "e": 0.1789002516571288,
+    "i_deg": 1.671118378213422,
+    "Omega_deg": 171.8485457576197,
+    "omega_deg": 180.9752538166221,
+    "M_deg": 41.93916505302123,
+    "sigma": {
+     "a": 2.3229e-09,
+     "e": 1.608e-09,
+     "i": 6.854e-08,
+     "om": 2.2944e-06,
+     "w": 2.2808e-06,
+     "ma": 8.2616e-07
+    }
+   },
+   "sbdb_sha256": "84da0800ea5d19cfd0f8b5656be2c49d0bdd8fba672eab4c5962eea75d0fa026",
+   "gm_km3_s2": 0.0255624924,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0013348560000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 387,
+   "name": "Aquitania",
+   "carry": {
+    "gm_km3_s2": 0.12681132,
+    "gm_sigma_km3_s2": 0.042715392000000005,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.736628064033929,
+    "e": 0.2384805503027439,
+    "i_deg": 18.14894285171496,
+    "Omega_deg": 127.9918759833346,
+    "omega_deg": 157.7624278213113,
+    "M_deg": 305.7502468580307,
+    "sigma": {
+     "a": 2.0617e-09,
+     "e": 1.6747e-09,
+     "i": 1.8075e-07,
+     "om": 6.2488e-07,
+     "w": 7.9362e-07,
+     "ma": 8.2917e-07
+    }
+   },
+   "sbdb_sha256": "f4a5f743cce3c61b4c42250fade85252ff81eaa00f657850cdf5c7f99b35502b",
+   "gm_km3_s2": 0.12681132,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.042715392000000005,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 404,
+   "name": "Arsinoe",
+   "carry": {
+    "gm_km3_s2": 0.22826037600000001,
+    "gm_sigma_km3_s2": 0.20223068400000002,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.5914457205779,
+    "e": 0.2017864797939697,
+    "i_deg": 14.09838495012897,
+    "Omega_deg": 92.46291156512227,
+    "omega_deg": 120.4900034542744,
+    "M_deg": 171.1407180316237,
+    "sigma": {
+     "a": 1.3984e-09,
+     "e": 1.3648e-09,
+     "i": 1.1432e-07,
+     "om": 4.3375e-07,
+     "w": 5.776e-07,
+     "ma": 8.1148e-07
+    }
+   },
+   "sbdb_sha256": "1ff18b843306805d1236f3a8e197e22646f9ad12cca3a30a4476ff54419c1d9f",
+   "gm_km3_s2": 0.22826037600000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.20223068400000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 405,
+   "name": "Thia",
+   "carry": {
+    "gm_km3_s2": 0.092105064,
+    "gm_sigma_km3_s2": 0.009343992000000002,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.584948644967937,
+    "e": 0.2432774359159184,
+    "i_deg": 11.93662965048136,
+    "Omega_deg": 255.1923762684243,
+    "omega_deg": 308.4214898368543,
+    "M_deg": 261.7140446224214,
+    "sigma": {
+     "a": 1.5072e-09,
+     "e": 2.9354e-09,
+     "i": 2.1004e-07,
+     "om": 9.9763e-07,
+     "w": 1.0849e-06,
+     "ma": 7.9826e-07
+    }
+   },
+   "sbdb_sha256": "f3aa33c0b515746f3cfa300fd88a18a31358b6a92ecfb5a8b651a455949aa435",
+   "gm_km3_s2": 0.092105064,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.009343992000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 416,
+   "name": "Vaticana",
+   "carry": {
+    "gm_km3_s2": 0.21824895600000002,
+    "gm_sigma_km3_s2": 0.20690268,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.790782447025006,
+    "e": 0.2198383995855273,
+    "i_deg": 12.8323780817204,
+    "Omega_deg": 57.89951663303513,
+    "omega_deg": 200.2747138954028,
+    "M_deg": 305.7680153042987,
+    "sigma": {
+     "a": 4.1832e-09,
+     "e": 2.2048e-09,
+     "i": 2.1603e-07,
+     "om": 1.0146e-06,
+     "w": 1.5059e-06,
+     "ma": 1.3651e-06
+    }
+   },
+   "sbdb_sha256": "93ba6c0957470445fad02493ad8e07fec90ae6f89e1e0b6f46ae1da1bf32065a",
+   "gm_km3_s2": 0.21824895600000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.20690268,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 419,
+   "name": "Aurelia",
+   "carry": {
+    "gm_km3_s2": 0.114797616,
+    "gm_sigma_km3_s2": 0.022692552,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.59533002544098,
+    "e": 0.2522591492777133,
+    "i_deg": 3.931505079713478,
+    "Omega_deg": 229.0249092901792,
+    "omega_deg": 44.25416404324066,
+    "M_deg": 66.04060340525896,
+    "sigma": {
+     "a": 1.703e-09,
+     "e": 2.0949e-09,
+     "i": 1.5259e-07,
+     "om": 2.1324e-06,
+     "w": 2.1598e-06,
+     "ma": 8.549e-07
+    }
+   },
+   "sbdb_sha256": "52da788d3c0144c653ef33de543b2542ee29ebfed4dcf67a05da4f1cfc491da4",
+   "gm_km3_s2": 0.114797616,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.022692552,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 442,
+   "name": "Eichsfeldia",
+   "carry": {
+    "gm_km3_s2": 0.013014846,
+    "gm_sigma_km3_s2": 0.0013348560000000002,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.345612074767527,
+    "e": 0.07083402932781997,
+    "i_deg": 6.068503044548234,
+    "Omega_deg": 134.777336077812,
+    "omega_deg": 86.21445209265141,
+    "M_deg": 92.62324421885663,
+    "sigma": {
+     "a": 8.5749e-10,
+     "e": 1.1465e-09,
+     "i": 5.9571e-08,
+     "om": 5.9384e-07,
+     "w": 1.0243e-06,
+     "ma": 1.0829e-06
+    }
+   },
+   "sbdb_sha256": "b9925896e75c38b8e8ebd9537c51f3dea9a6572b31baff17149f104a464b84ba",
+   "gm_km3_s2": 0.013014846,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0013348560000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 445,
+   "name": "Edna",
+   "carry": {
+    "gm_km3_s2": 0.231597516,
+    "gm_sigma_km3_s2": 0.052059384,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.200595824596275,
+    "e": 0.1995533618449259,
+    "i_deg": 21.31399557586538,
+    "Omega_deg": 291.9585655896432,
+    "omega_deg": 82.28407567224697,
+    "M_deg": 89.69119041309875,
+    "sigma": {
+     "a": 2.8966e-09,
+     "e": 1.0927e-09,
+     "i": 6.0546e-08,
+     "om": 1.9499e-07,
+     "w": 5.3574e-07,
+     "ma": 4.0372e-07
+    }
+   },
+   "sbdb_sha256": "7f1317adfaf1a217ea113fd512fc6f8a327f7016ec49ed36f906e19f50d54435",
+   "gm_km3_s2": 0.231597516,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.052059384,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 449,
+   "name": "Hamburga",
+   "carry": {
+    "gm_km3_s2": 0.10478619600000001,
+    "gm_sigma_km3_s2": 0.09343992000000001,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.549837616642877,
+    "e": 0.1738399630073777,
+    "i_deg": 3.079250276434157,
+    "Omega_deg": 85.76099720867369,
+    "omega_deg": 48.83831146378318,
+    "M_deg": 281.1030549503806,
+    "sigma": {
+     "a": 8.6884e-10,
+     "e": 1.3307e-09,
+     "i": 7.314e-08,
+     "om": 1.0278e-06,
+     "w": 1.0657e-06,
+     "ma": 3.9189e-07
+    }
+   },
+   "sbdb_sha256": "5ec8a2ed235b7d7f6de9b6dcfd0224ce2156d7c35811e91573234136ad89b80c",
+   "gm_km3_s2": 0.10478619600000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.09343992000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 455,
+   "name": "Bruchsalia",
+   "carry": {
+    "gm_km3_s2": 0.079423932,
+    "gm_sigma_km3_s2": 0.008009136,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.656418416654081,
+    "e": 0.294320140430811,
+    "i_deg": 12.01663589537679,
+    "Omega_deg": 76.06975753621893,
+    "omega_deg": 273.3433708868066,
+    "M_deg": 319.8296870065682,
+    "sigma": {
+     "a": 1.748e-09,
+     "e": 1.5685e-09,
+     "i": 1.0695e-07,
+     "om": 5.9841e-07,
+     "w": 7.2708e-07,
+     "ma": 8.3388e-07
+    }
+   },
+   "sbdb_sha256": "3540b4b70afd38480f32a8cfcea37cb1c496ec74def213477cb5c3114002c499",
+   "gm_km3_s2": 0.079423932,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.008009136,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 471,
+   "name": "Papagena",
+   "carry": {
+    "gm_km3_s2": 0.20356554000000002,
+    "gm_sigma_km3_s2": 0.115465044,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.890249049343906,
+    "e": 0.2294808670328268,
+    "i_deg": 15.01583043850709,
+    "Omega_deg": 83.76942935576243,
+    "omega_deg": 315.9578160190076,
+    "M_deg": 46.73171268418448,
+    "sigma": {
+     "a": 2.5399e-09,
+     "e": 2.1622e-09,
+     "i": 1.9211e-07,
+     "om": 7.1511e-07,
+     "w": 9.1237e-07,
+     "ma": 1.4171e-06
+    }
+   },
+   "sbdb_sha256": "bf84744cafcce96091f45e74100005d584cddac022e0aef8cd69f55b026f8f58",
+   "gm_km3_s2": 0.20356554000000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.115465044,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 485,
+   "name": "Genua",
+   "carry": {
+    "gm_km3_s2": 0.090770208,
+    "gm_sigma_km3_s2": 0.029366832000000002,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.751707429950792,
+    "e": 0.1892725831443576,
+    "i_deg": 13.86466109990205,
+    "Omega_deg": 193.3662363472104,
+    "omega_deg": 272.0726919804977,
+    "M_deg": 176.677053744063,
+    "sigma": {
+     "a": 1.6896e-09,
+     "e": 2.369e-09,
+     "i": 1.8994e-07,
+     "om": 1.0948e-06,
+     "w": 1.1924e-06,
+     "ma": 8.8571e-07
+    }
+   },
+   "sbdb_sha256": "3a6f36c0190eb8838ce3dbd7c6335e221ee586ee5379d17b0607439210e64f73",
+   "gm_km3_s2": 0.090770208,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.029366832000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 488,
+   "name": "Kreusa",
+   "carry": {
+    "gm_km3_s2": 0.165522144,
+    "gm_sigma_km3_s2": 0.076086792,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.167955056278382,
+    "e": 0.1585153068080011,
+    "i_deg": 11.47517110892412,
+    "Omega_deg": 82.98162593665144,
+    "omega_deg": 77.34561080545106,
+    "M_deg": 100.6966437315708,
+    "sigma": {
+     "a": 6.1902e-09,
+     "e": 3.2802e-09,
+     "i": 1.4633e-07,
+     "om": 1.0311e-06,
+     "w": 1.4565e-06,
+     "ma": 9.6167e-07
+    }
+   },
+   "sbdb_sha256": "c718932b85dc748b217436c493dbf7739d1afeed629ca09787a3c1f41dec0d47",
+   "gm_km3_s2": 0.165522144,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.076086792,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 503,
+   "name": "Evelyn",
+   "carry": {
+    "gm_km3_s2": 0.19021698,
+    "gm_sigma_km3_s2": 0.022692552,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.725819096106186,
+    "e": 0.1730884979698341,
+    "i_deg": 5.01076022661103,
+    "Omega_deg": 68.79846418017964,
+    "omega_deg": 41.56211226358128,
+    "M_deg": 168.0774568193463,
+    "sigma": {
+     "a": 1.1154e-09,
+     "e": 1.1668e-09,
+     "i": 8.9794e-08,
+     "om": 8.8539e-07,
+     "w": 9.7229e-07,
+     "ma": 6.1191e-07
+    }
+   },
+   "sbdb_sha256": "b909a0cb76968e2d3fae3939b09a817e1777d4d8599910e5086e30315cb0b3f7",
+   "gm_km3_s2": 0.19021698,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.022692552,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 505,
+   "name": "Cava",
+   "carry": {
+    "gm_km3_s2": 0.266303772,
+    "gm_sigma_km3_s2": 0.256292352,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.686790964281351,
+    "e": 0.2424915772004634,
+    "i_deg": 9.821952022002373,
+    "Omega_deg": 90.75535289444106,
+    "omega_deg": 337.21476279782,
+    "M_deg": 305.6979600844968,
+    "sigma": {
+     "a": 2.8913e-09,
+     "e": 1.744e-09,
+     "i": 1.0782e-07,
+     "om": 5.3411e-07,
+     "w": 8.2035e-07,
+     "ma": 1.0088e-06
+    }
+   },
+   "sbdb_sha256": "1b389ab61360946b2e97d46b7d3943261f408b3d7d48debde2396edcbdcf49e0",
+   "gm_km3_s2": 0.266303772,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.256292352,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 508,
+   "name": "Princetonia",
+   "carry": {
+    "gm_km3_s2": 0.199560972,
+    "gm_sigma_km3_s2": 0.04338282,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.162915722849277,
+    "e": 0.009640409165402604,
+    "i_deg": 13.29990759807333,
+    "Omega_deg": 44.02367557677771,
+    "omega_deg": 246.8169606992566,
+    "M_deg": 244.0570986250558,
+    "sigma": {
+     "a": 3.3503e-09,
+     "e": 1.8851e-09,
+     "i": 8.5069e-08,
+     "om": 3.6036e-07,
+     "w": 8.9776e-06,
+     "ma": 9.5055e-06
+    }
+   },
+   "sbdb_sha256": "965ffe52f8ca16960943238fd9a1db3f279dfbe32de99bbfc3a216aeb63a0144",
+   "gm_km3_s2": 0.199560972,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.04338282,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 516,
+   "name": "Amherstia",
+   "carry": {
+    "gm_km3_s2": 0.095442204,
+    "gm_sigma_km3_s2": 0.088767924,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.677331115687118,
+    "e": 0.2757442057208371,
+    "i_deg": 12.95536383727459,
+    "Omega_deg": 328.7122696723087,
+    "omega_deg": 258.0235976201024,
+    "M_deg": 115.0050447766867,
+    "sigma": {
+     "a": 2.0487e-09,
+     "e": 1.724e-09,
+     "i": 1.3651e-07,
+     "om": 6.6461e-07,
+     "w": 7.8464e-07,
+     "ma": 1.0755e-06
+    }
+   },
+   "sbdb_sha256": "d11526ed3b59168a461619fc9674e9a51c36d2ec1f8e20f087cbf3bafba86bc5",
+   "gm_km3_s2": 0.095442204,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.088767924,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 554,
+   "name": "Peraga",
+   "carry": {
+    "gm_km3_s2": 0.0439835052,
+    "gm_sigma_km3_s2": 0.0044050248,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.374395531092159,
+    "e": 0.1528228438472401,
+    "i_deg": 2.935849200349833,
+    "Omega_deg": 295.3478361119545,
+    "omega_deg": 127.66387012,
+    "M_deg": 104.7727588193445,
+    "sigma": {
+     "a": 1.3305e-09,
+     "e": 1.6656e-09,
+     "i": 1.2672e-07,
+     "om": 2.3461e-06,
+     "w": 2.3676e-06,
+     "ma": 9.1116e-07
+    }
+   },
+   "sbdb_sha256": "4dfcca3c5b2736f718cae570dcaad08bcc077b5c20bd36d0a6f390585b1dc841",
+   "gm_km3_s2": 0.0439835052,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0044050248,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 582,
+   "name": "Olympia",
+   "carry": {
+    "gm_km3_s2": 0.028699404,
+    "gm_sigma_km3_s2": 0.07808907600000001,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.612999972843865,
+    "e": 0.2201647767764635,
+    "i_deg": 30.00470647114967,
+    "Omega_deg": 155.6480932371652,
+    "omega_deg": 310.2723352181848,
+    "M_deg": 208.5876062146109,
+    "sigma": {
+     "a": 1.182e-09,
+     "e": 1.2155e-09,
+     "i": 7.1969e-08,
+     "om": 1.8469e-07,
+     "w": 4.2438e-07,
+     "ma": 7.4744e-07
+    }
+   },
+   "sbdb_sha256": "c3a6772c1760ae8e9e7e23cacaf092d489d2011688b357b81d9957e8265f984a",
+   "gm_km3_s2": 0.028699404,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.07808907600000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 584,
+   "name": "Semiramis",
+   "carry": {
+    "gm_km3_s2": 0.0549293244,
+    "gm_sigma_km3_s2": 0.0385105956,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.374133924254984,
+    "e": 0.2330958935112185,
+    "i_deg": 10.7195967316964,
+    "Omega_deg": 281.9892093536358,
+    "omega_deg": 85.44213536729089,
+    "M_deg": 56.30184321035699,
+    "sigma": {
+     "a": 1.5785e-09,
+     "e": 2.6376e-09,
+     "i": 1.8089e-07,
+     "om": 1.2221e-06,
+     "w": 1.2034e-06,
+     "ma": 9.6143e-07
+    }
+   },
+   "sbdb_sha256": "d18fe218b99e09d29ed08abfd550ebb01b47ddfbe4197e56526108cd49928c06",
+   "gm_km3_s2": 0.0549293244,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0385105956,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 604,
+   "name": "Tekmessa",
+   "carry": {
+    "gm_km3_s2": 0.09677706000000001,
+    "gm_sigma_km3_s2": 0.018687984000000005,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.156347246327039,
+    "e": 0.1917015675223731,
+    "i_deg": 4.415316747489767,
+    "Omega_deg": 11.80377796374276,
+    "omega_deg": 28.8830612563885,
+    "M_deg": 265.610131416953,
+    "sigma": {
+     "a": 4.0371e-09,
+     "e": 1.6298e-09,
+     "i": 8.4214e-08,
+     "om": 9.2129e-07,
+     "w": 9.7488e-07,
+     "ma": 1.376e-06
+    }
+   },
+   "sbdb_sha256": "0196a9a324d3f0ac0421eb3be71d80dd4afa61310de5ef6f7a1ed58a78979605",
+   "gm_km3_s2": 0.09677706000000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.018687984000000005,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 617,
+   "name": "Patroclus",
+   "carry": {
+    "gm_km3_s2": 0.090770208,
+    "gm_sigma_km3_s2": 0.007341708000000001,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 5.205975173988769,
+    "e": 0.1391467916238868,
+    "i_deg": 22.06359071054631,
+    "Omega_deg": 44.34968792774898,
+    "omega_deg": 308.8377281363527,
+    "M_deg": 58.67543160284279,
+    "sigma": {
+     "a": 2.6457e-08,
+     "e": 1.2747e-08,
+     "i": 9.1114e-07,
+     "om": 2.4664e-06,
+     "w": 4.4227e-06,
+     "ma": 4.2416e-06
+    }
+   },
+   "sbdb_sha256": "fb7b93ba3035536c1d68948a681e63f7665bec40f0461f0245b15e211bc35e85",
+   "gm_km3_s2": 0.090770208,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.007341708000000001,
+   "drop_reason": "not main belt by SBDB elements: a=5.206 q=4.482"
+  },
+  {
+   "number": 624,
+   "name": "Hektor",
+   "carry": {
+    "gm_km3_s2": 0.6640908600000001,
+    "gm_sigma_km3_s2": 0.008009136,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 5.276986092673823,
+    "e": 0.02434489234275647,
+    "i_deg": 18.14715224028094,
+    "Omega_deg": 342.8018513679027,
+    "omega_deg": 181.288859678094,
+    "M_deg": 24.91385327109803,
+    "sigma": {
+     "a": 2.7127e-08,
+     "e": 3.9432e-09,
+     "i": 8.8388e-08,
+     "om": 3.4645e-07,
+     "w": 1.0962e-05,
+     "ma": 1.2982e-05
+    }
+   },
+   "sbdb_sha256": "f372df952bd16cbcf5ed6de68f4a8c4d81ce3ba639652898b13cd0964da4cd09",
+   "gm_km3_s2": 0.6640908600000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.008009136,
+   "drop_reason": "not main belt by SBDB elements: a=5.277 q=5.149"
+  },
+  {
+   "number": 626,
+   "name": "Notburga",
+   "carry": {
+    "gm_km3_s2": 0.216246672,
+    "gm_sigma_km3_s2": 0.08676564,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.574902815198687,
+    "e": 0.24184046440614,
+    "i_deg": 25.37533955558528,
+    "Omega_deg": 341.5544661676596,
+    "omega_deg": 43.71520887793297,
+    "M_deg": 56.28392372316655,
+    "sigma": {
+     "a": 1.4899e-09,
+     "e": 1.2741e-09,
+     "i": 9.028e-08,
+     "om": 2.2652e-07,
+     "w": 3.2921e-07,
+     "ma": 6.8257e-07
+    }
+   },
+   "sbdb_sha256": "e773c11f0ca583e1d99c52cd877c19c29b545f2e1f63d918a8b67c434a030de4",
+   "gm_km3_s2": 0.216246672,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.08676564,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 654,
+   "name": "Zelinda",
+   "carry": {
+    "gm_km3_s2": 0.09010278000000001,
+    "gm_sigma_km3_s2": 0.009343992000000002,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.297318136245867,
+    "e": 0.231690979191226,
+    "i_deg": 18.09652749059077,
+    "Omega_deg": 278.3249488661814,
+    "omega_deg": 214.5263147314231,
+    "M_deg": 350.4196616176198,
+    "sigma": {
+     "a": 1.1201e-09,
+     "e": 3.0824e-09,
+     "i": 2.6129e-07,
+     "om": 1.0675e-06,
+     "w": 1.3545e-06,
+     "ma": 1.1289e-06
+    }
+   },
+   "sbdb_sha256": "7981234fa4b2767515114191c5a565e2a451a8d94aaabbea8abb7d960629901a",
+   "gm_km3_s2": 0.09010278000000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.009343992000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 665,
+   "name": "Sabine",
+   "carry": {
+    "gm_km3_s2": 0.0465864744,
+    "gm_sigma_km3_s2": 0.0265636344,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.143890524569746,
+    "e": 0.1723602989556141,
+    "i_deg": 14.74802494359679,
+    "Omega_deg": 298.3850353069538,
+    "omega_deg": 317.7802870148236,
+    "M_deg": 67.93051428739393,
+    "sigma": {
+     "a": 3.682e-09,
+     "e": 2.189e-09,
+     "i": 8.4392e-08,
+     "om": 4.2455e-07,
+     "w": 6.3122e-07,
+     "ma": 9.5642e-07
+    }
+   },
+   "sbdb_sha256": "c7fe510c473fca2b6c5eafdba0e45558ddfcfa5367488f0db2e8a0ef5883ba4d",
+   "gm_km3_s2": 0.0465864744,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0265636344,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 679,
+   "name": "Pax",
+   "carry": {
+    "gm_km3_s2": 0.0476543592,
+    "gm_sigma_km3_s2": 0.0132818172,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.585273472047811,
+    "e": 0.3102645092308488,
+    "i_deg": 24.41746642804581,
+    "Omega_deg": 112.0745827906907,
+    "omega_deg": 266.9866634978952,
+    "M_deg": 165.9499256017922,
+    "sigma": {
+     "a": 1.8806e-09,
+     "e": 1.4084e-09,
+     "i": 1.1079e-07,
+     "om": 2.2049e-07,
+     "w": 4.7436e-07,
+     "ma": 1.1577e-06
+    }
+   },
+   "sbdb_sha256": "a09209cfa68db5f79c633efd11773ea26c5e0394038da22f9693315fc2533732",
+   "gm_km3_s2": 0.0476543592,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0132818172,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 680,
+   "name": "Genoveva",
+   "carry": {
+    "gm_km3_s2": 0.17953813200000002,
+    "gm_sigma_km3_s2": 0.0026697120000000003,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.133138960197911,
+    "e": 0.2993593044408336,
+    "i_deg": 17.52348567813693,
+    "Omega_deg": 37.88513585301931,
+    "omega_deg": 245.4975820771765,
+    "M_deg": 300.9519347939001,
+    "sigma": {
+     "a": 2.0707e-09,
+     "e": 1.0206e-09,
+     "i": 5.9267e-08,
+     "om": 2.2876e-07,
+     "w": 3.4314e-07,
+     "ma": 8.5047e-07
+    }
+   },
+   "sbdb_sha256": "aea24639b8322db32c62a2f87d1f290912b180cc11284c9282560d701ef496bc",
+   "gm_km3_s2": 0.17953813200000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0026697120000000003,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 720,
+   "name": "Bohlinia",
+   "carry": {
+    "gm_km3_s2": 0.00398454516,
+    "gm_sigma_km3_s2": 0.0005339424000000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.888419791094555,
+    "e": 0.01762190399473825,
+    "i_deg": 2.349683575444044,
+    "Omega_deg": 35.52959069565846,
+    "omega_deg": 101.5756937555625,
+    "M_deg": 10.62081873683577,
+    "sigma": {
+     "a": 1.8414e-09,
+     "e": 1.0831e-09,
+     "i": 6.5802e-08,
+     "om": 1.2918e-06,
+     "w": 4.258e-06,
+     "ma": 4.1469e-06
+    }
+   },
+   "sbdb_sha256": "88b962cc85b00184aaa01fe6e19cadd0c21e58132a921113d5ea11f0d92fce2a",
+   "gm_km3_s2": 0.00398454516,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0005339424000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 735,
+   "name": "Marghanna",
+   "carry": {
+    "gm_km3_s2": 0.14349702,
+    "gm_sigma_km3_s2": 0.045385104,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.732029611910543,
+    "e": 0.321186063929469,
+    "i_deg": 16.85378965140704,
+    "Omega_deg": 42.81960315326169,
+    "omega_deg": 310.1967803957241,
+    "M_deg": 106.8685743105151,
+    "sigma": {
+     "a": 1.3895e-09,
+     "e": 6.7708e-10,
+     "i": 5.748e-08,
+     "om": 1.6648e-07,
+     "w": 3.1592e-07,
+     "ma": 7.8331e-07
+    }
+   },
+   "sbdb_sha256": "d011c66c7fc61d7c1d1f10b0e2e3d89c1a952c1ca1dffdda004844b1ad832290",
+   "gm_km3_s2": 0.14349702,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.045385104,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 739,
+   "name": "Mandeville",
+   "carry": {
+    "gm_km3_s2": 0.07742164800000001,
+    "gm_sigma_km3_s2": 0.071414796,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.738748975777659,
+    "e": 0.1418281534700273,
+    "i_deg": 20.67356640875336,
+    "Omega_deg": 136.4776296567365,
+    "omega_deg": 44.4176447097331,
+    "M_deg": 341.1879816755687,
+    "sigma": {
+     "a": 1.6495e-09,
+     "e": 1.605e-09,
+     "i": 1.2671e-07,
+     "om": 2.2755e-07,
+     "w": 6.4815e-07,
+     "ma": 8.4821e-07
+    }
+   },
+   "sbdb_sha256": "ae0348f47a47e35a647cae45b1080e5029b32e689f56f78a87a947d317b238e3",
+   "gm_km3_s2": 0.07742164800000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.071414796,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 747,
+   "name": "Winchester",
+   "carry": {
+    "gm_km3_s2": 0.25429006800000004,
+    "gm_sigma_km3_s2": 0.14816901600000001,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.99939343395657,
+    "e": 0.339786485758306,
+    "i_deg": 18.22155671494369,
+    "Omega_deg": 129.0485180041735,
+    "omega_deg": 277.6640532959006,
+    "M_deg": 19.4659629515492,
+    "sigma": {
+     "a": 2.5428e-09,
+     "e": 2.0837e-09,
+     "i": 1.4059e-07,
+     "om": 4.4176e-07,
+     "w": 5.2027e-07,
+     "ma": 1.0803e-06
+    }
+   },
+   "sbdb_sha256": "22b17ad69326efea19299cfa895633d63fcebc7c0a96922552a001a79dbb9d8e",
+   "gm_km3_s2": 0.25429006800000004,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.14816901600000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 751,
+   "name": "Faina",
+   "carry": {
+    "gm_km3_s2": 0.21824895600000002,
+    "gm_sigma_km3_s2": 0.038710824000000005,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.551823930753878,
+    "e": 0.1519563749697427,
+    "i_deg": 15.58982439606287,
+    "Omega_deg": 78.78980025583333,
+    "omega_deg": 302.8902089021281,
+    "M_deg": 104.8109874928795,
+    "sigma": {
+     "a": 1.8165e-09,
+     "e": 1.7363e-09,
+     "i": 1.093e-07,
+     "om": 4.1245e-07,
+     "w": 6.244e-07,
+     "ma": 1.1871e-06
+    }
+   },
+   "sbdb_sha256": "e0aa6f58a118b1c20d18283a97a478dbbb673a3d40417517b4eefeb8e42e8974",
+   "gm_km3_s2": 0.21824895600000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.038710824000000005,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 758,
+   "name": "Mancunia",
+   "carry": {
+    "gm_km3_s2": 0.062137546800000006,
+    "gm_sigma_km3_s2": 0.005339424000000001,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.191630085530075,
+    "e": 0.1479753439009842,
+    "i_deg": 5.608754799088107,
+    "Omega_deg": 106.0134879791984,
+    "omega_deg": 313.2559885187454,
+    "M_deg": 165.5433282072016,
+    "sigma": {
+     "a": 5.5511e-09,
+     "e": 2.5302e-09,
+     "i": 1.1768e-07,
+     "om": 1.3425e-06,
+     "w": 1.561e-06,
+     "ma": 1.03e-06
+    }
+   },
+   "sbdb_sha256": "22a10af2648fec1efc3f85ff18a76d24764c115e986e765ba831b7fc6c7106c1",
+   "gm_km3_s2": 0.062137546800000006,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.005339424000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 760,
+   "name": "Massinga",
+   "carry": {
+    "gm_km3_s2": 0.088767924,
+    "gm_sigma_km3_s2": 0.088100496,
+    "density_rank": "D"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.146691018540333,
+    "e": 0.2347401636473913,
+    "i_deg": 12.54275446630587,
+    "Omega_deg": 331.5276105470697,
+    "omega_deg": 200.2646210723601,
+    "M_deg": 205.3712984593882,
+    "sigma": {
+     "a": 4.5549e-09,
+     "e": 2.5427e-09,
+     "i": 2.1502e-07,
+     "om": 9.1423e-07,
+     "w": 8.8315e-07,
+     "ma": 1.2252e-06
+    }
+   },
+   "sbdb_sha256": "311da29342cc09a99a70bb8e29d5816218123287bb310f82aedbc246dde1f772",
+   "gm_km3_s2": 0.088767924,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.088100496,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 762,
+   "name": "Pulcova",
+   "carry": {
+    "gm_km3_s2": 0.09343992000000001,
+    "gm_sigma_km3_s2": 0.00667428,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.151737247182389,
+    "e": 0.107985277024856,
+    "i_deg": 13.10212868897361,
+    "Omega_deg": 305.5131865272776,
+    "omega_deg": 188.8196143941719,
+    "M_deg": 262.8837752170704,
+    "sigma": {
+     "a": 3.5134e-09,
+     "e": 1.983e-09,
+     "i": 1.0968e-07,
+     "om": 5.7837e-07,
+     "w": 1.0824e-06,
+     "ma": 1.7491e-06
+    }
+   },
+   "sbdb_sha256": "ec68cffd41d9ab037d8498aa54d8a6342871147f972dc07b42adcea734778933",
+   "gm_km3_s2": 0.09343992000000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.00667428,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 776,
+   "name": "Berbericia",
+   "carry": {
+    "gm_km3_s2": 0.14683416000000002,
+    "gm_sigma_km3_s2": 0.180872988,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.930752843424137,
+    "e": 0.1650360640891918,
+    "i_deg": 18.24593804784807,
+    "Omega_deg": 79.64685256172783,
+    "omega_deg": 306.1834716113766,
+    "M_deg": 224.0150690484719,
+    "sigma": {
+     "a": 3.528e-09,
+     "e": 2.0389e-09,
+     "i": 1.1919e-07,
+     "om": 5.9317e-07,
+     "w": 1.053e-06,
+     "ma": 9.3708e-07
+    }
+   },
+   "sbdb_sha256": "a9c5e1dce365d600f91c6c0be2d34e11cbb5d5c01c430dd8d43c229d781d8dac",
+   "gm_km3_s2": 0.14683416000000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.180872988,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 784,
+   "name": "Pickeringia",
+   "carry": {
+    "gm_km3_s2": 0.24961807200000002,
+    "gm_sigma_km3_s2": 0.021357696000000002,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.097379147461103,
+    "e": 0.2409891894748216,
+    "i_deg": 12.2815902606326,
+    "Omega_deg": 14.88915454197438,
+    "omega_deg": 237.7279311854927,
+    "M_deg": 135.2961233794825,
+    "sigma": {
+     "a": 2.3438e-09,
+     "e": 1.1707e-09,
+     "i": 6.8393e-08,
+     "om": 3.2387e-07,
+     "w": 5.2816e-07,
+     "ma": 4.3513e-07
+    }
+   },
+   "sbdb_sha256": "e38f18934be3532ef5f2e1fa914144cc318f1546b1c5fbd48299c7cdfafa00ad",
+   "gm_km3_s2": 0.24961807200000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.021357696000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 786,
+   "name": "Bredichina",
+   "carry": {
+    "gm_km3_s2": 0.18821469600000001,
+    "gm_sigma_km3_s2": 0.18621241200000002,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.189245744930196,
+    "e": 0.1514995062722691,
+    "i_deg": 14.50301343333022,
+    "Omega_deg": 89.61378973614474,
+    "omega_deg": 134.516675486509,
+    "M_deg": 288.8553321341284,
+    "sigma": {
+     "a": 3.6529e-09,
+     "e": 1.2618e-09,
+     "i": 8.6503e-08,
+     "om": 3.5705e-07,
+     "w": 6.7168e-07,
+     "ma": 1.4073e-06
+    }
+   },
+   "sbdb_sha256": "64e41f2f33baef21891226b87810c781bfbed1b4d781a1d372cbf8bd8c6c05eb",
+   "gm_km3_s2": 0.18821469600000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.18621241200000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 809,
+   "name": "Lundia",
+   "carry": {
+    "gm_km3_s2": 6.18705756e-05,
+    "gm_sigma_km3_s2": 2.06235252e-05,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.28289832798082,
+    "e": 0.1918961123005336,
+    "i_deg": 7.144442522349911,
+    "Omega_deg": 154.4888829219795,
+    "omega_deg": 196.2639029844219,
+    "M_deg": 25.25592481362316,
+    "sigma": {
+     "a": 4.7588e-10,
+     "e": 6.0204e-10,
+     "i": 3.0699e-08,
+     "om": 2.0028e-07,
+     "w": 2.584e-07,
+     "ma": 4.0174e-07
+    }
+   },
+   "sbdb_sha256": "6abe2a8e73a7a5cbe1853c94d60f9f203228ad1152cedf71bc4111d20a771505",
+   "gm_km3_s2": 6.18705756e-05,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 2.06235252e-05,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 854,
+   "name": "Frostia",
+   "carry": {
+    "gm_km3_s2": 7.0747368e-05,
+    "gm_sigma_km3_s2": 6.340566e-05,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.368069576209233,
+    "e": 0.1756649505900125,
+    "i_deg": 6.085174344268453,
+    "Omega_deg": 190.5098830039836,
+    "omega_deg": 84.54655414525577,
+    "M_deg": 21.68932831940167,
+    "sigma": {
+     "a": 5.5729e-10,
+     "e": 5.865e-10,
+     "i": 3.461e-08,
+     "om": 4.5285e-07,
+     "w": 5.2681e-07,
+     "ma": 3.7438e-07
+    }
+   },
+   "sbdb_sha256": "15afe85d1fd6de57787cd934b4e1c3c733fc7f7d5a2e5013ee03b13d6fb57648",
+   "gm_km3_s2": 7.0747368e-05,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 6.340566e-05,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 914,
+   "name": "Palisana",
+   "carry": {
+    "gm_km3_s2": 0.15684558,
+    "gm_sigma_km3_s2": 0.016018272,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.456533678292791,
+    "e": 0.2165104008229608,
+    "i_deg": 25.21292314959046,
+    "Omega_deg": 255.7383341871387,
+    "omega_deg": 49.34362059770959,
+    "M_deg": 271.7319935639327,
+    "sigma": {
+     "a": 8.8678e-10,
+     "e": 1.3098e-09,
+     "i": 1.0345e-07,
+     "om": 2.579e-07,
+     "w": 3.9611e-07,
+     "ma": 5.5004e-07
+    }
+   },
+   "sbdb_sha256": "533b123a29813c4c07bfae58616bb689cf94dd921a7ba5ed130d0e8f78670272",
+   "gm_km3_s2": 0.15684558,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.016018272,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 949,
+   "name": "Hel",
+   "carry": {
+    "gm_km3_s2": 0.115465044,
+    "gm_sigma_km3_s2": 0.041380536,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.996215161546523,
+    "e": 0.2004101348696638,
+    "i_deg": 10.64189298497844,
+    "Omega_deg": 320.5942394573109,
+    "omega_deg": 251.5490503162239,
+    "M_deg": 53.46480628853718,
+    "sigma": {
+     "a": 1.8156e-09,
+     "e": 1.2123e-09,
+     "i": 5.6297e-08,
+     "om": 2.7878e-07,
+     "w": 3.7233e-07,
+     "ma": 7.4492e-07
+    }
+   },
+   "sbdb_sha256": "1b7c94af2f91cfe55f72632f0e4cdc786fdb448565b62663ef0c5f7a6f3ff3b9",
+   "gm_km3_s2": 0.115465044,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.041380536,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 1013,
+   "name": "Tombecka",
+   "carry": {
+    "gm_km3_s2": 0.011346276,
+    "gm_sigma_km3_s2": 0.095442204,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.684247897361369,
+    "e": 0.2081174606645096,
+    "i_deg": 11.88980134890123,
+    "Omega_deg": 27.19824012151399,
+    "omega_deg": 99.27587848777597,
+    "M_deg": 93.36685106465052,
+    "sigma": {
+     "a": 1.1474e-09,
+     "e": 7.9061e-10,
+     "i": 5.3124e-08,
+     "om": 2.5018e-07,
+     "w": 3.8322e-07,
+     "ma": 6.5881e-07
+    }
+   },
+   "sbdb_sha256": "1293ab2d7f9b5e949e82c7fd8dd2b3ade0b2539e1084d4708e4018dd24efb5fc",
+   "gm_km3_s2": 0.011346276,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.095442204,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 1089,
+   "name": "Tama",
+   "carry": {
+    "gm_km3_s2": 5.9401092e-05,
+    "gm_sigma_km3_s2": 2.1357696e-05,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.213794010919557,
+    "e": 0.1270627084983221,
+    "i_deg": 3.726778006740903,
+    "Omega_deg": 71.44339758710778,
+    "omega_deg": 354.5770270783011,
+    "M_deg": 319.9269322363552,
+    "sigma": {
+     "a": 5.2748e-10,
+     "e": 1.166e-09,
+     "i": 4.7443e-08,
+     "om": 5.9463e-07,
+     "w": 6.3759e-07,
+     "ma": 4.5316e-07
+    }
+   },
+   "sbdb_sha256": "0fd8407a8d4355989126c150b00192b3a67946d10643eb2241f3dc3afd40d7eb",
+   "gm_km3_s2": 5.9401092e-05,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 2.1357696e-05,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 1171,
+   "name": "Rusthawelia",
+   "carry": {
+    "gm_km3_s2": 0.12080446800000001,
+    "gm_sigma_km3_s2": 0.01334856,
+    "density_rank": "crossed"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.173274632421365,
+    "e": 0.1946558730074459,
+    "i_deg": 3.086353165657739,
+    "Omega_deg": 121.4834030587117,
+    "omega_deg": 292.6774504370183,
+    "M_deg": 335.9173827548462,
+    "sigma": {
+     "a": 2.0286e-09,
+     "e": 8.9537e-10,
+     "i": 7.2583e-08,
+     "om": 9.0869e-07,
+     "w": 9.8423e-07,
+     "ma": 9.1297e-07
+    }
+   },
+   "sbdb_sha256": "9a4215bdf2c27d5f5d458f247585ff88317facfde664be87174dfbf5687df436",
+   "gm_km3_s2": 0.12080446800000001,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.01334856,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 1313,
+   "name": "Berna",
+   "carry": {
+    "gm_km3_s2": 0.00015017130000000002,
+    "gm_sigma_km3_s2": 0.00013348560000000002,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.655456256319224,
+    "e": 0.2075229640841896,
+    "i_deg": 12.56151557532353,
+    "Omega_deg": 298.0785221373893,
+    "omega_deg": 100.145231868249,
+    "M_deg": 112.9535109952851,
+    "sigma": {
+     "a": 8.3269e-10,
+     "e": 4.7433e-10,
+     "i": 3.6564e-08,
+     "om": 1.7623e-07,
+     "w": 3.1405e-07,
+     "ma": 5.5047e-07
+    }
+   },
+   "sbdb_sha256": "0f3cb581777bf7118f4d9df2352ce18631288e0edf26e485540f0ea5405fbb7b",
+   "gm_km3_s2": 0.00015017130000000002,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.00013348560000000002,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 1669,
+   "name": "Dagmar",
+   "carry": {
+    "gm_km3_s2": 0.00265636344,
+    "gm_sigma_km3_s2": 0.0005339424000000001,
+    "density_rank": "C"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 3.146609321818106,
+    "e": 0.1019584550943496,
+    "i_deg": 0.9304299408107175,
+    "Omega_deg": 18.42520684489697,
+    "omega_deg": 179.7304043301619,
+    "M_deg": 331.4295023777339,
+    "sigma": {
+     "a": 2.3567e-09,
+     "e": 8.2143e-10,
+     "i": 4.5548e-08,
+     "om": 2.6199e-06,
+     "w": 2.6912e-06,
+     "ma": 1.0886e-06
+    }
+   },
+   "sbdb_sha256": "9821a002f9c4f2888b0befff02f2c0e287d044e8056fc875cb26396773712bdb",
+   "gm_km3_s2": 0.00265636344,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 0.0005339424000000001,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 3169,
+   "name": "Ostro",
+   "carry": {
+    "gm_km3_s2": 1.24141608e-05,
+    "gm_sigma_km3_s2": 4.1380536000000005e-06,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 1.891710500301604,
+    "e": 0.06684799451705203,
+    "i_deg": 24.90703563146149,
+    "Omega_deg": 96.33660345285715,
+    "omega_deg": 32.85362554924112,
+    "M_deg": 252.2420386717389,
+    "sigma": {
+     "a": 4.3511e-10,
+     "e": 5.4354e-10,
+     "i": 4.0859e-08,
+     "om": 1.1941e-07,
+     "w": 7.5706e-07,
+     "ma": 3.9706e-07
+    }
+   },
+   "sbdb_sha256": "d6d2f94a32c01e5dd6d9dcfd60c063c359456f8733cc126146f6576095c4b486",
+   "gm_km3_s2": 1.24141608e-05,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 4.1380536000000005e-06,
+   "drop_reason": "not main belt by SBDB elements: a=1.892 q=1.765"
+  },
+  {
+   "number": 3749,
+   "name": "Balam",
+   "carry": {
+    "gm_km3_s2": 3.39720852e-05,
+    "gm_sigma_km3_s2": 1.334856e-06,
+    "density_rank": "E"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.236498879163686,
+    "e": 0.1097405577263214,
+    "i_deg": 5.383604738540334,
+    "Omega_deg": 295.6463564215526,
+    "omega_deg": 174.1005014061585,
+    "M_deg": 116.6766086171795,
+    "sigma": {
+     "a": 4.5167e-10,
+     "e": 6.3994e-10,
+     "i": 4.8242e-08,
+     "om": 4.6088e-07,
+     "w": 5.328e-07,
+     "ma": 5.3935e-07
+    }
+   },
+   "sbdb_sha256": "b4e56a71d16927286987533189c2511f3beb55bc90a70ee0619bcc0c443cb77f",
+   "gm_km3_s2": 3.39720852e-05,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 1.334856e-06,
+   "drop_reason": "GM < 0.3 floor"
+  },
+  {
+   "number": 4492,
+   "name": "Debussy",
+   "carry": {
+    "gm_km3_s2": 2.22253524e-05,
+    "gm_sigma_km3_s2": 2.002284e-05,
+    "density_rank": "B"
+   },
+   "bc2017": null,
+   "sbdb_gm_km3_s2": null,
+   "sbdb_gm_ref": null,
+   "elements": {
+    "epoch_jd_tdb": 2461200.5,
+    "a_au": 2.768482111617665,
+    "e": 0.177275438706945,
+    "i_deg": 8.018253742774043,
+    "Omega_deg": 349.6759106668916,
+    "omega_deg": 54.03820990864281,
+    "M_deg": 39.96243198059707,
+    "sigma": {
+     "a": 1.2256e-09,
+     "e": 6.66e-10,
+     "i": 4.1157e-08,
+     "om": 2.9562e-07,
+     "w": 3.7754e-07,
+     "ma": 6.7887e-07
+    }
+   },
+   "sbdb_sha256": "8763cb1929588d65cf8c0fb91ab4353d32e9c4c23f9713388d3e5ffe92653f58",
+   "gm_km3_s2": 2.22253524e-05,
+   "gm_source": "Carry 2012 average",
+   "gm_sigma_km3_s2": 2.002284e-05,
+   "drop_reason": "GM < 0.3 floor"
+  }
+ ]
+}

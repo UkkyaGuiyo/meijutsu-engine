@@ -1,0 +1,18 @@
+{
+ "tag": "phantom",
+ "direction": "bwd",
+ "n_bodies": 42,
+ "steps": 112018,
+ "resumes": 0,
+ "seconds": 139.0485429763794,
+ "rtol": 3e-14,
+ "atol": 1e-15,
+ "span_days": 73048.0,
+ "rhs": "rhs_jit (numba, dynamics2 equivalent)",
+ "n_daily": 73049,
+ "store_keys": [
+  "sun",
+  "earth",
+  "mars_barycenter"
+ ]
+}

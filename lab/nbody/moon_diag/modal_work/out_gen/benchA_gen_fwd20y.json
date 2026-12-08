@@ -1,0 +1,6 @@
+{
+ "rc": 0,
+ "wall_s": 168.27392530441284,
+ "stdout_tail": "  modal_benchA_gen t=1289d (3.5yr) steps=2000 moon_max=0.41 elapsed=30s rate=66.4st/s\n  modal_benchA_gen t=2577d (7.1yr) steps=4000 moon_max=0.80 elapsed=60s rate=66.7st/s\n  modal_benchA_gen t=3868d (10.6yr) steps=6000 moon_max=1.22 elapsed=89s rate=67.1st/s\n  modal_benchA_gen t=5158d (14.1yr) steps=8000 moon_max=1.64 elapsed=119s rate=67.0st/s\n  modal_benchA_gen t=6446d (17.6yr) steps=10000 moon_max=2.02 elapsed=148s rate=67.6st/s\n  modal_benchA_gen DONE moon max = 2.275 arcsec steps=11331 nfev=169967 resumes=0\n",
+ "stderr_tail": ""
+}

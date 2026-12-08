@@ -1,0 +1,11 @@
+  sun                max|dlon| =   0.0069 arcsec
+  mercury            max|dlon| =   0.0235 arcsec
+  venus              max|dlon| =   0.0265 arcsec
+  moon               max|dlon| =   2.9052 arcsec
+  mars_barycenter    max|dlon| =   0.0464 arcsec
+  jupiter_barycenter max|dlon| =   0.0067 arcsec
+  saturn_barycenter  max|dlon| =   0.0018 arcsec
+  uranus_barycenter  max|dlon| =   0.0100 arcsec
+  neptune_barycenter max|dlon| =   0.0081 arcsec
+  pluto_barycenter   max|dlon| =   0.0051 arcsec
+wrote planets_regression.json

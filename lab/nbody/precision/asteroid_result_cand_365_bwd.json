@@ -1,0 +1,18 @@
+{
+ "tag": "cand_365",
+ "direction": "bwd",
+ "n_bodies": 42,
+ "steps": 112018,
+ "resumes": 0,
+ "seconds": 136.2027611732483,
+ "rtol": 3e-14,
+ "atol": 1e-15,
+ "span_days": 73048.0,
+ "rhs": "rhs_jit (numba, dynamics2 equivalent)",
+ "n_daily": 73049,
+ "store_keys": [
+  "sun",
+  "earth",
+  "mars_barycenter"
+ ]
+}

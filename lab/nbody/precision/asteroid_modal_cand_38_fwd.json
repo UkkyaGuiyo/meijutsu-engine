@@ -1,0 +1,9 @@
+{
+ "tag": "cand_38",
+ "direction": "fwd",
+ "rc": 0,
+ "wall_s": 220.7313187122345,
+ "stdout_tail": "  cand_38 fwd t=32609/146104d steps=50000 di=32609/146105 elapsed=48s\n  cand_38 fwd t=65216/146104d steps=100000 di=65216/146105 elapsed=95s\n  cand_38 fwd t=97827/146104d steps=150000 di=97827/146105 elapsed=143s\n  cand_38 fwd t=130437/146104d steps=200000 di=130437/146105 elapsed=190s\n{\n \"tag\": \"cand_38\",\n \"direction\": \"fwd\",\n \"n_bodies\": 42,\n \"steps\": 224023,\n \"resumes\": 0,\n \"seconds\": 213.06524991989136,\n \"rtol\": 3e-14,\n \"atol\": 1e-15,\n \"span_days\": 146104.0,\n \"rhs\": \"rhs_jit (numba, dynamics2 equivalent)\",\n \"n_daily\": 146105,\n \"store_keys\": [\n  \"sun\",\n  \"earth\",\n  \"mars_barycenter\"\n ]\n}\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/asteroid/cand_38_fwd"
+}

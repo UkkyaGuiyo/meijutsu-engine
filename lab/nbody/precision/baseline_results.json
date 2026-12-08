@@ -1,0 +1,1830 @@
+{
+ "meta": {
+  "model": "nbody-cheb/4.0 generation system (condition A, JIT RHS)",
+  "grids": {
+   "daily": "219153 epochs, 12:00 TDB, 1800-01-01..2400-01-08",
+   "h6": "876609 epochs, 6-hourly, same span"
+  },
+  "indicator": "signed geocentric ecliptic longitude difference vs DE440 (arcsec), IAU 2006 obliquity convention of MODEL_SPEC section 8"
+ },
+ "residuals": {
+  "sun": {
+   "n": 219153,
+   "max_abs_arcsec": 0.023004819809102628,
+   "signed_at_max_arcsec": 0.023004819809102628,
+   "jd_at_max": 2597641.0,
+   "date_at_max": "2399-12-31",
+   "rms_arcsec": 0.008302179294788013,
+   "mean_signed_arcsec": 0.005571038556382847,
+   "mean_abs_arcsec": 0.005586348365669208,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 0.003405843312975776,
+     "signed_arcsec": 0.003405843312975776,
+     "jd": 2378758.0,
+     "date": "1800-09-19"
+    },
+    "1900s": {
+     "max_abs_arcsec": 0.0009062722028829739,
+     "signed_arcsec": 0.0009062722028829739,
+     "jd": 2415936.0,
+     "date": "1902-07-05"
+    },
+    "2000s": {
+     "max_abs_arcsec": 0.002740630225162022,
+     "signed_arcsec": 0.002740630225162022,
+     "jd": 2487740.0,
+     "date": "2099-02-05"
+    },
+    "2100s": {
+     "max_abs_arcsec": 0.007113777087397466,
+     "signed_arcsec": 0.007113777087397466,
+     "jd": 2523532.0,
+     "date": "2197-02-03"
+    },
+    "2200s": {
+     "max_abs_arcsec": 0.013194459234000533,
+     "signed_arcsec": 0.013194459234000533,
+     "jd": 2559324.0,
+     "date": "2295-02-02"
+    },
+    "2300s": {
+     "max_abs_arcsec": 0.023004819809102628,
+     "signed_arcsec": 0.023004819809102628,
+     "jd": 2597641.0,
+     "date": "2399-12-31"
+    }
+   }
+  },
+  "mercury": {
+   "n": 219153,
+   "max_abs_arcsec": 0.1117830297062028,
+   "signed_at_max_arcsec": 0.1117830297062028,
+   "jd_at_max": 2596343.0,
+   "date_at_max": "2396-06-11",
+   "rms_arcsec": 0.020944576224699665,
+   "mean_signed_arcsec": 0.005593923913911471,
+   "mean_abs_arcsec": 0.013693752241371536,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 0.062424354121048964,
+     "signed_arcsec": -0.062424354121048964,
+     "jd": 2380462.0,
+     "date": "1805-05-20"
+    },
+    "1900s": {
+     "max_abs_arcsec": 0.030439940974247293,
+     "signed_arcsec": -0.030439940974247293,
+     "jd": 2415923.0,
+     "date": "1902-06-22"
+    },
+    "2000s": {
+     "max_abs_arcsec": 0.03063904841837939,
+     "signed_arcsec": 0.03063904841837939,
+     "jd": 2487884.0,
+     "date": "2099-06-29"
+    },
+    "2100s": {
+     "max_abs_arcsec": 0.0599801418388779,
+     "signed_arcsec": 0.0599801418388779,
+     "jd": 2524383.0,
+     "date": "2199-06-04"
+    },
+    "2200s": {
+     "max_abs_arcsec": 0.08404859037227652,
+     "signed_arcsec": 0.08404859037227652,
+     "jd": 2557987.0,
+     "date": "2291-06-06"
+    },
+    "2300s": {
+     "max_abs_arcsec": 0.1117830297062028,
+     "signed_arcsec": 0.1117830297062028,
+     "jd": 2596343.0,
+     "date": "2396-06-11"
+    }
+   }
+  },
+  "venus": {
+   "n": 219153,
+   "max_abs_arcsec": 0.04902455596038635,
+   "signed_at_max_arcsec": 0.04902455596038635,
+   "jd_at_max": 2596227.0,
+   "date_at_max": "2396-02-16",
+   "rms_arcsec": 0.009924357214706312,
+   "mean_signed_arcsec": 0.00557610835456039,
+   "mean_abs_arcsec": 0.006525507482058722,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 0.03438823011947534,
+     "signed_arcsec": -0.03438823011947534,
+     "jd": 2379594.0,
+     "date": "1803-01-03"
+    },
+    "1900s": {
+     "max_abs_arcsec": 0.01518222163667815,
+     "signed_arcsec": -0.01518222163667815,
+     "jd": 2415799.0,
+     "date": "1902-02-18"
+    },
+    "2000s": {
+     "max_abs_arcsec": 0.016114908294184715,
+     "signed_arcsec": 0.016114908294184715,
+     "jd": 2487032.0,
+     "date": "2097-02-27"
+    },
+    "2100s": {
+     "max_abs_arcsec": 0.028507699983038037,
+     "signed_arcsec": 0.028507699983038037,
+     "jd": 2523821.0,
+     "date": "2197-11-19"
+    },
+    "2200s": {
+     "max_abs_arcsec": 0.03910289860868943,
+     "signed_arcsec": 0.03910289860868943,
+     "jd": 2560024.0,
+     "date": "2297-01-02"
+    },
+    "2300s": {
+     "max_abs_arcsec": 0.04902455596038635,
+     "signed_arcsec": 0.04902455596038635,
+     "jd": 2596227.0,
+     "date": "2396-02-16"
+    }
+   }
+  },
+  "moon": {
+   "n": 876609,
+   "max_abs_arcsec": 15.063884670621519,
+   "signed_at_max_arcsec": 15.063884670621519,
+   "jd_at_max": 2378956.0,
+   "date_at_max": "1801-04-05",
+   "rms_arcsec": 7.037874763966947,
+   "mean_signed_arcsec": -1.3607844416731267,
+   "mean_abs_arcsec": 6.135635725348636,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 15.063884670621519,
+     "signed_arcsec": 15.063884670621519,
+     "jd": 2378956.0,
+     "date": "1801-04-05"
+    },
+    "1900s": {
+     "max_abs_arcsec": 9.964088062110932,
+     "signed_arcsec": 9.964088062110932,
+     "jd": 2415080.0,
+     "date": "1900-03-01"
+    },
+    "2000s": {
+     "max_abs_arcsec": 8.901210125100079,
+     "signed_arcsec": -8.901210125100079,
+     "jd": 2488045.0,
+     "date": "2099-12-07"
+    },
+    "2100s": {
+     "max_abs_arcsec": 12.936193193945655,
+     "signed_arcsec": -12.936193193945655,
+     "jd": 2524526.75,
+     "date": "2199-10-26"
+    },
+    "2200s": {
+     "max_abs_arcsec": 13.290239422440209,
+     "signed_arcsec": -13.290239422440209,
+     "jd": 2535631.25,
+     "date": "2230-03-22"
+    },
+    "2300s": {
+     "max_abs_arcsec": 12.072754751818593,
+     "signed_arcsec": -12.072754751818593,
+     "jd": 2560761.0,
+     "date": "2299-01-09"
+    }
+   },
+   "daily_grid": {
+    "n": 219153,
+    "max_abs_arcsec": 15.063884670621519,
+    "signed_at_max_arcsec": 15.063884670621519,
+    "jd_at_max": 2378956.0,
+    "date_at_max": "1801-04-05",
+    "rms_arcsec": 7.037872201267607,
+    "mean_signed_arcsec": -1.3607593007107246,
+    "mean_abs_arcsec": 6.135647671821399,
+    "by_century": {
+     "1800s": {
+      "max_abs_arcsec": 15.063884670621519,
+      "signed_arcsec": 15.063884670621519,
+      "jd": 2378956.0,
+      "date": "1801-04-05"
+     },
+     "1900s": {
+      "max_abs_arcsec": 9.964088062110932,
+      "signed_arcsec": 9.964088062110932,
+      "jd": 2415080.0,
+      "date": "1900-03-01"
+     },
+     "2000s": {
+      "max_abs_arcsec": 8.901210125100079,
+      "signed_arcsec": -8.901210125100079,
+      "jd": 2488045.0,
+      "date": "2099-12-07"
+     },
+     "2100s": {
+      "max_abs_arcsec": 12.923740635665126,
+      "signed_arcsec": -12.923740635665126,
+      "jd": 2524527.0,
+      "date": "2199-10-26"
+     },
+     "2200s": {
+      "max_abs_arcsec": 13.288094287759122,
+      "signed_arcsec": -13.288094287759122,
+      "jd": 2535631.0,
+      "date": "2230-03-22"
+     },
+     "2300s": {
+      "max_abs_arcsec": 12.072754751818593,
+      "signed_arcsec": -12.072754751818593,
+      "jd": 2560761.0,
+      "date": "2299-01-09"
+     }
+    }
+   }
+  },
+  "mars": {
+   "n": 219153,
+   "max_abs_arcsec": 0.05955944836841809,
+   "signed_at_max_arcsec": 0.05955944836841809,
+   "jd_at_max": 2556612.0,
+   "date_at_max": "2287-08-31",
+   "rms_arcsec": 0.012164455260901262,
+   "mean_signed_arcsec": 0.007260395194947944,
+   "mean_abs_arcsec": 0.008929475956217235,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 0.04117303838029329,
+     "signed_arcsec": 0.04117303838029329,
+     "jd": 2412318.0,
+     "date": "1892-08-07"
+    },
+    "1900s": {
+     "max_abs_arcsec": 0.03678277092831195,
+     "signed_arcsec": 0.03678277092831195,
+     "jd": 2418576.0,
+     "date": "1909-09-26"
+    },
+    "2000s": {
+     "max_abs_arcsec": 0.029339246066228952,
+     "signed_arcsec": -0.029339246066228952,
+     "jd": 2487183.0,
+     "date": "2097-07-28"
+    },
+    "2100s": {
+     "max_abs_arcsec": 0.029107631121405575,
+     "signed_arcsec": -0.029107631121405575,
+     "jd": 2493441.0,
+     "date": "2114-09-16"
+    },
+    "2200s": {
+     "max_abs_arcsec": 0.05955944836841809,
+     "signed_arcsec": 0.05955944836841809,
+     "jd": 2556612.0,
+     "date": "2287-08-31"
+    },
+    "2300s": {
+     "max_abs_arcsec": 0.05883985604668851,
+     "signed_arcsec": 0.05883985604668851,
+     "jd": 2568313.0,
+     "date": "2319-09-14"
+    }
+   }
+  },
+  "jupiter": {
+   "n": 219153,
+   "max_abs_arcsec": 0.046696335118667776,
+   "signed_at_max_arcsec": -0.046696335118667776,
+   "jd_at_max": 2594274.0,
+   "date_at_max": "2390-10-12",
+   "rms_arcsec": 0.016275184256285512,
+   "mean_signed_arcsec": -0.008106752350246278,
+   "mean_abs_arcsec": 0.01334105730753013,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 0.020003577162697184,
+     "signed_arcsec": 0.020003577162697184,
+     "jd": 2382075.0,
+     "date": "1809-10-19"
+    },
+    "1900s": {
+     "max_abs_arcsec": 0.009541976578475442,
+     "signed_arcsec": 0.009541976578475442,
+     "jd": 2416776.0,
+     "date": "1904-10-22"
+    },
+    "2000s": {
+     "max_abs_arcsec": 0.010962906844724785,
+     "signed_arcsec": -0.010962906844724785,
+     "jd": 2486175.0,
+     "date": "2094-10-24"
+    },
+    "2100s": {
+     "max_abs_arcsec": 0.023016552427179704,
+     "signed_arcsec": -0.023016552427179704,
+     "jd": 2524471.0,
+     "date": "2199-08-31"
+    },
+    "2200s": {
+     "max_abs_arcsec": 0.0345540540820366,
+     "signed_arcsec": -0.0345540540820366,
+     "jd": 2559568.0,
+     "date": "2295-10-04"
+    },
+    "2300s": {
+     "max_abs_arcsec": 0.046696335118667776,
+     "signed_arcsec": -0.046696335118667776,
+     "jd": 2594274.0,
+     "date": "2390-10-12"
+    }
+   }
+  },
+  "saturn": {
+   "n": 219153,
+   "max_abs_arcsec": 0.008231502749822539,
+   "signed_at_max_arcsec": 0.008231502749822539,
+   "jd_at_max": 2592708.0,
+   "date_at_max": "2386-06-29",
+   "rms_arcsec": 0.0025659902137322864,
+   "mean_signed_arcsec": 0.0012694316251542497,
+   "mean_abs_arcsec": 0.0019954877280590594,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 0.003426513319482183,
+     "signed_arcsec": -0.003426513319482183,
+     "jd": 2378521.0,
+     "date": "1800-01-25"
+    },
+    "1900s": {
+     "max_abs_arcsec": 0.0015429580685122346,
+     "signed_arcsec": -0.0015429580685122346,
+     "jd": 2420484.0,
+     "date": "1914-12-17"
+    },
+    "2000s": {
+     "max_abs_arcsec": 0.0015088978898347705,
+     "signed_arcsec": 0.0015088978898347705,
+     "jd": 2484935.0,
+     "date": "2091-06-02"
+    },
+    "2100s": {
+     "max_abs_arcsec": 0.0032530941780350986,
+     "signed_arcsec": 0.0032530941780350986,
+     "jd": 2517476.0,
+     "date": "2180-07-06"
+    },
+    "2200s": {
+     "max_abs_arcsec": 0.005646981071549817,
+     "signed_arcsec": 0.005646981071549817,
+     "jd": 2559823.0,
+     "date": "2296-06-15"
+    },
+    "2300s": {
+     "max_abs_arcsec": 0.008231502749822539,
+     "signed_arcsec": 0.008231502749822539,
+     "jd": 2592708.0,
+     "date": "2386-06-29"
+    }
+   }
+  },
+  "uranus": {
+   "n": 219153,
+   "max_abs_arcsec": 0.05857502320623098,
+   "signed_at_max_arcsec": 0.05857502320623098,
+   "jd_at_max": 2595195.0,
+   "date_at_max": "2393-04-20",
+   "rms_arcsec": 0.02280533415220513,
+   "mean_signed_arcsec": 0.011638947466345152,
+   "mean_abs_arcsec": 0.018210010271153904,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 0.02677161025985697,
+     "signed_arcsec": -0.02677161025985697,
+     "jd": 2378577.0,
+     "date": "1800-03-22"
+    },
+    "1900s": {
+     "max_abs_arcsec": 0.009855165285443945,
+     "signed_arcsec": -0.009855165285443945,
+     "jd": 2415169.0,
+     "date": "1900-05-29"
+    },
+    "2000s": {
+     "max_abs_arcsec": 0.009867720029888005,
+     "signed_arcsec": 0.009867720029888005,
+     "jd": 2474318.0,
+     "date": "2062-05-08"
+    },
+    "2100s": {
+     "max_abs_arcsec": 0.020880548515833652,
+     "signed_arcsec": 0.020880548515833652,
+     "jd": 2524579.0,
+     "date": "2199-12-17"
+    },
+    "2200s": {
+     "max_abs_arcsec": 0.04123697239037938,
+     "signed_arcsec": 0.04123697239037938,
+     "jd": 2560071.0,
+     "date": "2297-02-18"
+    },
+    "2300s": {
+     "max_abs_arcsec": 0.05857502320623098,
+     "signed_arcsec": 0.05857502320623098,
+     "jd": 2595195.0,
+     "date": "2393-04-20"
+    }
+   }
+  },
+  "neptune": {
+   "n": 219153,
+   "max_abs_arcsec": 0.20592637375784761,
+   "signed_at_max_arcsec": 0.20592637375784761,
+   "jd_at_max": 2597645.0,
+   "date_at_max": "2400-01-04",
+   "rms_arcsec": 0.07986082617987168,
+   "mean_signed_arcsec": 0.037782801394779304,
+   "mean_abs_arcsec": 0.06324627989453649,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 0.07194933718892571,
+     "signed_arcsec": -0.07194933718892571,
+     "jd": 2391486.0,
+     "date": "1835-07-26"
+    },
+    "1900s": {
+     "max_abs_arcsec": 0.04368359211639472,
+     "signed_arcsec": -0.04368359211639472,
+     "jd": 2415021.0,
+     "date": "1900-01-01"
+    },
+    "2000s": {
+     "max_abs_arcsec": 0.04173922816335107,
+     "signed_arcsec": 0.04173922816335107,
+     "jd": 2487758.0,
+     "date": "2099-02-23"
+    },
+    "2100s": {
+     "max_abs_arcsec": 0.06671069508001892,
+     "signed_arcsec": 0.06671069508001892,
+     "jd": 2524517.0,
+     "date": "2199-10-16"
+    },
+    "2200s": {
+     "max_abs_arcsec": 0.10855614023057569,
+     "signed_arcsec": 0.10855614023057569,
+     "jd": 2559789.0,
+     "date": "2296-05-12"
+    },
+    "2300s": {
+     "max_abs_arcsec": 0.20592637375784761,
+     "signed_arcsec": 0.20592637375784761,
+     "jd": 2597645.0,
+     "date": "2400-01-04"
+    }
+   }
+  },
+  "pluto": {
+   "n": 219153,
+   "max_abs_arcsec": 0.24147740784883354,
+   "signed_at_max_arcsec": 0.24147740784883354,
+   "jd_at_max": 2574188.0,
+   "date_at_max": "2335-10-15",
+   "rms_arcsec": 0.10783550731818506,
+   "mean_signed_arcsec": 0.037090511999827915,
+   "mean_abs_arcsec": 0.06853812446326604,
+   "by_century": {
+    "1800s": {
+     "max_abs_arcsec": 0.04610102835158614,
+     "signed_arcsec": -0.04610102835158614,
+     "jd": 2391190.0,
+     "date": "1834-10-03"
+    },
+    "1900s": {
+     "max_abs_arcsec": 0.01955161055775534,
+     "signed_arcsec": -0.01955161055775534,
+     "jd": 2415021.0,
+     "date": "1900-01-01"
+    },
+    "2000s": {
+     "max_abs_arcsec": 0.019936654950925004,
+     "signed_arcsec": 0.019936654950925004,
+     "jd": 2487991.0,
+     "date": "2099-10-14"
+    },
+    "2100s": {
+     "max_abs_arcsec": 0.07522726868955942,
+     "signed_arcsec": -0.07522726868955942,
+     "jd": 2524593.0,
+     "date": "2199-12-31"
+    },
+    "2200s": {
+     "max_abs_arcsec": 0.2163954963634751,
+     "signed_arcsec": 0.2163954963634751,
+     "jd": 2559892.0,
+     "date": "2296-08-23"
+    },
+    "2300s": {
+     "max_abs_arcsec": 0.24147740784883354,
+     "signed_arcsec": 0.24147740784883354,
+     "jd": 2574188.0,
+     "date": "2335-10-15"
+    }
+   }
+  }
+ },
+ "earth_ssb_pos_diff_km": {
+  "max": 137.16266003248572,
+  "jd_at_max": 2409350.0,
+  "date_at_max": "1884-06-22",
+  "rms": 107.5091702775752
+ },
+ "j2000_state_check": [
+  {
+   "body": "sun",
+   "dpos_km": 118.1632247963299,
+   "dvel_km_per_day": 0.0015786141682982327,
+   "dvel_m_per_s": 1.8270997318266582e-05
+  },
+  {
+   "body": "mercury",
+   "dpos_km": 118.16322479383409,
+   "dvel_km_per_day": 0.0015786141719152736,
+   "dvel_m_per_s": 1.827099736013048e-05
+  },
+  {
+   "body": "venus",
+   "dpos_km": 118.163224788773,
+   "dvel_km_per_day": 0.001578614300017871,
+   "dvel_m_per_s": 1.8270998842799432e-05
+  },
+  {
+   "body": "earth",
+   "dpos_km": 118.16322479404236,
+   "dvel_km_per_day": 0.00157861417519188,
+   "dvel_m_per_s": 1.827099739805417e-05
+  },
+  {
+   "body": "moon",
+   "dpos_km": 118.16322479404236,
+   "dvel_km_per_day": 0.00157861417519188,
+   "dvel_m_per_s": 1.827099739805417e-05
+  },
+  {
+   "body": "mars",
+   "dpos_km": 118.163224803924,
+   "dvel_km_per_day": 0.001578614158131065,
+   "dvel_m_per_s": 1.8270997200591033e-05
+  },
+  {
+   "body": "jupiter",
+   "dpos_km": 118.163224814498,
+   "dvel_km_per_day": 0.0015786141719152736,
+   "dvel_m_per_s": 1.827099736013048e-05
+  },
+  {
+   "body": "saturn",
+   "dpos_km": 118.16322481616415,
+   "dvel_km_per_day": 0.00157861417519188,
+   "dvel_m_per_s": 1.827099739805417e-05
+  },
+  {
+   "body": "uranus",
+   "dpos_km": 118.16322474095982,
+   "dvel_km_per_day": 0.0015786141679608769,
+   "dvel_m_per_s": 1.8270997314362e-05
+  },
+  {
+   "body": "neptune",
+   "dpos_km": 118.1632247785378,
+   "dvel_km_per_day": 0.0015786141679608769,
+   "dvel_m_per_s": 1.8270997314362e-05
+  },
+  {
+   "body": "pluto",
+   "dpos_km": 118.16322452862765,
+   "dvel_km_per_day": 0.0015786141679608769,
+   "dvel_m_per_s": 1.8270997314362e-05
+  }
+ ],
+ "decomposition": [
+  {
+   "body": "sun",
+   "jd": 2378758.0,
+   "date": "1800-09-19",
+   "peak_kind": "century:1800s",
+   "lam_myE_myT_deg": 179.05720962435,
+   "lam_myE_deT_deg": 179.05718147729468,
+   "lam_deE_myT_deg": 179.05723682535557,
+   "lam_deE_deT_deg": 179.05720867828242,
+   "total_arcsec": 0.003405843312975776,
+   "earth_contribution_arcsec": -0.09792355588160717,
+   "target_contribution_arcsec": 0.10132946334806547,
+   "cross_term_arcsec": -6.415348252630793e-08,
+   "earth_pos_diff_km": 104.25878505084079,
+   "target_pos_diff_km": 105.9880894313728,
+   "earth_vel_diff_km_day": 0.09545801831690635,
+   "target_vel_diff_km_day": 0.0038957862874472214
+  },
+  {
+   "body": "sun",
+   "jd": 2415936.0,
+   "date": "1902-07-05",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 103.8699071524437,
+   "lam_myE_deT_deg": 103.86994850438289,
+   "lam_deE_myT_deg": 103.86986554874926,
+   "lam_deE_deT_deg": 103.86990690070142,
+   "total_arcsec": 0.0009062722028829739,
+   "earth_contribution_arcsec": 0.1497732532811824,
+   "target_contribution_arcsec": -0.1488670278376958,
+   "cross_term_arcsec": 4.675939635490067e-08,
+   "earth_pos_diff_km": 135.70704510604264,
+   "target_pos_diff_km": 135.21684182718448,
+   "earth_vel_diff_km_day": 0.05550735424056581,
+   "target_vel_diff_km_day": 0.0021560259648038477
+  },
+  {
+   "body": "sun",
+   "jd": 2487740.0,
+   "date": "2099-02-05",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 315.598261838016,
+   "lam_myE_deT_deg": 315.5982196616195,
+   "lam_deE_myT_deg": 315.5983032531145,
+   "lam_deE_deT_deg": 315.59826107672984,
+   "total_arcsec": 0.002740630225162022,
+   "earth_contribution_arcsec": -0.14909439719303919,
+   "target_contribution_arcsec": 0.15183498485384916,
+   "cross_term_arcsec": 4.256435204297304e-08,
+   "earth_pos_diff_km": 109.59918242621542,
+   "target_pos_diff_km": 111.50187038386373,
+   "earth_vel_diff_km_day": 0.07139327131461999,
+   "target_vel_diff_km_day": 0.0015400864531218063
+  },
+  {
+   "body": "sun",
+   "jd": 2523532.0,
+   "date": "2197-02-03",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 312.42022283317203,
+   "lam_myE_deT_deg": 312.42020493234276,
+   "lam_deE_myT_deg": 312.4202387579658,
+   "lam_deE_deT_deg": 312.42022085712284,
+   "total_arcsec": 0.007113777087397466,
+   "earth_contribution_arcsec": -0.057329208311784896,
+   "target_contribution_arcsec": 0.06444303471653257,
+   "cross_term_arcsec": -4.9317350203637034e-08,
+   "earth_pos_diff_km": 83.41538352616134,
+   "target_pos_diff_km": 86.01166334482335,
+   "earth_vel_diff_km_day": 0.1376466192484714,
+   "target_vel_diff_km_day": 0.0042231489459073355
+  },
+  {
+   "body": "sun",
+   "jd": 2559324.0,
+   "date": "2295-02-02",
+   "peak_kind": "century:2200s",
+   "lam_myE_myT_deg": 309.23047188815013,
+   "lam_myE_deT_deg": 309.23050013940616,
+   "lam_deE_myT_deg": 309.2304399717682,
+   "lam_deE_deT_deg": 309.23046822302257,
+   "total_arcsec": 0.013194459234000533,
+   "earth_contribution_arcsec": 0.11489898092804651,
+   "target_contribution_arcsec": -0.10170451575959305,
+   "cross_term_arcsec": -5.934452929068357e-09,
+   "earth_pos_diff_km": 82.37424511035964,
+   "target_pos_diff_km": 73.00020048063905,
+   "earth_vel_diff_km_day": 0.20722475193296,
+   "target_vel_diff_km_day": 0.004243067092244535
+  },
+  {
+   "body": "sun",
+   "jd": 2597641.0,
+   "date": "2399-12-31",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 273.6744251738932,
+   "lam_myE_deT_deg": 273.67440187097134,
+   "lam_deE_myT_deg": 273.67444208657196,
+   "lam_deE_deT_deg": 273.6744187836655,
+   "total_arcsec": 0.023004819809102628,
+   "earth_contribution_arcsec": -0.06088569894018292,
+   "target_contribution_arcsec": 0.0838904632928461,
+   "cross_term_arcsec": 5.54564394406043e-08,
+   "earth_pos_diff_km": 96.78357644227476,
+   "target_pos_diff_km": 105.268948605249,
+   "earth_vel_diff_km_day": 0.3037762362372748,
+   "target_vel_diff_km_day": 0.003133477532530304
+  },
+  {
+   "body": "mercury",
+   "jd": 2380462.0,
+   "date": "1805-05-20",
+   "peak_kind": "century:1800s",
+   "lam_myE_myT_deg": 60.48252395660361,
+   "lam_myE_deT_deg": 60.48259957010608,
+   "lam_deE_myT_deg": 60.48246568313936,
+   "lam_deE_deT_deg": 60.482541296701974,
+   "total_arcsec": -0.062424354121048964,
+   "earth_contribution_arcsec": 0.20978425478688223,
+   "target_contribution_arcsec": -0.27220882541314495,
+   "cross_term_arcsec": 2.1650521375704557e-07,
+   "earth_pos_diff_km": 110.31042655379136,
+   "target_pos_diff_km": 131.59130153853584,
+   "earth_vel_diff_km_day": 0.052132958888105756,
+   "target_vel_diff_km_day": 1.4532586850726321
+  },
+  {
+   "body": "mercury",
+   "jd": 2415923.0,
+   "date": "1902-06-22",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 93.51899531489072,
+   "lam_myE_deT_deg": 93.51908153019869,
+   "lam_deE_myT_deg": 93.51891755511397,
+   "lam_deE_deT_deg": 93.51900377042989,
+   "total_arcsec": -0.030439940974247293,
+   "earth_contribution_arcsec": 0.2799351676799233,
+   "target_contribution_arcsec": -0.3103751373032537,
+   "cross_term_arcsec": 2.864908310584724e-08,
+   "earth_pos_diff_km": 135.44753799932755,
+   "target_pos_diff_km": 146.3099964298527,
+   "earth_vel_diff_km_day": 0.02359483519836776,
+   "target_vel_diff_km_day": 0.6661654092942669
+  },
+  {
+   "body": "mercury",
+   "jd": 2487884.0,
+   "date": "2099-06-29",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 98.0466973760406,
+   "lam_myE_deT_deg": 98.04675779887188,
+   "lam_deE_myT_deg": 98.04662844243988,
+   "lam_deE_deT_deg": 98.04668886519383,
+   "total_arcsec": 0.03063904841837939,
+   "earth_contribution_arcsec": 0.24816124098379078,
+   "target_contribution_arcsec": -0.21752191426003264,
+   "cross_term_arcsec": -2.7830537874251604e-07,
+   "earth_pos_diff_km": 112.9119961539954,
+   "target_pos_diff_km": 102.40510488234564,
+   "earth_vel_diff_km_day": 0.06371040544899133,
+   "target_vel_diff_km_day": 0.5501348776557354
+  },
+  {
+   "body": "mercury",
+   "jd": 2524383.0,
+   "date": "2199-06-04",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 70.36366046775166,
+   "lam_myE_deT_deg": 70.36362343907041,
+   "lam_deE_myT_deg": 70.36368083523632,
+   "lam_deE_deT_deg": 70.36364380660115,
+   "total_arcsec": 0.0599801418388779,
+   "earth_contribution_arcsec": -0.07332311065511021,
+   "target_contribution_arcsec": 0.13330308663626056,
+   "cross_term_arcsec": 1.6585772755206563e-07,
+   "earth_pos_diff_km": 83.3132837730154,
+   "target_pos_diff_km": 94.89145127858585,
+   "earth_vel_diff_km_day": 0.0995498197083607,
+   "target_vel_diff_km_day": 0.9531975290477913
+  },
+  {
+   "body": "mercury",
+   "jd": 2557987.0,
+   "date": "2291-06-06",
+   "peak_kind": "century:2200s",
+   "lam_myE_myT_deg": 71.66017165450049,
+   "lam_myE_deT_deg": 71.66012658097289,
+   "lam_deE_myT_deg": 71.66019338124741,
+   "lam_deE_deT_deg": 71.66014830766983,
+   "total_arcsec": 0.08404859037227652,
+   "earth_contribution_arcsec": -0.07821610904557019,
+   "target_contribution_arcsec": 0.16226487929316136,
+   "cross_term_arcsec": -1.7987531464314088e-07,
+   "earth_pos_diff_km": 68.92279869823885,
+   "target_pos_diff_km": 89.05009792334296,
+   "earth_vel_diff_km_day": 0.1606016536335649,
+   "target_vel_diff_km_day": 1.205592939756785
+  },
+  {
+   "body": "mercury",
+   "jd": 2596343.0,
+   "date": "2396-06-11",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 75.58278531204407,
+   "lam_myE_deT_deg": 75.58281508974031,
+   "lam_deE_myT_deg": 75.58272448346412,
+   "lam_deE_deT_deg": 75.58275426120247,
+   "total_arcsec": 0.1117830297062028,
+   "earth_contribution_arcsec": 0.21898273622582565,
+   "target_contribution_arcsec": -0.10719985805280885,
+   "cross_term_arcsec": 1.51533185999142e-07,
+   "earth_pos_diff_km": 115.27070377643396,
+   "target_pos_diff_km": 84.5771340539796,
+   "earth_vel_diff_km_day": 0.28253497340684747,
+   "target_vel_diff_km_day": 1.3439709268945799
+  },
+  {
+   "body": "venus",
+   "jd": 2379594.0,
+   "date": "1803-01-03",
+   "peak_kind": "century:1800s",
+   "lam_myE_myT_deg": 280.3288005772258,
+   "lam_myE_deT_deg": 280.3287610307516,
+   "lam_deE_myT_deg": 280.32884967580344,
+   "lam_deE_deT_deg": 280.32881012951196,
+   "total_arcsec": -0.03438823011947534,
+   "earth_contribution_arcsec": -0.17675553733624838,
+   "target_contribution_arcsec": 0.14236664931104315,
+   "cross_term_arcsec": 6.57905729894992e-07,
+   "earth_pos_diff_km": 107.15942489868365,
+   "target_pos_diff_km": 105.40460951113802,
+   "earth_vel_diff_km_day": 0.0523248821358373,
+   "target_vel_diff_km_day": 0.24037300372072992
+  },
+  {
+   "body": "venus",
+   "jd": 2415799.0,
+   "date": "1902-02-18",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 324.5313244336845,
+   "lam_myE_deT_deg": 324.5312341500677,
+   "lam_deE_myT_deg": 324.53141893417774,
+   "lam_deE_deT_deg": 324.5313286509683,
+   "total_arcsec": -0.01518222163667815,
+   "earth_contribution_arcsec": -0.34020324221728515,
+   "target_contribution_arcsec": 0.3250195539521883,
+   "cross_term_arcsec": 1.4666284187114798e-06,
+   "earth_pos_diff_km": 135.28922591609944,
+   "target_pos_diff_km": 133.95722325259726,
+   "earth_vel_diff_km_day": 0.042847192300936074,
+   "target_vel_diff_km_day": 0.09172813951106096
+  },
+  {
+   "body": "venus",
+   "jd": 2487032.0,
+   "date": "2097-02-27",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 341.5543094144588,
+   "lam_myE_deT_deg": 341.5541840521626,
+   "lam_deE_myT_deg": 341.5544302999871,
+   "lam_deE_deT_deg": 341.5543049380954,
+   "total_arcsec": 0.016114908294184715,
+   "earth_contribution_arcsec": -0.4351893580860633,
+   "target_contribution_arcsec": 0.4513028099836447,
+   "cross_term_arcsec": 1.4563966033165343e-06,
+   "earth_pos_diff_km": 110.10434879026984,
+   "target_pos_diff_km": 112.75755029818737,
+   "earth_vel_diff_km_day": 0.0609647882575448,
+   "target_vel_diff_km_day": 0.039124260832992516
+  },
+  {
+   "body": "venus",
+   "jd": 2523821.0,
+   "date": "2197-11-19",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 229.75969576095247,
+   "lam_myE_deT_deg": 229.75977165279735,
+   "lam_deE_myT_deg": 229.75961195009495,
+   "lam_deE_deT_deg": 229.75968784214692,
+   "total_arcsec": 0.028507699983038037,
+   "earth_contribution_arcsec": 0.3017183415749969,
+   "target_contribution_arcsec": -0.2732113870820285,
+   "cross_term_arcsec": 7.45490069675725e-07,
+   "earth_pos_diff_km": 88.66797526451717,
+   "target_pos_diff_km": 85.36794573989084,
+   "earth_vel_diff_km_day": 0.11145755913168635,
+   "target_vel_diff_km_day": 0.01846295542130881
+  },
+  {
+   "body": "venus",
+   "jd": 2560024.0,
+   "date": "2297-01-02",
+   "peak_kind": "century:2200s",
+   "lam_myE_myT_deg": 275.77708185468185,
+   "lam_myE_deT_deg": 275.7771667340315,
+   "lam_deE_myT_deg": 275.77698611362416,
+   "lam_deE_deT_deg": 275.7770709927656,
+   "total_arcsec": 0.03910289860868943,
+   "earth_contribution_arcsec": 0.34466855727259826,
+   "target_contribution_arcsec": -0.305564909081113,
+   "cross_term_arcsec": -7.495827958337031e-07,
+   "earth_pos_diff_km": 80.7793446603818,
+   "target_pos_diff_km": 74.63914360113739,
+   "earth_vel_diff_km_day": 0.18331047443971704,
+   "target_vel_diff_km_day": 0.05401428369493279
+  },
+  {
+   "body": "venus",
+   "jd": 2596227.0,
+   "date": "2396-02-16",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 321.4633432677067,
+   "lam_myE_deT_deg": 321.46336038161866,
+   "lam_deE_myT_deg": 321.4633125359587,
+   "lam_deE_deT_deg": 321.4633296497745,
+   "total_arcsec": 0.04902455596038635,
+   "earth_contribution_arcsec": 0.11063463898608461,
+   "target_contribution_arcsec": -0.061609736781065294,
+   "cross_term_arcsec": -3.462446329649538e-07,
+   "earth_pos_diff_km": 105.61767206056527,
+   "target_pos_diff_km": 104.21853465747672,
+   "earth_vel_diff_km_day": 0.28630300600995756,
+   "target_vel_diff_km_day": 0.1802750145139758
+  },
+  {
+   "body": "moon",
+   "jd": 2378956.0,
+   "date": "1801-04-05",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 280.00759470100127,
+   "lam_myE_deT_deg": 279.9980885270469,
+   "lam_deE_myT_deg": 280.01291309638043,
+   "lam_deE_deT_deg": 280.00341028859276,
+   "total_arcsec": 15.063884670621519,
+   "earth_contribution_arcsec": -19.15834156513938,
+   "target_contribution_arcsec": 34.210108035608755,
+   "cross_term_arcsec": 0.01211820015214471,
+   "earth_pos_diff_km": 107.84856324065431,
+   "target_pos_diff_km": 119.18972616968944,
+   "earth_vel_diff_km_day": 0.0767968524704491,
+   "target_vel_diff_km_day": 5.735681421481372
+  },
+  {
+   "body": "moon",
+   "jd": 2415080.0,
+   "date": "1900-03-01",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 342.2130559425273,
+   "lam_myE_deT_deg": 342.20461437116643,
+   "lam_deE_myT_deg": 342.2187254937853,
+   "lam_deE_deT_deg": 342.21028814028784,
+   "total_arcsec": 9.964088062110932,
+   "earth_contribution_arcsec": -20.425568837094943,
+   "target_contribution_arcsec": 30.374472590892765,
+   "cross_term_arcsec": 0.015184308313109796,
+   "earth_pos_diff_km": 135.35985724789575,
+   "target_pos_diff_km": 140.6720866046459,
+   "earth_vel_diff_km_day": 0.05534296082468711,
+   "target_vel_diff_km_day": 3.9041796229026247
+  },
+  {
+   "body": "moon",
+   "jd": 2488045.0,
+   "date": "2099-12-07",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 194.51313667706359,
+   "lam_myE_deT_deg": 194.52172470540108,
+   "lam_deE_myT_deg": 194.50701712079072,
+   "lam_deE_deT_deg": 194.51560923543167,
+   "total_arcsec": -8.901210125100079,
+   "earth_contribution_arcsec": 22.015691889896516,
+   "target_contribution_arcsec": -30.931612707411205,
+   "cross_term_arcsec": 0.014710692414610094,
+   "earth_pos_diff_km": 110.248554809768,
+   "target_pos_diff_km": 117.15588211236212,
+   "earth_vel_diff_km_day": 0.03574384640616915,
+   "target_vel_diff_km_day": 3.4970811229970917
+  },
+  {
+   "body": "moon",
+   "jd": 2524526.75,
+   "date": "2199-10-26",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 292.86046504894625,
+   "lam_myE_deT_deg": 292.8611506813984,
+   "lam_deE_myT_deg": 292.86337326471636,
+   "lam_deE_deT_deg": 292.86405843594457,
+   "total_arcsec": -12.936193193945655,
+   "earth_contribution_arcsec": -10.467916366269492,
+   "target_contribution_arcsec": -2.466616421565959,
+   "cross_term_arcsec": -0.0016604061102043488,
+   "earth_pos_diff_km": 89.11164532659785,
+   "target_pos_diff_km": 86.88764158325353,
+   "earth_vel_diff_km_day": 0.09910126539490273,
+   "target_vel_diff_km_day": 4.835308613558344
+  },
+  {
+   "body": "moon",
+   "jd": 2535631.25,
+   "date": "2230-03-22",
+   "peak_kind": "century:2200s",
+   "lam_myE_myT_deg": 88.74806403238091,
+   "lam_myE_deT_deg": 88.74375521158318,
+   "lam_deE_myT_deg": 88.75606341454208,
+   "lam_deE_deT_deg": 88.7517557655538,
+   "total_arcsec": -13.290239422440209,
+   "earth_contribution_arcsec": -28.801994294224187,
+   "target_contribution_arcsec": 15.507536357836216,
+   "cross_term_arcsec": 0.004218513947762403,
+   "earth_pos_diff_km": 74.81782749824046,
+   "target_pos_diff_km": 61.29621527025828,
+   "earth_vel_diff_km_day": 0.11906193798365942,
+   "target_vel_diff_km_day": 4.86089284904454
+  },
+  {
+   "body": "moon",
+   "jd": 2560761.0,
+   "date": "2299-01-09",
+   "peak_kind": "century:2300s",
+   "lam_myE_myT_deg": 8.111626713832774,
+   "lam_myE_deT_deg": 8.122146408978079,
+   "lam_deE_myT_deg": 8.104457372402,
+   "lam_deE_deT_deg": 8.114980256819381,
+   "total_arcsec": -12.072754751818593,
+   "earth_contribution_arcsec": 25.798147771331514,
+   "target_contribution_arcsec": -37.882383902581296,
+   "cross_term_arcsec": 0.011481379431188543,
+   "earth_pos_diff_km": 81.34540132321432,
+   "target_pos_diff_km": 95.26678806617275,
+   "earth_vel_diff_km_day": 0.16845096282534486,
+   "target_vel_diff_km_day": 4.130535920910176
+  },
+  {
+   "body": "mars",
+   "jd": 2412318.0,
+   "date": "1892-08-07",
+   "peak_kind": "century:1800s",
+   "lam_myE_myT_deg": 312.91402367707275,
+   "lam_myE_deT_deg": 312.9139314548692,
+   "lam_deE_myT_deg": 312.9141044620793,
+   "lam_deE_deT_deg": 312.91401224011764,
+   "total_arcsec": 0.04117303838029329,
+   "earth_contribution_arcsec": -0.2908268943428993,
+   "target_contribution_arcsec": 0.3319990619957025,
+   "cross_term_arcsec": 8.707274901098572e-07,
+   "earth_pos_diff_km": 136.41493856641338,
+   "target_pos_diff_km": 142.8909170296754,
+   "earth_vel_diff_km_day": 0.031529594780466255,
+   "target_vel_diff_km_day": 0.12268740961132453
+  },
+  {
+   "body": "mars",
+   "jd": 2418576.0,
+   "date": "1909-09-26",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 1.3764603097611858,
+   "lam_myE_deT_deg": 1.3764445994166106,
+   "lam_deE_myT_deg": 1.3764658026286687,
+   "lam_deE_deT_deg": 1.3764500923248157,
+   "total_arcsec": 0.03678277092831195,
+   "earth_contribution_arcsec": -0.019774469524236338,
+   "target_contribution_arcsec": 0.056557093830633676,
+   "cross_term_arcsec": 1.466219146095682e-07,
+   "earth_pos_diff_km": 134.10659166894055,
+   "target_pos_diff_km": 134.9057789200052,
+   "earth_vel_diff_km_day": 0.03689563253358115,
+   "target_vel_diff_km_day": 0.11193503988745487
+  },
+  {
+   "body": "mars",
+   "jd": 2487183.0,
+   "date": "2097-07-28",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 308.13168817733555,
+   "lam_myE_deT_deg": 308.13158397019595,
+   "lam_deE_myT_deg": 308.1318005342385,
+   "lam_deE_deT_deg": 308.1316963271261,
+   "total_arcsec": -0.029339246066228952,
+   "earth_contribution_arcsec": -0.4044849486263047,
+   "target_contribution_arcsec": 0.37514560453928425,
+   "cross_term_arcsec": 9.802079148357734e-08,
+   "earth_pos_diff_km": 113.23780773201574,
+   "target_pos_diff_km": 105.18859296797335,
+   "earth_vel_diff_km_day": 0.05773843770686484,
+   "target_vel_diff_km_day": 0.06553754010704542
+  },
+  {
+   "body": "mars",
+   "jd": 2493441.0,
+   "date": "2114-09-16",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 357.0196943021121,
+   "lam_myE_deT_deg": 357.01962668639555,
+   "lam_deE_myT_deg": 357.0197700030811,
+   "lam_deE_deT_deg": 357.0197023875652,
+   "total_arcsec": -0.029107631121405575,
+   "earth_contribution_arcsec": -0.27252421068624244,
+   "target_contribution_arcsec": 0.24341585719866998,
+   "cross_term_arcsec": 7.223661668831483e-07,
+   "earth_pos_diff_km": 111.4809373776091,
+   "target_pos_diff_km": 105.73239608553536,
+   "earth_vel_diff_km_day": 0.07809003364983061,
+   "target_vel_diff_km_day": 0.06177831268161856
+  },
+  {
+   "body": "mars",
+   "jd": 2556612.0,
+   "date": "2287-08-31",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 331.49026345322966,
+   "lam_myE_deT_deg": 331.4903057721603,
+   "lam_deE_myT_deg": 331.49020458994636,
+   "lam_deE_deT_deg": 331.49024690893845,
+   "total_arcsec": 0.05955944836841809,
+   "earth_contribution_arcsec": 0.2119075986684038,
+   "target_contribution_arcsec": -0.15234837151183456,
+   "cross_term_arcsec": 2.2121184883872047e-07,
+   "earth_pos_diff_km": 66.00200858985487,
+   "target_pos_diff_km": 53.07349431676066,
+   "earth_vel_diff_km_day": 0.1371783001054014,
+   "target_vel_diff_km_day": 0.2307956631279916
+  },
+  {
+   "body": "mars",
+   "jd": 2568313.0,
+   "date": "2319-09-14",
+   "peak_kind": "century:2300s",
+   "lam_myE_myT_deg": 350.32829666709915,
+   "lam_myE_deT_deg": 350.32834159383145,
+   "lam_deE_myT_deg": 350.3282353959347,
+   "lam_deE_deT_deg": 350.3282803226947,
+   "total_arcsec": 0.05883985604668851,
+   "earth_contribution_arcsec": 0.22057609232888353,
+   "target_contribution_arcsec": -0.16173633594007697,
+   "cross_term_arcsec": 9.965788194676861e-08,
+   "earth_pos_diff_km": 66.88890554997154,
+   "target_pos_diff_km": 52.47307564286144,
+   "earth_vel_diff_km_day": 0.13165184023918705,
+   "target_vel_diff_km_day": 0.24801116748002602
+  },
+  {
+   "body": "jupiter",
+   "jd": 2382075.0,
+   "date": "1809-10-19",
+   "peak_kind": "century:1800s",
+   "lam_myE_myT_deg": 21.726908485449744,
+   "lam_myE_deT_deg": 21.726911163480473,
+   "lam_deE_myT_deg": 21.726900250870298,
+   "lam_deE_deT_deg": 21.72690292890053,
+   "total_arcsec": 0.020003577162697184,
+   "earth_contribution_arcsec": 0.029644487824498356,
+   "target_contribution_arcsec": -0.0096409088200744,
+   "cross_term_arcsec": -1.8417267710901797e-09,
+   "earth_pos_diff_km": 110.13630956001501,
+   "target_pos_diff_km": 74.64601028600401,
+   "earth_vel_diff_km_day": 0.04226583566868496,
+   "target_vel_diff_km_day": 0.08804020350003232
+  },
+  {
+   "body": "jupiter",
+   "jd": 2416776.0,
+   "date": "1904-10-22",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 26.005889817029683,
+   "lam_myE_deT_deg": 26.00589148662627,
+   "lam_deE_myT_deg": 26.00588549688509,
+   "lam_deE_deT_deg": 26.005887166480637,
+   "total_arcsec": 0.009541976578475442,
+   "earth_contribution_arcsec": 0.015552524234863085,
+   "target_contribution_arcsec": -0.0060105439729341015,
+   "cross_term_arcsec": -3.6834535421803594e-09,
+   "earth_pos_diff_km": 134.8422270450836,
+   "target_pos_diff_km": 128.11911665220066,
+   "earth_vel_diff_km_day": 0.02554347693777407,
+   "target_vel_diff_km_day": 0.04183312357409078
+  },
+  {
+   "body": "jupiter",
+   "jd": 2486175.0,
+   "date": "2094-10-24",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 34.196244501904616,
+   "lam_myE_deT_deg": 34.19624747586356,
+   "lam_deE_myT_deg": 34.1962445731981,
+   "lam_deE_deT_deg": 34.19624754715651,
+   "total_arcsec": -0.010962906844724785,
+   "earth_contribution_arcsec": -0.0002566546527305036,
+   "target_contribution_arcsec": -0.010706250247949356,
+   "cross_term_arcsec": -1.944044925039634e-09,
+   "earth_pos_diff_km": 111.90397142098323,
+   "target_pos_diff_km": 115.30430851457376,
+   "earth_vel_diff_km_day": 0.06462115665540187,
+   "target_vel_diff_km_day": 0.04567242496199728
+  },
+  {
+   "body": "jupiter",
+   "jd": 2524471.0,
+   "date": "2199-08-31",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 328.29040094000345,
+   "lam_myE_deT_deg": 328.2904014088552,
+   "lam_deE_myT_deg": 328.2904068646389,
+   "lam_deE_deT_deg": 328.29040733349024,
+   "total_arcsec": -0.023016552427179704,
+   "earth_contribution_arcsec": -0.0213286861708184,
+   "target_contribution_arcsec": -0.001687864823907148,
+   "cross_term_arcsec": -1.432454155292362e-09,
+   "earth_pos_diff_km": 88.66124562757626,
+   "target_pos_diff_km": 61.58819640010851,
+   "earth_vel_diff_km_day": 0.11977360626213124,
+   "target_vel_diff_km_day": 0.09182844817145468
+  },
+  {
+   "body": "jupiter",
+   "jd": 2559568.0,
+   "date": "2295-10-04",
+   "peak_kind": "century:2200s",
+   "lam_myE_myT_deg": 9.809203722138843,
+   "lam_myE_deT_deg": 9.809216346795425,
+   "lam_deE_myT_deg": 9.809200695828993,
+   "lam_deE_deT_deg": 9.809213320487187,
+   "total_arcsec": -0.0345540540820366,
+   "earth_contribution_arcsec": 0.01089470964643624,
+   "target_contribution_arcsec": -0.04544876945828946,
+   "cross_term_arcsec": 5.729816621169448e-09,
+   "earth_pos_diff_km": 68.52153511621418,
+   "target_pos_diff_km": 144.14410988992978,
+   "earth_vel_diff_km_day": 0.15174028426227482,
+   "target_vel_diff_km_day": 0.14145658093948962
+  },
+  {
+   "body": "jupiter",
+   "jd": 2594274.0,
+   "date": "2390-10-12",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 13.67656518125169,
+   "lam_myE_deT_deg": 13.676583429048843,
+   "lam_deE_myT_deg": 13.676559904660296,
+   "lam_deE_deT_deg": 13.676578152455882,
+   "total_arcsec": -0.046696335118667776,
+   "earth_contribution_arcsec": 0.018995734649251972,
+   "target_contribution_arcsec": -0.06569206414042128,
+   "cross_term_arcsec": -5.6274984672199935e-09,
+   "earth_pos_diff_km": 91.68339944692808,
+   "target_pos_diff_km": 201.9379862206946,
+   "earth_vel_diff_km_day": 0.2746405321717729,
+   "target_vel_diff_km_day": 0.185928759588371
+  },
+  {
+   "body": "saturn",
+   "jd": 2378521.0,
+   "date": "1800-01-25",
+   "peak_kind": "century:1800s",
+   "lam_myE_myT_deg": 129.71625907740483,
+   "lam_myE_deT_deg": 129.71625934894905,
+   "lam_deE_myT_deg": 129.71625975766992,
+   "lam_deE_deT_deg": 129.71626002921408,
+   "total_arcsec": -0.003426513319482183,
+   "earth_contribution_arcsec": -0.002448954114697699,
+   "target_contribution_arcsec": -0.000977559000148176,
+   "cross_term_arcsec": -2.0463630789890885e-10,
+   "earth_pos_diff_km": 105.86647596804666,
+   "target_pos_diff_km": 106.17367200737986,
+   "earth_vel_diff_km_day": 0.09682069333098645,
+   "target_vel_diff_km_day": 0.009282178741755092
+  },
+  {
+   "body": "saturn",
+   "jd": 2420484.0,
+   "date": "1914-12-17",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 90.35876887289427,
+   "lam_myE_deT_deg": 90.3587746632326,
+   "lam_deE_myT_deg": 90.35876351115552,
+   "lam_deE_deT_deg": 90.35876930149374,
+   "total_arcsec": -0.0015429580685122346,
+   "earth_contribution_arcsec": 0.019302259886444517,
+   "target_contribution_arcsec": -0.020845217545684136,
+   "cross_term_arcsec": -4.092726157978177e-10,
+   "earth_pos_diff_km": 132.96041029148995,
+   "target_pos_diff_km": 140.59208204424542,
+   "earth_vel_diff_km_day": 0.04302736979898228,
+   "target_vel_diff_km_day": 0.006626743305990926
+  },
+  {
+   "body": "saturn",
+   "jd": 2484935.0,
+   "date": "2091-06-02",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 85.4267359949861,
+   "lam_myE_deT_deg": 85.42673902508815,
+   "lam_deE_myT_deg": 85.42673254574606,
+   "lam_deE_deT_deg": 85.42673557584781,
+   "total_arcsec": 0.0015088978898347705,
+   "earth_contribution_arcsec": 0.012417265270414646,
+   "target_contribution_arcsec": -0.010908366357398336,
+   "cross_term_arcsec": -1.0231815394945443e-09,
+   "earth_pos_diff_km": 113.0621922216874,
+   "target_pos_diff_km": 104.6594554257233,
+   "earth_vel_diff_km_day": 0.06216479572554235,
+   "target_vel_diff_km_day": 0.004533199808361352
+  },
+  {
+   "body": "saturn",
+   "jd": 2517476.0,
+   "date": "2180-07-06",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 98.0009076419638,
+   "lam_myE_deT_deg": 98.00090797221696,
+   "lam_deE_myT_deg": 98.00090640807343,
+   "lam_deE_deT_deg": 98.00090673832652,
+   "total_arcsec": 0.0032530941780350986,
+   "earth_contribution_arcsec": 0.004442005547389272,
+   "target_contribution_arcsec": -0.0011889111647178652,
+   "cross_term_arcsec": -2.0463630789890885e-10,
+   "earth_pos_diff_km": 93.36040767266334,
+   "target_pos_diff_km": 88.24913820933811,
+   "earth_vel_diff_km_day": 0.12057620448529835,
+   "target_vel_diff_km_day": 0.011783334953343725
+  },
+  {
+   "body": "saturn",
+   "jd": 2559823.0,
+   "date": "2296-06-15",
+   "peak_kind": "century:2200s",
+   "lam_myE_myT_deg": 72.56440968045965,
+   "lam_myE_deT_deg": 72.56440711768187,
+   "lam_deE_myT_deg": 72.5644106746317,
+   "lam_deE_deT_deg": 72.5644081118538,
+   "total_arcsec": 0.005646981071549817,
+   "earth_contribution_arcsec": -0.0035790189372164605,
+   "target_contribution_arcsec": 0.009226000520357047,
+   "cross_term_arcsec": -5.115907697472721e-10,
+   "earth_pos_diff_km": 68.2801348962955,
+   "target_pos_diff_km": 93.51759924780296,
+   "earth_vel_diff_km_day": 0.19141909579934152,
+   "target_vel_diff_km_day": 0.02036042658198475
+  },
+  {
+   "body": "saturn",
+   "jd": 2592708.0,
+   "date": "2386-06-29",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 93.47629042616326,
+   "lam_myE_deT_deg": 93.47629049856073,
+   "lam_deE_myT_deg": 93.47628806723714,
+   "lam_deE_deT_deg": 93.47628813963472,
+   "total_arcsec": 0.008231502749822539,
+   "earth_contribution_arcsec": 0.008492133588333672,
+   "target_contribution_arcsec": -0.0002606313501019031,
+   "cross_term_arcsec": 5.115907697472721e-10,
+   "earth_pos_diff_km": 108.03898436421625,
+   "target_pos_diff_km": 87.25109299813754,
+   "earth_vel_diff_km_day": 0.26379551905579957,
+   "target_vel_diff_km_day": 0.024664977125738993
+  },
+  {
+   "body": "uranus",
+   "jd": 2378577.0,
+   "date": "1800-03-22",
+   "peak_kind": "century:1800s",
+   "lam_myE_myT_deg": 177.590118552764,
+   "lam_myE_deT_deg": 177.5901243301155,
+   "lam_deE_myT_deg": 177.59012021197088,
+   "lam_deE_deT_deg": 177.59012598932242,
+   "total_arcsec": -0.02677161025985697,
+   "earth_contribution_arcsec": -0.005973144948256959,
+   "target_contribution_arcsec": -0.02079846551623632,
+   "cross_term_arcsec": 2.0463630789890885e-10,
+   "earth_pos_diff_km": 107.29356697469505,
+   "target_pos_diff_km": 275.82558745034953,
+   "earth_vel_diff_km_day": 0.09368918025242673,
+   "target_vel_diff_km_day": 0.06544244334736114
+  },
+  {
+   "body": "uranus",
+   "jd": 2415169.0,
+   "date": "1900-05-29",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 251.9899749994412,
+   "lam_myE_deT_deg": 251.9899754678176,
+   "lam_deE_myT_deg": 251.98997726861074,
+   "lam_deE_deT_deg": 251.9899777369871,
+   "total_arcsec": -0.009855165285443945,
+   "earth_contribution_arcsec": -0.008169010197889293,
+   "target_contribution_arcsec": -0.0016861548829183448,
+   "cross_term_arcsec": -2.0463630789890885e-10,
+   "earth_pos_diff_km": 135.90644864863083,
+   "target_pos_diff_km": 91.05733406555228,
+   "earth_vel_diff_km_day": 0.049106210034692274,
+   "target_vel_diff_km_day": 0.026002857713320927
+  },
+  {
+   "body": "uranus",
+   "jd": 2474318.0,
+   "date": "2062-05-08",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 224.5244617874461,
+   "lam_myE_deT_deg": 224.52445831512517,
+   "lam_deE_myT_deg": 224.52446251873388,
+   "lam_deE_deT_deg": 224.52445904641277,
+   "total_arcsec": 0.009867720029888005,
+   "earth_contribution_arcsec": -0.0026326353577132977,
+   "target_contribution_arcsec": 0.012500356001510227,
+   "cross_term_arcsec": -6.139089236967266e-10,
+   "earth_pos_diff_km": 113.90919685006432,
+   "target_pos_diff_km": 193.92471552550532,
+   "earth_vel_diff_km_day": 0.013188846350607075,
+   "target_vel_diff_km_day": 0.02357499619761084
+  },
+  {
+   "body": "uranus",
+   "jd": 2524579.0,
+   "date": "2199-12-17",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 84.80494207337684,
+   "lam_myE_deT_deg": 84.80493581446545,
+   "lam_deE_myT_deg": 84.8049425321357,
+   "lam_deE_deT_deg": 84.80493627322447,
+   "total_arcsec": 0.020880548515833652,
+   "earth_contribution_arcsec": -0.0016515324659849284,
+   "target_contribution_arcsec": 0.02253208047022781,
+   "cross_term_arcsec": 5.115907697472721e-10,
+   "earth_pos_diff_km": 86.36851802602204,
+   "target_pos_diff_km": 301.14468125007267,
+   "earth_vel_diff_km_day": 0.03380805982796607,
+   "target_vel_diff_km_day": 0.06239102996370682
+  },
+  {
+   "body": "uranus",
+   "jd": 2560071.0,
+   "date": "2297-02-18",
+   "peak_kind": "century:2200s",
+   "lam_myE_myT_deg": 144.1058720444955,
+   "lam_myE_deT_deg": 144.1058588050204,
+   "lam_deE_myT_deg": 144.105873829256,
+   "lam_deE_deT_deg": 144.10586058978095,
+   "total_arcsec": 0.04123697239037938,
+   "earth_contribution_arcsec": -0.006425137951282522,
+   "target_contribution_arcsec": 0.04766211023934375,
+   "cross_term_arcsec": 1.0231815394945443e-10,
+   "earth_pos_diff_km": 82.13909578194338,
+   "target_pos_diff_km": 602.5322911639138,
+   "earth_vel_diff_km_day": 0.14359139580840297,
+   "target_vel_diff_km_day": 0.1138104652731515
+  },
+  {
+   "body": "uranus",
+   "jd": 2595195.0,
+   "date": "2393-04-20",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 201.16847968488167,
+   "lam_myE_deT_deg": 201.16846145440374,
+   "lam_deE_myT_deg": 201.16848164452009,
+   "lam_deE_deT_deg": 201.1684634140419,
+   "total_arcsec": 0.05857502320623098,
+   "earth_contribution_arcsec": -0.007054697357489204,
+   "target_contribution_arcsec": 0.06562972148458357,
+   "cross_term_arcsec": -9.208633855450898e-10,
+   "earth_pos_diff_km": 114.52275400310327,
+   "target_pos_diff_km": 831.0212364928675,
+   "earth_vel_diff_km_day": 0.2563644335611125,
+   "target_vel_diff_km_day": 0.15550597032137337
+  },
+  {
+   "body": "neptune",
+   "jd": 2391486.0,
+   "date": "1835-07-26",
+   "peak_kind": "century:1800s",
+   "lam_myE_myT_deg": 304.693090406421,
+   "lam_myE_deT_deg": 304.6931098595935,
+   "lam_deE_myT_deg": 304.6930909391758,
+   "lam_deE_deT_deg": 304.693110392348,
+   "total_arcsec": -0.07194933718892571,
+   "earth_contribution_arcsec": -0.0019179161427018698,
+   "target_contribution_arcsec": -0.070031419818406,
+   "cross_term_arcsec": -1.2278178473934531e-09,
+   "earth_pos_diff_km": 125.69053051920854,
+   "target_pos_diff_km": 1480.9313210410978,
+   "earth_vel_diff_km_day": 0.07636988283925863,
+   "target_vel_diff_km_day": 0.15047459045906877
+  },
+  {
+   "body": "neptune",
+   "jd": 2415021.0,
+   "date": "1900-01-01",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 86.59224843533316,
+   "lam_myE_deT_deg": 86.59226204270976,
+   "lam_deE_myT_deg": 86.59224696228766,
+   "lam_deE_deT_deg": 86.59226056966432,
+   "total_arcsec": -0.04368359211639472,
+   "earth_contribution_arcsec": 0.005302963597841881,
+   "target_contribution_arcsec": -0.04898655602119106,
+   "cross_term_arcsec": 3.069544618483633e-10,
+   "earth_pos_diff_km": 135.1138703701788,
+   "target_pos_diff_km": 1050.877446120745,
+   "earth_vel_diff_km_day": 0.05008828868561342,
+   "target_vel_diff_km_day": 0.09811301002927972
+  },
+  {
+   "body": "neptune",
+   "jd": 2487758.0,
+   "date": "2099-02-23",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 162.61414420195212,
+   "lam_myE_deT_deg": 162.61413372988483,
+   "lam_deE_myT_deg": 162.61414307978947,
+   "lam_deE_deT_deg": 162.61413260772207,
+   "total_arcsec": 0.04173922816335107,
+   "earth_contribution_arcsec": 0.004039785926579498,
+   "target_contribution_arcsec": 0.03769944264604419,
+   "cross_term_arcsec": -4.092726157978177e-10,
+   "earth_pos_diff_km": 109.99891665402271,
+   "target_pos_diff_km": 836.530151951926,
+   "earth_vel_diff_km_day": 0.016093467471496963,
+   "target_vel_diff_km_day": 0.0864322783391735
+  },
+  {
+   "body": "neptune",
+   "jd": 2524517.0,
+   "date": "2199-10-16",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 20.89727119287875,
+   "lam_myE_deT_deg": 20.897251640451074,
+   "lam_deE_myT_deg": 20.89727221455774,
+   "lam_deE_deT_deg": 20.897252662130125,
+   "total_arcsec": 0.06671069508001892,
+   "earth_contribution_arcsec": -0.0036780445952899754,
+   "target_contribution_arcsec": 0.07038873936835444,
+   "cross_term_arcsec": 3.069544618483633e-10,
+   "earth_pos_diff_km": 89.11358876577317,
+   "target_pos_diff_km": 1472.7418505016205,
+   "earth_vel_diff_km_day": 0.06917462640196272,
+   "target_vel_diff_km_day": 0.15813420841523787
+  },
+  {
+   "body": "neptune",
+   "jd": 2559789.0,
+   "date": "2296-05-12",
+   "peak_kind": "century:2200s",
+   "lam_myE_myT_deg": 232.20583658954843,
+   "lam_myE_deT_deg": 232.20580645843,
+   "lam_deE_myT_deg": 232.205836566183,
+   "lam_deE_deT_deg": 232.20580643506503,
+   "total_arcsec": 0.10855614023057569,
+   "earth_contribution_arcsec": 8.41139126350754e-05,
+   "target_contribution_arcsec": 0.10847202468085015,
+   "cross_term_arcsec": 1.6370904631912708e-09,
+   "earth_pos_diff_km": 73.25646013145004,
+   "target_pos_diff_km": 2307.447207854109,
+   "earth_vel_diff_km_day": 0.15199150166658632,
+   "target_vel_diff_km_day": 0.2426738559581525
+  },
+  {
+   "body": "neptune",
+   "jd": 2597645.0,
+   "date": "2400-01-04",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 99.52555696625551,
+   "lam_myE_deT_deg": 99.52550026063489,
+   "lam_deE_myT_deg": 99.5255564701064,
+   "lam_deE_deT_deg": 99.52549976448502,
+   "total_arcsec": 0.20592637375784761,
+   "earth_contribution_arcsec": 0.001786139569048828,
+   "target_contribution_arcsec": 0.20414023695138894,
+   "cross_term_arcsec": -2.7625901566352695e-09,
+   "earth_pos_diff_km": 97.53822488165366,
+   "target_pos_diff_km": 4294.632901057712,
+   "earth_vel_diff_km_day": 0.2806529762027368,
+   "target_vel_diff_km_day": 0.44172342187319885
+  },
+  {
+   "body": "pluto",
+   "jd": 2391190.0,
+   "date": "1834-10-03",
+   "peak_kind": "century:1800s",
+   "lam_myE_myT_deg": 15.163286615473885,
+   "lam_myE_deT_deg": 15.163300042743458,
+   "lam_deE_myT_deg": 15.163285994045651,
+   "lam_deE_deT_deg": 15.163299421315086,
+   "total_arcsec": -0.04610102835158614,
+   "earth_contribution_arcsec": 0.002237142132344161,
+   "target_contribution_arcsec": -0.04833816997233953,
+   "cross_term_arcsec": -5.115907697472721e-10,
+   "earth_pos_diff_km": 123.98149304697978,
+   "target_pos_diff_km": 1770.3741505437608,
+   "earth_vel_diff_km_day": 0.08752032177686436,
+   "target_vel_diff_km_day": 0.039937278331698814
+  },
+  {
+   "body": "pluto",
+   "jd": 2415021.0,
+   "date": "1900-01-01",
+   "peak_kind": "century:1900s",
+   "lam_myE_myT_deg": 76.63025583526098,
+   "lam_myE_deT_deg": 76.63026217832329,
+   "lam_deE_myT_deg": 76.63025492320155,
+   "lam_deE_deT_deg": 76.6302612662639,
+   "total_arcsec": -0.01955161055775534,
+   "earth_contribution_arcsec": 0.0032834138096404786,
+   "target_contribution_arcsec": -0.02283502446971397,
+   "cross_term_arcsec": 1.0231815394945443e-10,
+   "earth_pos_diff_km": 135.1138703701788,
+   "target_pos_diff_km": 862.8454157938532,
+   "earth_vel_diff_km_day": 0.05008828868561342,
+   "target_vel_diff_km_day": 0.0628435523480047
+  },
+  {
+   "body": "pluto",
+   "jd": 2487991.0,
+   "date": "2099-10-14",
+   "peak_kind": "century:2000s",
+   "lam_myE_myT_deg": 32.16824555113968,
+   "lam_myE_deT_deg": 32.168239956922385,
+   "lam_deE_myT_deg": 32.16824560739716,
+   "lam_deE_deT_deg": 32.16824001317997,
+   "total_arcsec": 0.019936654950925004,
+   "earth_contribution_arcsec": -0.0002025273261097027,
+   "target_contribution_arcsec": 0.02013918186776209,
+   "cross_term_arcsec": 4.092726157978177e-10,
+   "earth_pos_diff_km": 111.79020451011107,
+   "target_pos_diff_km": 786.101745821419,
+   "earth_vel_diff_km_day": 0.01529810168730109,
+   "target_vel_diff_km_day": 0.03273764493530906
+  },
+  {
+   "body": "pluto",
+   "jd": 2524593.0,
+   "date": "2199-12-31",
+   "peak_kind": "century:2100s",
+   "lam_myE_myT_deg": 141.9544727198603,
+   "lam_myE_deT_deg": 141.95449414406247,
+   "lam_deE_myT_deg": 141.95447219212198,
+   "lam_deE_deT_deg": 141.95449361632382,
+   "total_arcsec": -0.07522726868955942,
+   "earth_contribution_arcsec": 0.001899859137211024,
+   "target_contribution_arcsec": -0.0771271265989526,
+   "cross_term_arcsec": -1.2278178473934531e-09,
+   "earth_pos_diff_km": 85.43578678518983,
+   "target_pos_diff_km": 2783.412142830967,
+   "earth_vel_diff_km_day": 0.12245260044429684,
+   "target_vel_diff_km_day": 0.1153510022157039
+  },
+  {
+   "body": "pluto",
+   "jd": 2559892.0,
+   "date": "2296-08-23",
+   "peak_kind": "century:2200s",
+   "lam_myE_myT_deg": 336.51776907197416,
+   "lam_myE_deT_deg": 336.51770953556036,
+   "lam_deE_myT_deg": 336.517768498528,
+   "lam_deE_deT_deg": 336.51770896211406,
+   "total_arcsec": 0.2163954963634751,
+   "earth_contribution_arcsec": 0.002064406680801767,
+   "target_contribution_arcsec": 0.21433109029658226,
+   "cross_term_arcsec": -6.139089236967266e-10,
+   "earth_pos_diff_km": 64.77193966255416,
+   "target_pos_diff_km": 6238.298289865796,
+   "earth_vel_diff_km_day": 0.14017859486205658,
+   "target_vel_diff_km_day": 0.3256700551896972
+  },
+  {
+   "body": "pluto",
+   "jd": 2574188.0,
+   "date": "2335-10-15",
+   "peak_kind": "overall",
+   "lam_myE_myT_deg": 20.286688271796635,
+   "lam_myE_deT_deg": 20.286621648174116,
+   "lam_deE_myT_deg": 20.286687818361727,
+   "lam_deE_deT_deg": 20.286621194738903,
+   "total_arcsec": 0.24147740784883354,
+   "earth_contribution_arcsec": 0.0016323667409778864,
+   "target_contribution_arcsec": 0.2398450421310372,
+   "cross_term_arcsec": -1.0231815394945443e-09,
+   "earth_pos_diff_km": 71.32527496282613,
+   "target_pos_diff_km": 7816.834433269113,
+   "earth_vel_diff_km_day": 0.17036672381847312,
+   "target_vel_diff_km_day": 0.3158626406929984
+  }
+ ],
+ "floors": {
+  "ctrl_maxstep0.4d_vs_main": {
+   "sun": {
+    "max_abs_arcsec": 0.0013192231563152745,
+    "rms_arcsec": 0.0003099864326255732,
+    "signed_at_max_arcsec": -0.0013192231563152745
+   },
+   "mercury": {
+    "max_abs_arcsec": 0.003266341923335858,
+    "rms_arcsec": 0.000405528201202605,
+    "signed_at_max_arcsec": 0.003266341923335858
+   },
+   "venus": {
+    "max_abs_arcsec": 0.004439172971615335,
+    "rms_arcsec": 0.0004471224431181644,
+    "signed_at_max_arcsec": -0.004439172971615335
+   },
+   "moon": {
+    "max_abs_arcsec": 44.50011456842731,
+    "rms_arcsec": 13.982227000475879,
+    "signed_at_max_arcsec": -44.50011456842731
+   },
+   "mars": {
+    "max_abs_arcsec": 0.0031471220381718013,
+    "rms_arcsec": 0.00027418259533458196,
+    "signed_at_max_arcsec": 0.0031471220381718013
+   },
+   "jupiter": {
+    "max_abs_arcsec": 0.00030937408155296,
+    "rms_arcsec": 6.015951602549114e-05,
+    "signed_at_max_arcsec": 0.00030937408155296
+   },
+   "saturn": {
+    "max_abs_arcsec": 0.00015174600775935687,
+    "rms_arcsec": 3.2425889841780984e-05,
+    "signed_at_max_arcsec": 0.00015174600775935687
+   },
+   "uranus": {
+    "max_abs_arcsec": 7.41544681659434e-05,
+    "rms_arcsec": 1.6160870522674858e-05,
+    "signed_at_max_arcsec": 7.41544681659434e-05
+   },
+   "neptune": {
+    "max_abs_arcsec": 4.4711191549140494e-05,
+    "rms_arcsec": 1.0251588331630007e-05,
+    "signed_at_max_arcsec": 4.4711191549140494e-05
+   },
+   "pluto": {
+    "max_abs_arcsec": 2.8262218165764352e-05,
+    "rms_arcsec": 7.250083964491598e-06,
+    "signed_at_max_arcsec": 2.8262218165764352e-05
+   }
+  },
+  "api_vs_integration": {
+   "sun": {
+    "api_minus_integration_max_abs_arcsec": 0.001695638138698996,
+    "api_minus_integration_rms_arcsec": 0.000799497418560053,
+    "api_vs_de440_max_abs_arcsec": 0.024605942371636047
+   },
+   "mercury": {
+    "api_minus_integration_max_abs_arcsec": 0.004673703369917348,
+    "api_minus_integration_rms_arcsec": 0.0013167233483958856,
+    "api_vs_de440_max_abs_arcsec": 0.11417907837767416
+   },
+   "venus": {
+    "api_minus_integration_max_abs_arcsec": 0.0020669556306529557,
+    "api_minus_integration_rms_arcsec": 0.0008821866942819046,
+    "api_vs_de440_max_abs_arcsec": 0.049317520665681513
+   },
+   "moon": {
+    "api_minus_integration_max_abs_arcsec": 1.2583983664512743,
+    "api_minus_integration_rms_arcsec": 0.330372112845871,
+    "api_vs_de440_max_abs_arcsec": 15.828613329233576
+   },
+   "mars": {
+    "api_minus_integration_max_abs_arcsec": 0.0061147393580540665,
+    "api_minus_integration_rms_arcsec": 0.0006999727503870439,
+    "api_vs_de440_max_abs_arcsec": 0.06504751522697916
+   },
+   "jupiter": {
+    "api_minus_integration_max_abs_arcsec": 0.0004337471182225272,
+    "api_minus_integration_rms_arcsec": 0.0001235201523301009,
+    "api_vs_de440_max_abs_arcsec": 0.04691730355261825
+   },
+   "saturn": {
+    "api_minus_integration_max_abs_arcsec": 0.00027387950467527844,
+    "api_minus_integration_rms_arcsec": 6.923442578100999e-05,
+    "api_vs_de440_max_abs_arcsec": 0.008389983236156695
+   },
+   "uranus": {
+    "api_minus_integration_max_abs_arcsec": 0.00011984228649453144,
+    "api_minus_integration_rms_arcsec": 3.203706192796977e-05,
+    "api_vs_de440_max_abs_arcsec": 0.058685095029886725
+   },
+   "neptune": {
+    "api_minus_integration_max_abs_arcsec": 7.007872682152083e-05,
+    "api_minus_integration_rms_arcsec": 1.991171493619603e-05,
+    "api_vs_de440_max_abs_arcsec": 0.20597459620148584
+   },
+   "pluto": {
+    "api_minus_integration_max_abs_arcsec": 7.171356628532521e-05,
+    "api_minus_integration_rms_arcsec": 1.5109734342447614e-05,
+    "api_vs_de440_max_abs_arcsec": 0.2415099098243445
+   }
+  },
+  "interpolation_meta": {
+   "sun": 8.386714197679204e-07,
+   "mercury": 0.005321538006672843,
+   "venus": 0.006311248928492135,
+   "earth": 0.0014432903480686358,
+   "moon": 0.7807625649742364,
+   "mars": 0.00366743775942667,
+   "jupiter": 0.00031169972340204175,
+   "saturn": 0.00010074318424355907,
+   "uranus": 3.7114294521018316e-05,
+   "neptune": 1.9223227953032395e-05,
+   "pluto": 1.91385654324146e-05
+  }
+ },
+ "moon_mean_check": {
+  "generation_series_v4": {
+   "n": 876609,
+   "mean_signed_arcsec": -1.398259763883919,
+   "mean_abs_arcsec": 6.148185314363757,
+   "rms_arcsec": 7.0492058082237286,
+   "note": "REPORT_V4.md の『平均 6.15 秒角』は mean_abs (平均絶対値) であり、符号付き平均ではない (BodyStats.mean は sum_abs/n の定義)"
+  },
+  "phase1_main_series": {
+   "n": 876609,
+   "mean_signed_arcsec": -1.3607844416731267,
+   "mean_abs_arcsec": 6.135635725348636,
+   "rms_arcsec": 7.037874763966947
+  }
+ }
+}

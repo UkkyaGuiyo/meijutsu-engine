@@ -1,0 +1,18 @@
+{
+ "tag": "cand_144",
+ "direction": "fwd",
+ "n_bodies": 42,
+ "steps": 224023,
+ "resumes": 0,
+ "seconds": 235.21928524971008,
+ "rtol": 3e-14,
+ "atol": 1e-15,
+ "span_days": 146104.0,
+ "rhs": "rhs_jit (numba, dynamics2 equivalent)",
+ "n_daily": 146105,
+ "store_keys": [
+  "sun",
+  "earth",
+  "mars_barycenter"
+ ]
+}

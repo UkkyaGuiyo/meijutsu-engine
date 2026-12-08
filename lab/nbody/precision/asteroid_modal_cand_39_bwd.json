@@ -1,0 +1,9 @@
+{
+ "tag": "cand_39",
+ "direction": "bwd",
+ "rc": 0,
+ "wall_s": 140.46332502365112,
+ "stdout_tail": "  cand_39 bwd t=32606/73048d steps=50000 di=32607/73049 elapsed=58s\n  cand_39 bwd t=65210/73048d steps=100000 di=65211/73049 elapsed=116s\n{\n \"tag\": \"cand_39\",\n \"direction\": \"bwd\",\n \"n_bodies\": 42,\n \"steps\": 112018,\n \"resumes\": 0,\n \"seconds\": 130.3065209388733,\n \"rtol\": 3e-14,\n \"atol\": 1e-15,\n \"span_days\": 73048.0,\n \"rhs\": \"rhs_jit (numba, dynamics2 equivalent)\",\n \"n_daily\": 73049,\n \"store_keys\": [\n  \"sun\",\n  \"earth\",\n  \"mars_barycenter\"\n ]\n}\n",
+ "stderr_tail": "",
+ "volume_dir": "/genout/asteroid/cand_39_bwd"
+}

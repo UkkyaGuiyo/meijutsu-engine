@@ -1,0 +1,32 @@
+{
+ "experiment": "exp6_modal_benchA_gen",
+ "model": "base",
+ "scale": 1.0,
+ "direction": "fwd",
+ "integrator": "dop853",
+ "rtol": 3e-14,
+ "atol": 1e-15,
+ "max_step_days": null,
+ "span_days": 7305.0,
+ "steps": 11331,
+ "nfev": 169967,
+ "resumes": 0,
+ "resume_points_days": [],
+ "seconds_this_process": 166.3919587135315,
+ "moon_6h": {
+  "epochs": 29221,
+  "max_arcsec": 2.2749155184783376,
+  "mean_arcsec": 0.8853406439277665,
+  "rms_arcsec": 1.0399466356988167,
+  "max_abs_dlat_arcsec": 0.25480923689376045,
+  "max_pos_diff_km": 4.045550454483731,
+  "max_by_century_arcsec": {
+   "1800s": 0.0,
+   "1900s": 0.0,
+   "2000s": 2.2749155184783376,
+   "2100s": 0.0,
+   "2200s": 0.0,
+   "2300s": 0.0
+  }
+ }
+}
