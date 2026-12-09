@@ -1,0 +1,214 @@
+{
+ "variant": "ast24c",
+ "model_formulation": "earth_moon_relative_coordinates",
+ "integrator_condition": "A (DOP853, rtol=3e-14, atol=1e-15)",
+ "rhs": "rhs_jit (numba JIT of dynamics2 accelerations2) + planet_physics solar J2 + Lense-Thirring",
+ "segment_days_v6": {
+  "sun": 32.0,
+  "mercury": 2.0,
+  "venus": 8.0,
+  "earth": 8.0,
+  "moon": 4.0,
+  "mars_barycenter": 16.0,
+  "jupiter_barycenter": 64.0,
+  "saturn_barycenter": 96.0,
+  "uranus_barycenter": 128.0,
+  "neptune_barycenter": 192.0,
+  "pluto_barycenter": 128.0
+ },
+ "n_bodies": 81,
+ "direction": "bwd",
+ "steps": 107511,
+ "resumes": 0,
+ "resume_points_days_from_epoch": [],
+ "seconds": 865.4794518947601,
+ "newton_energy_rel_drift_diag": 43.104754084133226,
+ "planets_daily": {
+  "sun": {
+   "epochs": 73049,
+   "max_arcsec": 0.001380237927151029,
+   "mean_arcsec": 0.0007867193214134812,
+   "rms_arcsec": 0.0008438824759490535,
+   "max_abs_dlat_arcsec": 9.032309550294215e-05,
+   "max_pos_diff_km": 0.9862832323193269,
+   "max_by_century_arcsec": {
+    "1800s": 0.001380237927151029,
+    "1900s": 0.0013193148333812132,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  },
+  "mercury": {
+   "epochs": 73049,
+   "max_arcsec": 0.01217335598084901,
+   "mean_arcsec": 0.0016410318590206962,
+   "rms_arcsec": 0.0025328119047587703,
+   "max_abs_dlat_arcsec": 0.001511720532354488,
+   "max_pos_diff_km": 6.019570822048986,
+   "max_by_century_arcsec": {
+    "1800s": 0.01217335598084901,
+    "1900s": 0.004470322505767399,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  },
+  "venus": {
+   "epochs": 73049,
+   "max_arcsec": 0.0174128777189253,
+   "mean_arcsec": 0.0012465529725446509,
+   "rms_arcsec": 0.0024003070803278706,
+   "max_abs_dlat_arcsec": 0.0015547737561405484,
+   "max_pos_diff_km": 3.387246134311124,
+   "max_by_century_arcsec": {
+    "1800s": 0.0174128777189253,
+    "1900s": 0.007078425755935314,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  },
+  "moon": {
+   "epochs": 73049,
+   "max_arcsec": 7.192857052143609,
+   "mean_arcsec": 3.3667581884167967,
+   "rms_arcsec": 3.8328707476168296,
+   "max_abs_dlat_arcsec": 1.1288632203080295,
+   "max_pos_diff_km": 12.91892091833132,
+   "max_by_century_arcsec": {
+    "1800s": 7.192857052143609,
+    "1900s": 6.72034289025305,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  },
+  "mars": {
+   "epochs": 73049,
+   "max_arcsec": 0.04506954307998967,
+   "mean_arcsec": 0.006114848546668465,
+   "rms_arcsec": 0.008694864677744782,
+   "max_abs_dlat_arcsec": 0.0025128318977607478,
+   "max_pos_diff_km": 12.615177477352452,
+   "max_by_century_arcsec": {
+    "1800s": 0.04506954307998967,
+    "1900s": 0.039782811336408486,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  },
+  "jupiter": {
+   "epochs": 73049,
+   "max_arcsec": 0.024665647367783095,
+   "mean_arcsec": 0.009233682500375132,
+   "rms_arcsec": 0.010918861813897738,
+   "max_abs_dlat_arcsec": 0.0005471661346012624,
+   "max_pos_diff_km": 73.86593518317326,
+   "max_by_century_arcsec": {
+    "1800s": 0.024665647367783095,
+    "1900s": 0.01181471345717,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  },
+  "saturn": {
+   "epochs": 73049,
+   "max_arcsec": 0.0064201822738141345,
+   "mean_arcsec": 0.002472120168261216,
+   "rms_arcsec": 0.0028964368090315853,
+   "max_abs_dlat_arcsec": 0.00024757436660749477,
+   "max_pos_diff_km": 37.97142307035118,
+   "max_by_century_arcsec": {
+    "1800s": 0.0064201822738141345,
+    "1900s": 0.002840236129486584,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  },
+  "uranus": {
+   "epochs": 73049,
+   "max_arcsec": 0.003537741031323094,
+   "mean_arcsec": 0.0005967373996449109,
+   "rms_arcsec": 0.0008720786096556195,
+   "max_abs_dlat_arcsec": 0.0001422463822731146,
+   "max_pos_diff_km": 45.78571063304534,
+   "max_by_century_arcsec": {
+    "1800s": 0.003537741031323094,
+    "1900s": 0.00041321483195133624,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  },
+  "neptune": {
+   "epochs": 73049,
+   "max_arcsec": 0.002083645358652575,
+   "mean_arcsec": 0.000798037719026055,
+   "rms_arcsec": 0.001097960798234953,
+   "max_abs_dlat_arcsec": 0.00010721806122937494,
+   "max_pos_diff_km": 45.152735095773515,
+   "max_by_century_arcsec": {
+    "1800s": 0.002083645358652575,
+    "1900s": 0.0013336661822904716,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  },
+  "pluto": {
+   "epochs": 73049,
+   "max_arcsec": 0.02801790840294416,
+   "mean_arcsec": 0.0037482166189148937,
+   "rms_arcsec": 0.006625281773716931,
+   "max_abs_dlat_arcsec": 0.006041411908341843,
+   "max_pos_diff_km": 1238.4977999443229,
+   "max_by_century_arcsec": {
+    "1800s": 0.02801790840294416,
+    "1900s": 0.003937344581572688,
+    "2000s": 0.0,
+    "2100s": 0.0,
+    "2200s": 0.0,
+    "2300s": 0.0
+   }
+  }
+ },
+ "moon_6h": {
+  "epochs": 292193,
+  "max_arcsec": 7.197537185902547,
+  "mean_arcsec": 3.3667895093081395,
+  "rms_arcsec": 3.8328904132671595,
+  "max_abs_dlat_arcsec": 1.1308767260690022,
+  "max_pos_diff_km": 12.920308412131998,
+  "max_by_century_arcsec": {
+   "1800s": 7.197537185902547,
+   "1900s": 6.72034289025305,
+   "2000s": 0.0,
+   "2100s": 0.0,
+   "2200s": 0.0,
+   "2300s": 0.0
+  }
+ },
+ "earth_ssb_km": {
+  "max": 23.430550012843753,
+  "rms": 17.598893862339317,
+  "epochs": 292193
+ },
+ "earth_mars_distance_km": {
+  "max_abs": 9.415892606447372,
+  "rms": 4.0587976869553275,
+  "epochs": 73049
+ }
+}

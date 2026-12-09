@@ -1,0 +1,216 @@
+{
+ "meta": {
+  "format_version": 1,
+  "model_id": "nbody-cheb/6.0",
+  "range_start_jd_tdb": 2378497.0,
+  "range_end_jd_tdb": 2597649.0,
+  "epoch_jd_tdb": 2451545.0,
+  "bodies": [
+   "sun",
+   "mercury",
+   "venus",
+   "earth",
+   "moon",
+   "mars_barycenter",
+   "jupiter_barycenter",
+   "saturn_barycenter",
+   "uranus_barycenter",
+   "neptune_barycenter",
+   "pluto_barycenter"
+  ],
+  "segment_days": {
+   "sun": 32.0,
+   "mercury": 2.0,
+   "venus": 8.0,
+   "earth": 8.0,
+   "moon": 4.0,
+   "mars_barycenter": 16.0,
+   "jupiter_barycenter": 64.0,
+   "saturn_barycenter": 96.0,
+   "uranus_barycenter": 128.0,
+   "neptune_barycenter": 192.0,
+   "pluto_barycenter": 128.0
+  },
+  "degree": 13,
+  "integrator": {
+   "method": "DOP853",
+   "rtol": 3e-14,
+   "atol": 1e-15,
+   "note": "condition A; continuous integration per direction; checkpoint resumes: fwd=0, bwd=0"
+  },
+  "formulation": "Earth-Moon barycenter + relative state as integration variables (relative-coordinate formulation of nbody-cheb/4.0)",
+  "initial_conditions": "JPL DE440 (de440.bsp), JD 2451545.0 TDB; asteroid J2000 states derived in lab/nbody/final/asteroid_ic.py; KBO J2000 states from JPL HORIZONS (lab/nbody/precision/planet_kbo_fetch.py)",
+  "gm_source": "NAIF gm_de440.tpc (DE440 values); asteroid GM: lab/nbody/inputs_v2/asteroids.json (24); KBO GM: DE440 header.440 and Pitjeva & Pitjev 2018 (lab/nbody/precision/planet_kbo_inputs.json); ring GM: DE440 header.440",
+  "physics": "EIH 1PN + Earth/Moon harmonic fields (deg 4) + tides (tau_E = 641.6 s calibrated) + solar J2 + solar Lense-Thirring + KBO 10 individual bodies + 36-point residual ring at 44 au + 24 asteroids as point masses (81 bodies total)",
+  "interpolation_max_km": {
+   "sun": 0.0006027238624298376,
+   "mercury": 3.3458775788700703,
+   "venus": 1.5175021039268883,
+   "earth": 1.304101735302008,
+   "moon": 3.021753988352971,
+   "mars": 0.9844227093710796,
+   "jupiter": 0.8922217787894113,
+   "saturn": 0.674990457030607,
+   "uranus": 0.4647649479665069,
+   "neptune": 0.40334066742451075,
+   "pluto": 0.39805497425421577
+  },
+  "interpolation_max_arcsec": {
+   "sun": 8.386722784884898e-07,
+   "mercury": 0.006823825410726099,
+   "venus": 0.00791032385509052,
+   "earth": 0.0017980890403045747,
+   "moon": 1.7489354927422807,
+   "mars": 0.003644417041864969,
+   "jupiter": 0.00031169972399111887,
+   "saturn": 0.0001007431844520232,
+   "uranus": 3.711432748497243e-05,
+   "neptune": 1.922324120751474e-05,
+   "pluto": 1.9138563103620924e-05
+  },
+  "interpolation_detail": {
+   "sun": {
+    "max_km": 0.0006027238624298376,
+    "max_arcsec": 8.386722784884898e-07,
+    "chk_max_arcsec": 8.386722784884898e-07,
+    "xchk_max_arcsec": 0.0
+   },
+   "mercury": {
+    "max_km": 3.3458775788700703,
+    "max_arcsec": 0.006823825410726099,
+    "chk_max_arcsec": 0.003721665755343163,
+    "xchk_max_arcsec": 0.006823825410726099
+   },
+   "venus": {
+    "max_km": 1.5175021039268883,
+    "max_arcsec": 0.00791032385509052,
+    "chk_max_arcsec": 0.00791032385509052,
+    "xchk_max_arcsec": 0.003301729851206596
+   },
+   "earth": {
+    "max_km": 1.304101735302008,
+    "max_arcsec": 0.0017980890403045747,
+    "chk_max_arcsec": 0.0017980890403045747,
+    "xchk_max_arcsec": 0.0007507420685368958
+   },
+   "moon": {
+    "max_km": 3.021753988352971,
+    "max_arcsec": 1.7489354927422807,
+    "chk_max_arcsec": 1.1408745028249438,
+    "xchk_max_arcsec": 1.7489354927422807
+   },
+   "mars": {
+    "max_km": 0.9844227093710796,
+    "max_arcsec": 0.003644417041864969,
+    "chk_max_arcsec": 0.003375208879974681,
+    "xchk_max_arcsec": 0.003644417041864969
+   },
+   "jupiter": {
+    "max_km": 0.8922217787894113,
+    "max_arcsec": 0.00031169972399111887,
+    "chk_max_arcsec": 0.00031169972399111887,
+    "xchk_max_arcsec": 0.0
+   },
+   "saturn": {
+    "max_km": 0.674990457030607,
+    "max_arcsec": 0.0001007431844520232,
+    "chk_max_arcsec": 0.0001007431844520232,
+    "xchk_max_arcsec": 0.0
+   },
+   "uranus": {
+    "max_km": 0.4647649479665069,
+    "max_arcsec": 3.711432748497243e-05,
+    "chk_max_arcsec": 3.711432748497243e-05,
+    "xchk_max_arcsec": 0.0
+   },
+   "neptune": {
+    "max_km": 0.40334066742451075,
+    "max_arcsec": 1.922324120751474e-05,
+    "chk_max_arcsec": 1.922324120751474e-05,
+    "xchk_max_arcsec": 0.0
+   },
+   "pluto": {
+    "max_km": 0.39805497425421577,
+    "max_arcsec": 1.9138563103620924e-05,
+    "chk_max_arcsec": 1.9138563103620924e-05,
+    "xchk_max_arcsec": 0.0
+   }
+  },
+  "validation_max_abs_dlon_arcsec": {
+   "sun": 0.031843068495618354,
+   "mercury": 0.05143048099398584,
+   "venus": 0.03363908135725069,
+   "moon": 22.968496326461718,
+   "mars": 0.05296608719618234,
+   "jupiter": 0.056817242443685245,
+   "saturn": 0.014754320977772295,
+   "uranus": 0.0036568299492500955,
+   "neptune": 0.013412748467089841,
+   "pluto": 0.14341818443881493
+  },
+  "validation_source": "product-level: public API (NBodyEphemerisProvider.state_ssb) vs DE440, signed series, aggregation calendar-regions/1 (2026-12-08), period [1800-01-01, 2400-01-01) TDB; planets daily grid, moon 6-hour grid",
+  "moon_included": true,
+  "generated_by": "lab/nbody/v6/v6_run.py + build_product_v6.py; RHS = rhs_jit (numba JIT of dynamics2) + planet_physics solar J2/LT; generation on TITANG14 (CPU), fwd/bwd in parallel",
+  "validation_product": {
+   "max_abs_dlon_arcsec": {
+    "sun": 0.031843068495618354,
+    "mercury": 0.05143048099398584,
+    "venus": 0.03363908135725069,
+    "moon": 22.968496326461718,
+    "mars": 0.05296608719618234,
+    "jupiter": 0.056817242443685245,
+    "saturn": 0.014754320977772295,
+    "uranus": 0.0036568299492500955,
+    "neptune": 0.013412748467089841,
+    "pluto": 0.14341818443881493
+   },
+   "rms_dlon_arcsec": {
+    "sun": 0.011365738684800215,
+    "mercury": 0.012838285401629068,
+    "venus": 0.011513868589997825,
+    "mars": 0.012522821869825748,
+    "jupiter": 0.019170162424987536,
+    "saturn": 0.004870105990515043,
+    "uranus": 0.0007861192258466538,
+    "neptune": 0.004271429856731382,
+    "pluto": 0.05223532540391043
+   },
+   "moon_6h": {
+    "max_abs_dlon_arcsec": 22.968496326461718,
+    "rms_dlon_arcsec": 6.1577028465533985,
+    "max_by_century_arcsec": {
+     "1800s": 7.854069467293812,
+     "1900s": 7.5804867366287,
+     "2000s": 8.609717627530244,
+     "2100s": 9.874920471679616,
+     "2200s": 8.664950113097802,
+     "2300s": 22.968496326461718
+    },
+    "rms_by_century_arcsec": {
+     "1800s": 4.280494782017802,
+     "1900s": 3.3590171675111975,
+     "2000s": 3.7552031094929577,
+     "2100s": 5.868401916921214,
+     "2200s": 3.6817256248889967,
+     "2300s": 11.653488016601672
+    }
+   },
+   "earth_mars_distance_km": {
+    "max_abs_km": 12.29987770318985,
+    "rms_km": 3.6630225695981404,
+    "epochs_in_period": 219145
+   },
+   "earth_ssb_km": {
+    "max": 36.76666121213206,
+    "rms": 22.67380531365949,
+    "epochs_in_period": 219145,
+    "n_outside_period": 8
+   }
+  }
+ },
+ "file_size_bytes": 82444330,
+ "sha256": "698ea52a532b082f9a411c38401f9e472bf63d4d7ac6625f62f0ead2a4469cbd",
+ "file": "lab\\nbody\\v6\\planets_v6.zip",
+ "seconds": 172.73663592338562,
+ "product_validation_embedded": true
+}

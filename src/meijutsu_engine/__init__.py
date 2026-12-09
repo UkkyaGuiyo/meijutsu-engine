@@ -352,7 +352,7 @@ __all__ = [
     "daily_flow_pillar",
     "build_flow_luck",
 ]
-__version__ = "0.45.2"
+__version__ = "1.0.0"
 
 
 def __getattr__(name: str):

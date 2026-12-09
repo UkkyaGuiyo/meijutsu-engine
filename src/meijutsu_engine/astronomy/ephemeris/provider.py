@@ -1,17 +1,19 @@
 """自前天文暦プロバイダ (N 体積分 + Chebyshev 係数データ)。
 
-モデル nbody-cheb/4.0 (EIH 1PN + 地球・月の重力場・潮汐 +
-小惑星 24 天体の摂動を含む。積分変数は地球‐月重心 + 相対状態
-を使う相対座標版の定式化で、力モデルは nbody-cheb/2.0 と同一。
-生成積分の許容誤差は条件A (rtol=3e-14 / atol=1e-15)。
-仕様は MODEL_SPEC.md、データ来歴は PROVENANCE.md、600 年検証は
-lab/nbody/v4/validation_v4.json (積分) と
-lab/nbody/v4/validation_product_v4.json (製品係数の直接評価) を
-参照。惑星は 600 年全域で DE440 との差が最大 0.2415 秒角以下、
-月は 6 時間格子 876,609 時刻で最大 15.83 秒角 (ゲート 60 秒角。
-日次格子では 15.41 秒角) 以下である (いずれも製品係数を公開
-経路で評価した実測)。生成積分のエネルギー相対ドリフトは
-順方向 1.2e-9 未満だった。
+モデル nbody-cheb/6.0 (完全 EIH 1PN + 地球・月の重力場・潮汐 +
+太陽 J2・太陽 Lense-Thirring + 個別 KBO 10 天体 + 44 au 残余
+リング 36 点 + 小惑星 24 天体の摂動を含む 81 天体系。積分変数は
+地球‐月重心 + 相対状態を使う相対座標版の定式化。生成積分の
+許容誤差は条件A (rtol=3e-14 / atol=1e-15)。仕様は
+MODEL_SPEC.md、データ来歴は PROVENANCE.md、600 年検証は
+lab/nbody/v6/validation_v6.json (積分) と
+lab/nbody/v6/validation_product_v6.json (製品係数の直接評価)
+を参照。実測値 (製品係数を公開経路で評価し、正式期間
+[1800-01-01, 2400-01-01) TDB で集計): 惑星の最大は冥王星
+0.1434 秒角、海王星 0.0134 秒角など全天体 0.15 秒角以下、
+月は 6 時間格子で最大 22.97 秒角 (ゲート 60 秒角。2300 年代に
+集中し、他の 5 世紀では 9.87 秒角以下) である。生成は
+TITANG14 (CPU) で行い、順逆両方向とも再開なしで完走した。
 
 返す位置は幾何学的位置 (光行差・章動等は適用しない):
 - 原点: 地心、座標: J2000.0 平均黄道座標 (回転は IAU 2006 の
@@ -27,13 +29,15 @@ lab/nbody/v4/validation_product_v4.json (製品係数の直接評価) を
   いた。
 
 データセット互換性 (監査 #24 是正再監査の条件、v0.45.2・方式B):
-- 本プロバイダは v3 (planets_v3.zip、月を含まない) と v4
-  (planets_v4.zip、月を含む) の両データセットをサポートする。
+- 本プロバイダは v3 (planets_v3.zip、月を含まない)、v4
+  (planets_v4.zip、月を含む) と v6 (planets_v6.zip、現行
+  既定) のデータセットをサポートする。
 - 結果に申告する model_id は固定値ではなく、読み込んだ
   データセット自身の meta.json の model_id から取る (v3 なら
-  nbody-cheb/3.0、v4 なら nbody-cheb/4.0)。是正再監査で彼女が
-  独立実行により確認した不具合 (v3 使用時に金星の結果へ
-  nbody-cheb/4.0 と誤表示される) への対応。
+  nbody-cheb/3.0、v4 なら nbody-cheb/4.0、v6 なら
+  nbody-cheb/6.0)。是正再監査で彼女が独立実行により確認した
+  不具合 (v3 使用時に金星の結果へ nbody-cheb/4.0 と誤表示
+  される) への対応。
 - データセットに未収録の天体 (例: v3 での月) は、例外
   (KeyError) ではなく CALCULATION_UNAVAILABLE を状態付き結果
   で返す。v0.44.0 のプロバイダにあった明示処理が v4 化の際に
@@ -67,7 +71,7 @@ from ..provider import EphemerisProvider
 from .datafile import EphemerisData
 from .model import MODEL_ID, OBLIQUITY_J2000_ARCSEC
 
-_DATA_PATH = Path(__file__).parent / "data" / "planets_v4.zip"
+_DATA_PATH = Path(__file__).parent / "data" / "planets_v6.zip"
 
 # API の天体名 -> データ内のキー
 _BODY_KEYS = {
@@ -106,7 +110,7 @@ def _to_ecliptic(vec):
 class NBodyEphemerisProvider(EphemerisProvider):
     """自前 N 体積分暦の EphemerisProvider 実装。
 
-    クラス属性 model_id は現行製品データ (v4) の ID であり、
+    クラス属性 model_id は現行製品データ (v6) の ID であり、
     データ未読込時のフォールバック値。body_position が結果に
     申告する model_id は、読み込んだデータセットの meta から
     取得する (_effective_model_id、方式B)。

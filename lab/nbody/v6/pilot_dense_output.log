@@ -1,0 +1,17 @@
+{
+ "span_days": 64.0,
+ "n_samples": 641,
+ "steps_condA": 95,
+ "steps_loose": 71,
+ "moon_geocentric": {
+  "max_km": 0.003679334463572467,
+  "rms_km": 0.0018157502460320431,
+  "max_arcsec_at_384400km": 0.0019742903492378752
+ },
+ "mercury_geocentric": {
+  "max_km": 5.067869627862718e-05,
+  "rms_km": 2.3100611600722272e-05,
+  "max_arcsec_at_1AU": 6.987553646220768e-08
+ },
+ "seconds": 9.9
+}

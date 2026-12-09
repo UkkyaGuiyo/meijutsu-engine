@@ -26,7 +26,7 @@ lab/nbody/v4/validation_product_v4.json を参照。
 """
 from __future__ import annotations
 
-MODEL_ID = "nbody-cheb/4.0"
+MODEL_ID = "nbody-cheb/6.0"
 
 # 元期と収録範囲 (いずれも TDB のユリウス日)。
 EPOCH_JD_TDB = 2451545.0        # J2000.0 = 2000-01-01 12:00 TDB

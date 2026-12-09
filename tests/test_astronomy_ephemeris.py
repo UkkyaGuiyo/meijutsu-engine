@@ -11,7 +11,8 @@ from meijutsu_engine.astronomy.ephemeris import NBodyEphemerisProvider
 from meijutsu_engine.astronomy.models import CalculationStatus
 
 DATA = (Path(__file__).resolve().parents[1] / "src" / "meijutsu_engine"
-        / "astronomy" / "ephemeris" / "data" / "planets_v4.zip")
+        / "astronomy" / "ephemeris" / "data" / "planets_v6.zip")
+DATA_V4 = DATA.with_name("planets_v4.zip")
 DATA_V3 = DATA.with_name("planets_v3.zip")
 
 PLANETS = ["sun", "mercury", "venus", "mars", "jupiter", "saturn",
@@ -61,7 +62,7 @@ class TestNBodyProvider(unittest.TestCase):
                 self.assertGreater(r.distance, 0.0)
                 self.assertEqual(r.origin, "geocenter")
                 self.assertFalse(r.apparent)
-                self.assertEqual(r.model_id, "nbody-cheb/4.0")
+                self.assertEqual(r.model_id, "nbody-cheb/6.0")
 
     def test_golden_longitudes(self):
         for jd, expected in GOLDEN_LON.items():
@@ -83,7 +84,7 @@ class TestNBodyProvider(unittest.TestCase):
             self.assertTrue(0.002 < r.distance < 0.003)
             self.assertEqual(r.origin, "geocenter")
             self.assertFalse(r.apparent)
-            self.assertEqual(r.model_id, "nbody-cheb/4.0")
+            self.assertEqual(r.model_id, "nbody-cheb/6.0")
 
     def test_moon_golden_longitude(self):
         for jd, lon in GOLDEN_LON_MOON.items():
@@ -160,7 +161,7 @@ class TestNBodyProvider(unittest.TestCase):
         self.assertLess(dist, 2e-6)  # 速度×2e-5日 分の移動 + 連続性
 
 
-@unittest.skipUnless(DATA.exists() and DATA_V3.exists(),
+@unittest.skipUnless(DATA_V4.exists() and DATA_V3.exists(),
                      "暦データファイルが無いため skip")
 class TestErrorBudgetFromDatasetOnly(unittest.TestCase):
     """監査 #24 フォローアップ (C-3 FAIL) の回帰テスト。
@@ -186,8 +187,8 @@ class TestErrorBudgetFromDatasetOnly(unittest.TestCase):
         from meijutsu_engine.astronomy.ephemeris.datafile import (
             EphemerisData)
         for zip_path, body, expected in (
-                (DATA, "moon", 15.020045068081345),
-                (DATA, "venus", 0.04890299196631531),
+                (DATA_V4, "moon", 15.020045068081345),
+                (DATA_V4, "venus", 0.04890299196631531),
                 (DATA_V3, "venus", 0.06374768340720038)):
             data = EphemerisData(zip_path)
             embedded = data.meta.get("validation_max_abs_dlon_arcsec", {})
@@ -195,7 +196,7 @@ class TestErrorBudgetFromDatasetOnly(unittest.TestCase):
             self.assertAlmostEqual(embedded[body], expected, delta=1e-12)
 
     def test_v4_moon_budget_complete_from_zip_only(self):
-        provider = self._provider_with_only_zip(DATA)
+        provider = self._provider_with_only_zip(DATA_V4)
         r = provider.body_position(2451545.0, "moon")
         b = r.error_budget
         self.assertIsNotNone(b)
@@ -210,7 +211,7 @@ class TestErrorBudgetFromDatasetOnly(unittest.TestCase):
                                delta=1e-9)
 
     def test_v4_venus_budget_complete_from_zip_only(self):
-        provider = self._provider_with_only_zip(DATA)
+        provider = self._provider_with_only_zip(DATA_V4)
         r = provider.body_position(2451545.0, "venus")
         b = r.error_budget
         self.assertIsNotNone(b)
@@ -235,7 +236,7 @@ class TestErrorBudgetFromDatasetOnly(unittest.TestCase):
                                0.07034351631555908, delta=1e-9)
 
 
-@unittest.skipUnless(DATA.exists() and DATA_V3.exists(),
+@unittest.skipUnless(DATA_V4.exists() and DATA_V3.exists(),
                      "暦データファイルが無いため skip")
 class TestDatasetCompatibilityV3(unittest.TestCase):
     """監査 #24 是正再監査の条件 (v3 データセット互換性) の回帰テスト。
