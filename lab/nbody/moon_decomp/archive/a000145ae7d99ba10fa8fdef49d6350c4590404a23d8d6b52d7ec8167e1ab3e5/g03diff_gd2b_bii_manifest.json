@@ -1,0 +1,657 @@
+{
+  "created_at": "2026-12-11T11:42:46.892319+00:00",
+  "environment": {
+    "deadline_clock": "CLOCK_MONOTONIC via time.monotonic (suspend time excluded by the clock's definition)",
+    "delta_poll_max_s": 60.0,
+    "libc_has_prctl": true,
+    "longdouble_eps_is_2^-63": true,
+    "longdouble_mantissa_bits": 64,
+    "machine": "x86_64",
+    "monotonic_probe": {
+      "clock_gettime_monotonic_s": 100.388256855,
+      "clock_monotonic": 100.388254622
+    },
+    "mpmath": {
+      "distribution_version": "0.0.0",
+      "module_file": "/usr/lib/python3/dist-packages/mpmath/__init__.py",
+      "module_version": "1.2.1",
+      "package_dir": "/usr/lib/python3/dist-packages/mpmath",
+      "package_tree_sha256": "46aab2c68f7b8912945d743fe58a4af0c0b744c14579ff5ebee6feb99a5316cf"
+    },
+    "numpy": "1.26.4",
+    "pid": 1951,
+    "platform": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+    "poll_interval_s": 5.0,
+    "process_liveness_check": "os.kill(pgid, 0) at probe time; informational only",
+    "python": "3.12.3",
+    "scipy": "1.11.4",
+    "scipy_module": "/usr/lib/python3/dist-packages/scipy/__init__.py",
+    "scipy_source_sha256": {
+      "common.py": "b0591dec5b4865b22a250aafa96a200a117154b299a09139016b5658ba9ec18d",
+      "dop853_coefficients.py": "3ab62f5b41eee97eec3a1dfb154e7c80d9200bbeca56961c95ec2ffc04463001",
+      "rk.py": "7c3f6a18010dc7e17611e68a903d24faa0ab755484d172fbea60ac2b925515a0"
+    }
+  },
+  "fixed_inputs": {
+    "G03_DIFF_BII_FORMAL_SPEC_v6.md": "0281419ff02aa9bfc52048a076fb44e21f224338acea01f2a1d2f834b473d715",
+    "elis_verdict_438_formal_spec_v6_accept.md": "8f61770af641275554ad74e5ac943b47def680de75b1b1ea50078e99ebc7a043",
+    "g03diff_bii_audit.py": "20195e97650a00c44b204e7609a94852fbc88fdd4be68c890fc201424f301326",
+    "g03diff_bii_audit_manifest.json": "7364c0cc9e290746a20d0ea5377a85627734d706a05b9222a64c28e178621c9c",
+    "g03diff_bii_audit_results.json": "4f220a4a40580ea73b0a257880097bf29037d866c781524ec4418e0dd9a328b9",
+    "g03diff_gd2b_cases.json": "52518838bae67e8bf1a764a02558d5086a9086cb8d401cffff7f541748b80af6",
+    "g03diff_gd2b_core.py": "f758252a6f4912ce95741cd731f780e093c7f25f005beeb4bea1a658e0a0a305",
+    "g03diff_gd2b_gate.py": "85dd274bc2115340a671e93cf1b9c2fcf4a0ec16a3626dafaa72a2e121a699f5",
+    "g03diff_gd2b_gate2.py": "a7615fd6f6b7d6dc5cfd6feb50dfeaa94f2b3def4f916ca8b37a4337d18f4131",
+    "g03diff_gd2b_gate2_manifest.json": "56e22c01b78c2751fd2e0151e9b11beb2f3ac95b04f998cc67f043d6d3c1e28b",
+    "g03diff_gd2b_gate2_results.json": "9c784fd45fd29701a8f5343b1c28357e57218f6831f88808e71a4431a12f0c6a",
+    "g03diff_gd2b_gate_manifest.json": "da6234d51eb55bd58cc294e80e0cfb3f9822aadcbc23ee8260ac2fb84962bb2c",
+    "g03diff_gd2b_gate_results.json": "03a6dd08b68d6f0c8eff002e22f9d3a7db212687b1ee37291065f9e59d6e764c",
+    "g03diff_gd2b_r4.py": "3ba35cbdf2a8ef857f2442d8e1b8fc09d4d318bdaa83089e64fe07a50ad4b703",
+    "g03diff_gd2b_r5.py": "00a291b99028f1602b37cc4e61ca27068ba81be4b2e972f503aae34cf7ba258b",
+    "g03diff_gd2b_ref.py": "b268fa1bf323c6d61af0461570200d7508e95a765ebadc1c4f28de5880d4204a",
+    "g03diff_gd2b_run.py": "e5767afdee372a745c66e53b73eb222984a934e31dfd6baee7c48aa5c5ff0392",
+    "g03diff_gd2b_taylor.py": "ba3cc9a2f897fec9826b55550e6e164ff0a8443afed75d2aa3ca094dede70f73"
+  },
+  "kind": "G03-DIFF GD-2b B-ii formal time integration pre-start manifest",
+  "prestart": {
+    "anchor": {
+      "a1_seconds": 0.13058837600000572,
+      "a2_seconds": 1.3414905810000022,
+      "ap_expectation_ld": [
+        "-3.4789638875056058554e-15",
+        "-1.164854124308355356e-13",
+        "-4.328503670090491994e-14"
+      ],
+      "ap_method_a_bit_exact": true,
+      "ap_rounding_dimless_by_g0": [
+        2.8462631308699713e-31,
+        -1.8334137392479768e-29,
+        -5.86370525300512e-30
+      ],
+      "base_arm_mu0_closed_form": {
+        "base_group_maxima": {
+          "rhs1": {
+            "base_r": 2.2176693805160747e-18,
+            "base_u": 0.0
+          },
+          "rhs2": {
+            "base_r": 2.2176693805160747e-18,
+            "base_u": 0.0
+          }
+        },
+        "closed_form": "mu = 0: r(t) = r0 + u0 * t, u(t) = u0 (uniform rectilinear motion; section 1.3 confirmation item 1: the base arm is unaffected by the forcing)",
+        "not_the_section2_kepler_anchor": "this record covers the mu = 0 closed form only; the section 2 base-arm Kepler anchor (actual mu, analytic Kepler solution) is the separate 'kepler_anchor' record of run_kepler_anchor",
+        "threshold": 3e-10
+      },
+      "deviations": {
+        "rhs1": {
+          "base_r": 2.2176693805160747e-18,
+          "base_u": 0.0,
+          "delta_r": 9.634549871413686e-18,
+          "delta_u": 3.0985251914143144e-19
+        },
+        "rhs2": {
+          "base_r": 2.2176693805160747e-18,
+          "base_u": 0.0,
+          "delta_r": 9.634549871413686e-18,
+          "delta_u": 3.0985251914143144e-19
+        },
+        "rhs5": {
+          "base_r": 1.0260996989996332e-08,
+          "base_u": 3.266176783685475e-09,
+          "delta_r": 7.772459585954804e-11,
+          "delta_u": 1.0412290566097247e-10
+        }
+      },
+      "diagnostics_dps50": {
+        "rhs3": {
+          "base_r": 9.768571845741049e-19,
+          "base_u": 0.0,
+          "delta_r": 9.684850375237214e-18,
+          "delta_u": 1.7702545983098698e-19
+        },
+        "rhs4": {
+          "base_r": 9.768571845741049e-19,
+          "base_u": 0.0,
+          "delta_r": 9.684850375237214e-18,
+          "delta_u": 1.7702545983098698e-19
+        }
+      },
+      "mandatory_maxima": {
+        "rhs1": 9.634549871413686e-18,
+        "rhs2": 9.634549871413686e-18,
+        "rhs5": 1.0412290566097247e-10
+      },
+      "mandatory_ok": true,
+      "ok": true,
+      "period_days": 27.016161628729346,
+      "threshold": 3e-10
+    },
+    "checked_at": "2026-12-11T11:42:22.466512+00:00",
+    "conversion_identity": {
+      "items": {
+        "ap_max_abs_diff": "0.0",
+        "components": [
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "initial_state.r0[0]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.9492816526661405e-03"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "initial_state.r0[1]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.782891909799189e-03"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "initial_state.r0[2]",
+            "mpf_diff": "0.0",
+            "value_ld": "-5.087137052405821e-04"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "initial_state.u0[0]",
+            "mpf_diff": "0.0",
+            "value_ld": "3.7167047658335714e-04"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "initial_state.u0[1]",
+            "mpf_diff": "0.0",
+            "value_ld": "-3.846978278248779e-04"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "initial_state.u0[2]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.740301569042881e-04"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "mu",
+            "mpf_diff": "0.0",
+            "value_ld": "8.997011392947349e-10"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-06@I-S][0]",
+            "mpf_diff": "0.0",
+            "value_ld": "-3.4789638875056058553e-12"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-06@I-S][1]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.164854124308355356e-10"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-06@I-S][2]",
+            "mpf_diff": "0.0",
+            "value_ld": "-4.328503670090491994e-11"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-09@I-S][0]",
+            "mpf_diff": "0.0",
+            "value_ld": "-3.4789638875056058554e-15"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-09@I-S][1]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.164854124308355356e-13"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-09@I-S][2]",
+            "mpf_diff": "0.0",
+            "value_ld": "-4.328503670090491994e-14"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-12@I-S][0]",
+            "mpf_diff": "0.0",
+            "value_ld": "-3.4789638875056058554e-18"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-12@I-S][1]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.1648541243083553561e-16"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-12@I-S][2]",
+            "mpf_diff": "0.0",
+            "value_ld": "-4.328503670090491994e-17"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-06@I-M][0]",
+            "mpf_diff": "0.0",
+            "value_ld": "-3.4789638875056058553e-12"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-06@I-M][1]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.164854124308355356e-10"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-06@I-M][2]",
+            "mpf_diff": "0.0",
+            "value_ld": "-4.328503670090491994e-11"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-09@I-M][0]",
+            "mpf_diff": "0.0",
+            "value_ld": "-3.4789638875056058554e-15"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-09@I-M][1]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.164854124308355356e-13"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-09@I-M][2]",
+            "mpf_diff": "0.0",
+            "value_ld": "-4.328503670090491994e-14"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-12@I-M][0]",
+            "mpf_diff": "0.0",
+            "value_ld": "-3.4789638875056058554e-18"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-12@I-M][1]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.1648541243083553561e-16"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-12@I-M][2]",
+            "mpf_diff": "0.0",
+            "value_ld": "-4.328503670090491994e-17"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-09@I-L][0]",
+            "mpf_diff": "0.0",
+            "value_ld": "-3.4789638875056058554e-15"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-09@I-L][1]",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.164854124308355356e-13"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "a_p[B2-1e-09@I-L][2]",
+            "mpf_diff": "0.0",
+            "value_ld": "-4.328503670090491994e-14"
+          }
+        ],
+        "initial_state_max_abs_diff": "0.0",
+        "legacy_contrast": {
+          "exact_zero": false,
+          "label": "probe 1+2^-63 via mpf(float(x))",
+          "mpf_diff": "-1.08420217248550443400745280087e-19"
+        },
+        "n_components": 28,
+        "n_probes": 4,
+        "probe_exact_diff": "0.0",
+        "probe_legacy_float_path_diff": "-1.08420217248550443400745280087e-19",
+        "probe_value": "1+2^-63",
+        "probes": [
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "probe 1+2^-63",
+            "mpf_diff": "0.0",
+            "value_ld": "1.0000000000000000001e+00"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "probe 1-2^-64",
+            "mpf_diff": "0.0",
+            "value_ld": "9.9999999999999999995e-01"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "probe 1+2^-64",
+            "mpf_diff": "0.0",
+            "value_ld": "1.e+00"
+          },
+          {
+            "exact_zero": true,
+            "fraction_diff": "0",
+            "label": "probe -(1+2^-63)",
+            "mpf_diff": "0.0",
+            "value_ld": "-1.0000000000000000001e+00"
+          }
+        ]
+      },
+      "ok": true
+    },
+    "cost_estimate": {
+      "basis": {
+        "clock_note": "costs measured by THIS runner (the anchor timings and every unit wall) are on CLOCK_MONOTONIC (EVP-470 R4-B); the gate2 / audit precedent walls were recorded by those frozen runners on their own clocks and enter only as proportional precedents",
+        "l1_in_standard_set": false,
+        "precedents": {
+          "a1_m1_per_period": 0.03576153516769409,
+          "a1_m2_per_period": 0.04338127374649048,
+          "a2_per_period_one_route": 0.9802503188451132,
+          "anchor_a1_seconds_one_period": 0.13058837600000572,
+          "anchor_a2_seconds_one_period": 1.3414905810000022,
+          "local_exact_per_unit": 3.1478726863861084,
+          "ref3_per_period_all_variants": 30.18713665008545,
+          "restoration_per_period": 0.01845371723175049,
+          "two_arm_per_period": 0.01966102917989095,
+          "varmp_per_period_variants_used": 31.84272861480713
+        },
+        "scaling": "linear in n_periods per case from the one-period precedents; A2 method (2) uses the A2 method (1) precedent (same order); local units = local sample count x 6 step widths, route 1 only (gate2 precedent)"
+      },
+      "feasibility_limit_s": 10800.0,
+      "feasible": true,
+      "parts": {
+        "BIi-L": {
+          "a1_method1_s": 1.7880767583847046,
+          "a1_method2_s": 1.084531843662262,
+          "a2_method1_s": 0.0,
+          "a2_method2_s": 0.0,
+          "feasible": true,
+          "local_s": 963.2490420341492,
+          "references_s": 0.0,
+          "restoration_s": 0.0,
+          "total_s": 967.1047020951906,
+          "two_arm_s": 0.9830514589945475
+        },
+        "BIi-M": {
+          "a1_method1_s": 0.5364230275154114,
+          "a1_method2_s": 0.6507191061973572,
+          "a2_method1_s": 14.703754782676697,
+          "a2_method2_s": 14.703754782676697,
+          "feasible": true,
+          "local_s": 623.2787919044495,
+          "references_s": 930.4479789733887,
+          "restoration_s": 0.09226858615875244,
+          "total_s": 1584.7086066007614,
+          "two_arm_s": 0.29491543769836426
+        },
+        "BIi-S": {
+          "a1_method1_s": 0.14304614067077637,
+          "a1_method2_s": 0.13014382123947144,
+          "a2_method1_s": 2.9407509565353394,
+          "a2_method2_s": 2.9407509565353394,
+          "feasible": true,
+          "local_s": 169.98512506484985,
+          "references_s": 186.08959579467773,
+          "restoration_s": 0.01845371723175049,
+          "total_s": 362.30684953927994,
+          "two_arm_s": 0.05898308753967285
+        }
+      }
+    },
+    "fixed_input_problems": [],
+    "gate2_completion_check": {
+      "checked_at": "2026-12-11T11:42:22.466534+00:00",
+      "items": {
+        "all_gate_pass_strict_true": true,
+        "f1_reevaluation_a1_binding_valid": true,
+        "gate2_manifest_hash_matches": true,
+        "gate2_results_hash_matches": true,
+        "gate2_stage_keys": [
+          "B0",
+          "BI_L",
+          "BI_M",
+          "BI_S"
+        ],
+        "gate2_stage_keys_exact": true,
+        "gate_f1_reevaluation_m1_present": true
+      },
+      "ok": true
+    },
+    "judgment_criteria": {
+      "K_g": 1000,
+      "a2_settings": {
+        "dps": 50
+      },
+      "anchor_threshold": 3e-10,
+      "atol_rule": "atol_i = 0.01 * rtol_i * S_char_i",
+      "dlambda_target_arcsec": 1e-05,
+      "feasibility_limit_s_per_stage": 10800.0,
+      "global_bound": 3e-10,
+      "landing_grid": "AUGMENTED_LANDING_GRID",
+      "max_step_day": 0.25,
+      "reference_settings": {
+        "digits_check": {
+          "dps": 120,
+          "tol_exp": -40
+        },
+        "main": {
+          "dps": 80,
+          "tol_exp": -40
+        },
+        "self_difference_criterion": "1/100 of the judgment bound (3e-12)",
+        "setting_check": {
+          "dps": 120,
+          "tol_exp": -50
+        }
+      },
+      "rtol": 3e-13,
+      "setting": "M1 (case-table setting 'M')",
+      "time_caps_s": {
+        "delta_margin": 180.0,
+        "delta_poll_max": 60.0,
+        "reference": 1800.0,
+        "single_run": 3600.0,
+        "stage": 21600.0,
+        "term_grace": 60.0
+      }
+    },
+    "kepler_anchor": {
+      "case_id": "B2-1e-09@I-S",
+      "deviations": {
+        "rhs1": {
+          "base_r": 1.7573848502212988e-15,
+          "base_u": 1.0236201528498585e-15
+        },
+        "rhs2": {
+          "base_r": 1.7573848502212988e-15,
+          "base_u": 1.0236201528498585e-15
+        }
+      },
+      "normalisation": "base_r by a, base_u by S_u (case-table constants); RMS over components, max over the 9 sample times",
+      "ok": true,
+      "reference": "analytic Kepler solution (g03diff_gd2b_ref.kepler_reference, dps 80), built from the float64 renderings of A1's longdouble initial state and mu (the gate-line input form; the rendering difference is at the 1e-17 relative level, far below the threshold)",
+      "seconds": 0.16142098500000657,
+      "threshold": 3e-10
+    },
+    "pass": true,
+    "units": [
+      {
+        "cap_s": 3600.0,
+        "deadline_exceeded": false,
+        "deadline_s": 3600.0,
+        "deadline_source": "unit",
+        "exit_code": 0,
+        "kind": "convtest",
+        "leader_start_time": 10085,
+        "pgid": 1961,
+        "started_at": "2026-12-11T11:42:22.910209+00:00",
+        "stop_triggered": false,
+        "t_confirmed_s": 5.002986791999987,
+        "t_kill_s": null,
+        "t_request_s": null,
+        "termination_confirmation_state": "confirmed_within_window",
+        "termination_confirmed": true,
+        "termination_confirmed_within_window": true
+      },
+      {
+        "cap_s": 3600.0,
+        "deadline_exceeded": false,
+        "deadline_s": 3600.0,
+        "deadline_source": "unit",
+        "exit_code": 0,
+        "kind": "anchor_a1",
+        "leader_start_time": 10585,
+        "pgid": 1981,
+        "started_at": "2026-12-11T11:42:27.914188+00:00",
+        "stop_triggered": false,
+        "t_confirmed_s": 5.002599122000007,
+        "t_kill_s": null,
+        "t_request_s": null,
+        "termination_confirmation_state": "confirmed_within_window",
+        "termination_confirmed": true,
+        "termination_confirmed_within_window": true
+      },
+      {
+        "cap_s": 3600.0,
+        "deadline_exceeded": false,
+        "deadline_s": 3600.0,
+        "deadline_source": "unit",
+        "exit_code": 0,
+        "kind": "anchor_a2",
+        "leader_start_time": 11086,
+        "pgid": 1994,
+        "started_at": "2026-12-11T11:42:32.917204+00:00",
+        "stop_triggered": false,
+        "t_confirmed_s": 5.003931287,
+        "t_kill_s": null,
+        "t_request_s": null,
+        "termination_confirmation_state": "confirmed_within_window",
+        "termination_confirmed": true,
+        "termination_confirmed_within_window": true
+      },
+      {
+        "cap_s": 3600.0,
+        "deadline_exceeded": false,
+        "deadline_s": 3600.0,
+        "deadline_source": "unit",
+        "exit_code": 0,
+        "kind": "kepler_anchor",
+        "leader_start_time": 11961,
+        "pgid": 2007,
+        "started_at": "2026-12-11T11:42:41.674727+00:00",
+        "stop_triggered": false,
+        "t_confirmed_s": 5.003570106000012,
+        "t_kill_s": null,
+        "t_request_s": null,
+        "termination_confirmation_state": "confirmed_within_window",
+        "termination_confirmed": true,
+        "termination_confirmed_within_window": true
+      }
+    ]
+  },
+  "provenance": {
+    "base_arm_mu0_closed_form": {
+      "base_group_maxima": {
+        "rhs1": {
+          "base_r": 2.2176693805160747e-18,
+          "base_u": 0.0
+        },
+        "rhs2": {
+          "base_r": 2.2176693805160747e-18,
+          "base_u": 0.0
+        }
+      },
+      "closed_form": "mu = 0: r(t) = r0 + u0 * t, u(t) = u0 (uniform rectilinear motion; section 1.3 confirmation item 1: the base arm is unaffected by the forcing)",
+      "not_the_section2_kepler_anchor": "this record covers the mu = 0 closed form only; the section 2 base-arm Kepler anchor (actual mu, analytic Kepler solution) is the separate 'kepler_anchor' record of run_kepler_anchor",
+      "threshold": 3e-10
+    },
+    "case_table": {
+      "file": "g03diff_gd2b_cases.json",
+      "note": "the fixed case table itself, recorded for identification; the dynamical inputs' sources are the two files above (EVP-470 R3-B)",
+      "sha256": "52518838bae67e8bf1a764a02558d5086a9086cb8d401cffff7f541748b80af6"
+    },
+    "gm_source": {
+      "exists": true,
+      "file": "lab/nbody/final/asteroid_ic_j2000.npz",
+      "record": "constants.gm_source of the fixed case table: lab/nbody/final/asteroid_ic_j2000.npz gm[3], gm[4] (AU^3/day^2)",
+      "sha256": "66ae50a6981addd16d287c841bb65ae3c6799f103eed94f132e2e6d178320fbf"
+    },
+    "initial_state_full_precision": {
+      "mu": "8.997011392947349e-10",
+      "note": "from the case table's initial_state and constants records (common to every case); no case's forcing was built for this record (EVP-470 R3-B)",
+      "r0": [
+        "-1.9492816526661405e-03",
+        "-1.782891909799189e-03",
+        "-5.087137052405821e-04"
+      ],
+      "u0": [
+        "3.7167047658335714e-04",
+        "-3.846978278248779e-04",
+        "-1.740301569042881e-04"
+      ]
+    },
+    "initial_state_source": {
+      "exists": true,
+      "file": "lab/nbody/moon_decomp/stage5_B_yearly.npz",
+      "record": "constants.state_source of the fixed case table: lab/nbody/moon_decomp/stage5_B_yearly.npz snap_yb[0], moon slot (index 4) relative state; identical to rel_state[0] in the same file",
+      "sha256": "823ffd1280020e7baa7e37683dec78e3b226e0687f65c3587000acb916f7f581"
+    },
+    "kepler_anchor": {
+      "case_id": "B2-1e-09@I-S",
+      "deviations": {
+        "rhs1": {
+          "base_r": 1.7573848502212988e-15,
+          "base_u": 1.0236201528498585e-15
+        },
+        "rhs2": {
+          "base_r": 1.7573848502212988e-15,
+          "base_u": 1.0236201528498585e-15
+        }
+      },
+      "normalisation": "base_r by a, base_u by S_u (case-table constants); RMS over components, max over the 9 sample times",
+      "ok": true,
+      "reference": "analytic Kepler solution (g03diff_gd2b_ref.kepler_reference, dps 80), built from the float64 renderings of A1's longdouble initial state and mu (the gate-line input form; the rendering difference is at the 1e-17 relative level, far below the threshold)",
+      "seconds": 0.16142098500000657,
+      "threshold": 3e-10
+    }
+  },
+  "sources_under_audit": {
+    "g03diff_gd2b_bii_rhs.py": "48db180129df9d04df558d5d96c5d7c44e7667b99b86dc740a443d5850771e1a",
+    "g03diff_gd2b_bii_run.py": "896dc7ba4cc18c703a188f1991a8a079b782128dbf603c83c2806f01c2ee18fa"
+  },
+  "specification": "G03_DIFF_BII_FORMAL_SPEC_v6.md (EVP/1-20261211-438 ACCEPT_WITH_CONDITIONS)"
+}
