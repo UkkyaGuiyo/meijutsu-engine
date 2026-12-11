@@ -1,0 +1,14 @@
+{
+  "case_id": "G2",
+  "birth": {
+    "year": 1975,
+    "month": 6,
+    "day": 15
+  },
+  "label": "サイトのサンプルチップ、競合あり",
+  "reference": {
+    "date": "2026-12-11",
+    "timezone": "Asia/Tokyo",
+    "now_supplied": "2026-12-11T12:00:00+09:00"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "case_id": "G1",
+  "birth": {
+    "year": 1990,
+    "month": 3,
+    "day": 24
+  },
+  "label": "サイトのサンプルチップ",
+  "reference": {
+    "date": "2026-12-11",
+    "timezone": "Asia/Tokyo",
+    "now_supplied": "2026-12-11T12:00:00+09:00"
+  }
+}

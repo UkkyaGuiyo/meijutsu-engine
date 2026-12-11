@@ -1,0 +1,14 @@
+{
+  "case_id": "G6",
+  "birth": {
+    "year": 2023,
+    "month": 4,
+    "day": 18
+  },
+  "label": "S0・過去の章なしの例",
+  "reference": {
+    "date": "2026-12-11",
+    "timezone": "Asia/Tokyo",
+    "now_supplied": "2026-12-11T12:00:00+09:00"
+  }
+}

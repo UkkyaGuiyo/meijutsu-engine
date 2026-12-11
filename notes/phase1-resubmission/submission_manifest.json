@@ -1,0 +1,623 @@
+{
+  "generated_at": "2026-12-11",
+  "scope": "Phase 1 resubmission package after EVP-460 fixes: post-fix candidate version (phase1/ tree), implementation plan, stage records 1-4 and their correction, fix and browser verification records, EVP-460 verdict record, previous audit package documents, resubmission documents (this manifest excluded)",
+  "file_count": 123,
+  "total_size_bytes": 4987472,
+  "files": [
+    {
+      "path": "notes/elis_verdict_460_phase1_revise.md",
+      "size_bytes": 28905,
+      "sha256": "28deaac88b8d507a75969acda5cef768be2dc956acab30bc8bf168ffca4f2a8e"
+    },
+    {
+      "path": "notes/nenmon_phase1_browser_verification_results.md",
+      "size_bytes": 9677,
+      "sha256": "671b00f034163f093996876f1ebd6b37f1e935257a55e5d97f830a153b9b2ea4"
+    },
+    {
+      "path": "notes/nenmon_phase1_fix460_results.md",
+      "size_bytes": 14914,
+      "sha256": "da481663b6b9094035145050ed2f8ffc573d9b4e56b79906546be4e5158e3075"
+    },
+    {
+      "path": "notes/nenmon_phase1_implementation_plan.md",
+      "size_bytes": 36248,
+      "sha256": "e260836c1b6c7b2181c9e6858a5c1b7d966cab2fcec5fb91cc434784b02a2dfd"
+    },
+    {
+      "path": "notes/nenmon_phase1_stage1_results.md",
+      "size_bytes": 11531,
+      "sha256": "8dcef87db7445011adbebcd592d748edf272a459376b10827aba3a4d90290dfa"
+    },
+    {
+      "path": "notes/nenmon_phase1_stage2_results.md",
+      "size_bytes": 14943,
+      "sha256": "5c9fec303a23142dca8fc7223f5537514a50c134fc389116a9a36514c9516731"
+    },
+    {
+      "path": "notes/nenmon_phase1_stage3_results.md",
+      "size_bytes": 18622,
+      "sha256": "7559a605252a65ee7293e73d17b3d54dfd1234af2180e1246568f6d2bb9a1e6c"
+    },
+    {
+      "path": "notes/nenmon_phase1_stage4_results.md",
+      "size_bytes": 11101,
+      "sha256": "601d4fb1b5c3bc9cbfb226089f0f95f1cbd55b8891ab2104af74107efd3679f6"
+    },
+    {
+      "path": "notes/nenmon_phase1_stage4_results_correction.md",
+      "size_bytes": 2723,
+      "sha256": "5e3bc1a48937ee3db981cd6ff716f4d6c8f658a9faa1f4b748ecb7808a17d4e3"
+    },
+    {
+      "path": "notes/phase1-audit-package/README.md",
+      "size_bytes": 1895,
+      "sha256": "77ea3d9fb698351ed219c47fcfabc3996f0bcbd907777ab0666afc1046742e40"
+    },
+    {
+      "path": "notes/phase1-audit-package/english_review_record.md",
+      "size_bytes": 2264,
+      "sha256": "004fe58bc879f73eb538f4ca7dfdbea2b8368f44ef549c9fb8b46c8a3bb3196e"
+    },
+    {
+      "path": "notes/phase1-audit-package/implementation_records_integrated.md",
+      "size_bytes": 4602,
+      "sha256": "517ec221f09830340796bf5f90aa72bd3bbb8f8c60a86b91c3e8a156517451e9"
+    },
+    {
+      "path": "notes/phase1-audit-package/phase1_completion_matrix.md",
+      "size_bytes": 3223,
+      "sha256": "b9b71d7116162388d6098ab4ee2abfca84658b93c8bb9f3e337333367e7550cc"
+    },
+    {
+      "path": "notes/phase1-audit-package/submission_manifest.json",
+      "size_bytes": 16014,
+      "sha256": "4551f3b5751ea9f8dd210016f95f38733e24d57ce0b8c7bb1552834210d8e47c"
+    },
+    {
+      "path": "notes/phase1-audit-package/test_results.md",
+      "size_bytes": 1619,
+      "sha256": "964eba3937d43fb577be5dea0244fc033884fadec621c7606e955a28626d6761"
+    },
+    {
+      "path": "notes/phase1-resubmission/README.md",
+      "size_bytes": 3655,
+      "sha256": "ea7d8fb16242f170d641092490f877bfae7447ca083703b52be01d49b9f2b093"
+    },
+    {
+      "path": "notes/phase1-resubmission/change_diff_list.md",
+      "size_bytes": 4644,
+      "sha256": "fb516e48a855015192631f6bf6567746e168d0cb0181673e72ee0778a17a2d75"
+    },
+    {
+      "path": "notes/phase1-resubmission/english_review_sheet.md",
+      "size_bytes": 106926,
+      "sha256": "4449bbb2c061f8f65b7bfa9cb610a9a4f04382b471fa298d0f7cce69c04bea9b"
+    },
+    {
+      "path": "notes/phase1-resubmission/r460_correspondence_table.md",
+      "size_bytes": 7035,
+      "sha256": "7a0a87576d46e56e0844c8327bdcfb5075fb0ca5d4325053fd45f012b6fd12ed"
+    },
+    {
+      "path": "notes/phase1-resubmission/test_results.md",
+      "size_bytes": 2412,
+      "sha256": "cbd62da4367b08cd5ac4061c3f08814c17725bf3e00aed121331e6052aa847e8"
+    },
+    {
+      "path": "phase1/README.md",
+      "size_bytes": 3037,
+      "sha256": "12515e14a7cb469051cc37630be1ae20ea8b3abe57c4964cc454a7a7f6abb598"
+    },
+    {
+      "path": "phase1/build/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase1/build/build.mjs",
+      "size_bytes": 9391,
+      "sha256": "f3106992f842f79092529afb3cdfada0f8e558835bdb93ad47044d2bb062ef04"
+    },
+    {
+      "path": "phase1/build/build_audit_manifest.mjs",
+      "size_bytes": 2542,
+      "sha256": "ebf5f57517bd4940adcd4adf2e331e0c67025954ad002803148bcb0c0c27e5d0"
+    },
+    {
+      "path": "phase1/build/inventory_i18n.mjs",
+      "size_bytes": 7838,
+      "sha256": "c879c1ce0ad851f72598f41e4147b8c248e8f8e20396a802248f3e92d4630934"
+    },
+    {
+      "path": "phase1/build/migrate_content.mjs",
+      "size_bytes": 10582,
+      "sha256": "a3915f607fdb5e4ae095acbc701b2933552328563b37da9bbb71234d79e3b330"
+    },
+    {
+      "path": "phase1/build/serve.mjs",
+      "size_bytes": 1622,
+      "sha256": "15e2d28666817d18068bf9546ed065d61ab827392c3326e21866068ab0efc971"
+    },
+    {
+      "path": "phase1/data/content/content_data.json",
+      "size_bytes": 79422,
+      "sha256": "fc0e7b2c634ab85adf31206f795f3bdfd79b365dbb08117cccaf20a574574c9d"
+    },
+    {
+      "path": "phase1/data/content/interpretation_rules.json",
+      "size_bytes": 58298,
+      "sha256": "22bcaa18b9888e8050ead04ace4d5958a3a94846f8cff3803f9c3dc21dfde850"
+    },
+    {
+      "path": "phase1/data/content/site_definitions.json",
+      "size_bytes": 4835,
+      "sha256": "f96bf50ee998bd95abb34e6109a865d2e00a63b3a6f2eb7805b4ac3a91f0edb5"
+    },
+    {
+      "path": "phase1/data/registry.json",
+      "size_bytes": 44811,
+      "sha256": "5eedb6a2a7e98d88e8dc15184752b25a3899bde0ad0fd1d4e4a70e63e9b77e34"
+    },
+    {
+      "path": "phase1/data/resources/en.json",
+      "size_bytes": 73074,
+      "sha256": "5f355ac02d3a0b0ea2ea39dce9dfa6edf415921ad8e101e317922ec721d42e37"
+    },
+    {
+      "path": "phase1/data/resources/glossary.json",
+      "size_bytes": 31182,
+      "sha256": "8056ea277912e16c829c4b6d7544b8f44dbdd9d5c6afdeb9cd1ccef49248a11a"
+    },
+    {
+      "path": "phase1/data/resources/ja.json",
+      "size_bytes": 10183,
+      "sha256": "2a83362815d2315cf149ffaa3e8b787d870f83bdcd162f5c1bce8c675323ef93"
+    },
+    {
+      "path": "phase1/data/resources/translation_inventory.json",
+      "size_bytes": 156589,
+      "sha256": "e598507e9eb20c21941b56bc6d7b1ee991dc9f0c4e23461bc946f2774f4337ce"
+    },
+    {
+      "path": "phase1/data/resources/ui.json",
+      "size_bytes": 7389,
+      "sha256": "7e9660515a5193d64ea92426785870d841d4e6f6444e12e204bef7473873c54a"
+    },
+    {
+      "path": "phase1/dist/assets/app.mjs",
+      "size_bytes": 11940,
+      "sha256": "64d801ff5c2bdc923370f38fd1cf2de98feab9417c0c5c11c38b5eb6ce6d88e4"
+    },
+    {
+      "path": "phase1/dist/assets/data.mjs",
+      "size_bytes": 263903,
+      "sha256": "026e9458b7f5fedb80e498274d84086ec0ccef31f48195327274a6a148fcd3c6"
+    },
+    {
+      "path": "phase1/dist/assets/src/calc/index.mjs",
+      "size_bytes": 9093,
+      "sha256": "97261f73cf6a4eef35bfe9ab3a064555dd2a972f766eec43032d3c5f11754aa7"
+    },
+    {
+      "path": "phase1/dist/assets/src/contracts/birth_input.mjs",
+      "size_bytes": 5725,
+      "sha256": "13029f31656baa455a68488cd25afbbbe1a3ea3a4159034e31a0026f40b70686"
+    },
+    {
+      "path": "phase1/dist/assets/src/contracts/calculation_result.mjs",
+      "size_bytes": 6135,
+      "sha256": "16346166e13fc181a2d38b2c4c0a00d1ae8c6436185ac18d9452b6a28467b2a5"
+    },
+    {
+      "path": "phase1/dist/assets/src/contracts/common.mjs",
+      "size_bytes": 6441,
+      "sha256": "f4e7ccff4b1c3689bf460b3463d369cae40816746a0f78e7e18160e9ccc57d84"
+    },
+    {
+      "path": "phase1/dist/assets/src/contracts/index.mjs",
+      "size_bytes": 1749,
+      "sha256": "b9e9798b3798eead50c83f6d35d84a57155e37c53bd9683d948eb2e687ac4f37"
+    },
+    {
+      "path": "phase1/dist/assets/src/contracts/integration_result.mjs",
+      "size_bytes": 6837,
+      "sha256": "32f62562dcd9729fd889b88f34f4f89d4c6fc2329433c14eaf39ffc32f0addbc"
+    },
+    {
+      "path": "phase1/dist/assets/src/contracts/interpretation_evidence.mjs",
+      "size_bytes": 3388,
+      "sha256": "2746636267d48b1bd8d0764e82da60078a622ffb86fa56406dbdcd175e5e3368"
+    },
+    {
+      "path": "phase1/dist/assets/src/contracts/localized_report.mjs",
+      "size_bytes": 2664,
+      "sha256": "e56561c4c6ad015429e78d124df3b3005f99706e0f604b5b74a7f7f040a6a9e0"
+    },
+    {
+      "path": "phase1/dist/assets/src/contracts/narrative_plan.mjs",
+      "size_bytes": 4955,
+      "sha256": "e0fea349519ffef84d504b98a9efc531416d697ef106454a3e849b00d47c8357"
+    },
+    {
+      "path": "phase1/dist/assets/src/data_sources.mjs",
+      "size_bytes": 317,
+      "sha256": "9cbc1924369c893157238ad6103e6a794b68cd6558caf084664dd9469dc66944"
+    },
+    {
+      "path": "phase1/dist/assets/src/monpu/age_context.mjs",
+      "size_bytes": 2589,
+      "sha256": "a35e719166b18dfb7893899cad8c1928127e343f4fae00fdeeb0ceb51cdf84be"
+    },
+    {
+      "path": "phase1/dist/assets/src/monpu/basic.mjs",
+      "size_bytes": 18799,
+      "sha256": "7894a62e94adaa0d8079689accbb98a0a9194630b6bca8deb10a5ab3f7442252"
+    },
+    {
+      "path": "phase1/dist/assets/src/narrative/index.mjs",
+      "size_bytes": 9828,
+      "sha256": "69dde7c44a7b6fb994bda9407e936845c89f9d36f2a9e9bd7b560db545e0fa27"
+    },
+    {
+      "path": "phase1/dist/assets/src/permission/contamination.mjs",
+      "size_bytes": 4932,
+      "sha256": "83c0e58cf09bb2ec25d094885eb6c4aadd23c1b9f64002afbcde8dd8a352f722"
+    },
+    {
+      "path": "phase1/dist/assets/src/permission/index.mjs",
+      "size_bytes": 20920,
+      "sha256": "0e8ed022de35b6e7831d3d45c42b583aa4629899ceb790b63d655a6d84539562"
+    },
+    {
+      "path": "phase1/dist/assets/src/report/en.mjs",
+      "size_bytes": 20570,
+      "sha256": "55e4cddc9d5214b8613241745267a233b9533fee740944e7083a0d704581797b"
+    },
+    {
+      "path": "phase1/dist/assets/src/report/ja.mjs",
+      "size_bytes": 19530,
+      "sha256": "7d3b264cf9ab608bd004542d9ffb814169cbc1baf48c68bfc4f24ce62ba82fec"
+    },
+    {
+      "path": "phase1/dist/assets/src/ui/page.mjs",
+      "size_bytes": 3625,
+      "sha256": "b0ccff3252fa85864024e8444fc01ff0fd912e6d15fbe26923bda15173bce798"
+    },
+    {
+      "path": "phase1/dist/en/index.html",
+      "size_bytes": 3534,
+      "sha256": "926c1d416d59f1c6efd760c31b8298518d8741854a44834b9bed7144bf0334ee"
+    },
+    {
+      "path": "phase1/dist/index.html",
+      "size_bytes": 3602,
+      "sha256": "4151a70f6b9f20ec73538b5bdfa44e6eec4c642fbe40fcfdfd96bbb357b0c553"
+    },
+    {
+      "path": "phase1/package.json",
+      "size_bytes": 1036,
+      "sha256": "ad78bfe347f8376d5c5efdc69abed122e4e521f36ca5d2ae49fae88a30b369ad"
+    },
+    {
+      "path": "phase1/records/audit_evidence_archive_record.json",
+      "size_bytes": 1090,
+      "sha256": "fe3464c6d7cd0f9d0e5fbeb6bf131870f7c9b2ea89805fe48ae3b2401e8c62e0"
+    },
+    {
+      "path": "phase1/records/build_contamination_check.json",
+      "size_bytes": 996,
+      "sha256": "f566fdfe9c4fd5c8eea0cf433a14d61fb4a1a9a9c2e544771128420cab5e3e7b"
+    },
+    {
+      "path": "phase1/records/frozen_hashes.json",
+      "size_bytes": 4873,
+      "sha256": "0adbd40979350bc18c301226657f14959290f337757b3fc588bc7a9a84d68268"
+    },
+    {
+      "path": "phase1/records/glossary_evidence.md",
+      "size_bytes": 17387,
+      "sha256": "1c1018af2c8d3adad18f73cf2764c5b01ed00052754629f7d96225174b11fbaf"
+    },
+    {
+      "path": "phase1/records/p1_03_numbering.md",
+      "size_bytes": 6365,
+      "sha256": "4e1b0ee8f3fb79331cd7cae8e5b391178a06a33f146478a4ac1a0d3628267731"
+    },
+    {
+      "path": "phase1/records/p1_04_migration.md",
+      "size_bytes": 7401,
+      "sha256": "882521f857c8a73d64faf4ee124c6073da564d563b684b5ee8b2e863bf2c78f0"
+    },
+    {
+      "path": "phase1/records/phase1_audit_evidence_pre460fix_2026-12-11.zip",
+      "size_bytes": 367117,
+      "sha256": "a736e1886224602065c3bf3a614df98416009d9e996b2d3e13381d3860a6d57c"
+    },
+    {
+      "path": "phase1/records/r4604_browser/browser_results.json",
+      "size_bytes": 11536,
+      "sha256": "7dfe3a0e1679ca569171f02d752bfc2c3f01ccda11a3455e0c8da99cd167e10c"
+    },
+    {
+      "path": "phase1/records/r4604_browser/invalid_en.png",
+      "size_bytes": 94769,
+      "sha256": "a53cdf5b38ead35aa79768277f8c7e3511cfdf06237400e83dc83a125eed7c9d"
+    },
+    {
+      "path": "phase1/records/r4604_browser/invalid_ja.png",
+      "size_bytes": 110803,
+      "sha256": "adf6a36298f70ea321174d3edcbd38fd29f4fd67a68cde6c6ff48c4a60a22d96"
+    },
+    {
+      "path": "phase1/records/r4604_browser/network_invalid_en.json",
+      "size_bytes": 9210,
+      "sha256": "5e7822e7b59a4a142b8d50c9f1f24fb8c2f3d563ac79787d3e63898439b030a0"
+    },
+    {
+      "path": "phase1/records/r4604_browser/network_invalid_ja.json",
+      "size_bytes": 9204,
+      "sha256": "9dcf92f6b62986b300fa972fdac2e83dbe09f83cde9d6ace8306610ed02b9928"
+    },
+    {
+      "path": "phase1/records/r4604_browser/network_nojs_en.json",
+      "size_bytes": 3087,
+      "sha256": "bf72bdafeb5ddfb91138e7b2fd6ece6d4764042010991afd5eb164a31b4338bb"
+    },
+    {
+      "path": "phase1/records/r4604_browser/network_nojs_ja.json",
+      "size_bytes": 3075,
+      "sha256": "84117bef9d27bdc5a57a1215ef8d3a55174c0f5d74532807274aa3c544b24b57"
+    },
+    {
+      "path": "phase1/records/r4604_browser/network_normal_en.json",
+      "size_bytes": 9042,
+      "sha256": "e05e7799be3fd87bc97ae4cd0365863668af7beb040c7a37f5af7c035454f58b"
+    },
+    {
+      "path": "phase1/records/r4604_browser/network_normal_ja.json",
+      "size_bytes": 9036,
+      "sha256": "fcaee00b6fd8552ccac5a564ff6a13507db8e7f6b87903e6910bde0946f952ea"
+    },
+    {
+      "path": "phase1/records/r4604_browser/network_not_established_en.json",
+      "size_bytes": 9051,
+      "sha256": "40777ac8840fc8e8a52c476581d235278ae4e960fd3860fd3a00796b81fbd7e0"
+    },
+    {
+      "path": "phase1/records/r4604_browser/network_not_established_ja.json",
+      "size_bytes": 9045,
+      "sha256": "a0dbd333168128a9e088773da018707e22decc038c9412c547da360bae9d125a"
+    },
+    {
+      "path": "phase1/records/r4604_browser/nojs_after_submit_en.png",
+      "size_bytes": 94221,
+      "sha256": "c9223b8fc339fa32238140108d1caeada18f92fee670ef3fc35ff57fafca82e0"
+    },
+    {
+      "path": "phase1/records/r4604_browser/nojs_after_submit_ja.png",
+      "size_bytes": 114255,
+      "sha256": "9e3689d6ecdfe83fde7ffdcdf35dab1ecf87d49a1dcd7d38475906bed4824d13"
+    },
+    {
+      "path": "phase1/records/r4604_browser/nojs_source_en.html",
+      "size_bytes": 3535,
+      "sha256": "f1b74fd77f8a47af8a587fc71164dcd920b66e66ded39bbbd402168a00819328"
+    },
+    {
+      "path": "phase1/records/r4604_browser/nojs_source_ja.html",
+      "size_bytes": 3603,
+      "sha256": "eec653bec001b0e76b3ec3971ddac1cfec548c1c36eeb762b53d4272a0689790"
+    },
+    {
+      "path": "phase1/records/r4604_browser/normal_en.png",
+      "size_bytes": 1051669,
+      "sha256": "8dad1f88e75bed18db0124202a5b8341669d5f00a2edaa37cc4448291377a900"
+    },
+    {
+      "path": "phase1/records/r4604_browser/normal_ja.png",
+      "size_bytes": 1235609,
+      "sha256": "9ec3abd1a9ff17a7f5d7b5b8566aca59aeff8efe19eb2bc8fc79bf70780ca89b"
+    },
+    {
+      "path": "phase1/records/r4604_browser/not_established_en.png",
+      "size_bytes": 137680,
+      "sha256": "6a560980c9206c2255039d294979c326db6582bff6d8ce75065eac229ddcad0c"
+    },
+    {
+      "path": "phase1/records/r4604_browser/not_established_ja.png",
+      "size_bytes": 154996,
+      "sha256": "37119e8699c5ebcf1521e22dfb55804f1c004e9f410dd1803a68a564cb30baeb"
+    },
+    {
+      "path": "phase1/records/rule_implementation_map.md",
+      "size_bytes": 3589,
+      "sha256": "eb2a941452d15e5b3219a4a7eb60c9b09b483edc041ac12a92df798a75d541a0"
+    },
+    {
+      "path": "phase1/records/schema_versions.json",
+      "size_bytes": 668,
+      "sha256": "79ec371e9dc8e8e6a71cc1541287014fa8b703fb231d6052685ee73de4d5b943"
+    },
+    {
+      "path": "phase1/records/u16_check.md",
+      "size_bytes": 1895,
+      "sha256": "7344ec05d9e742de098df4338470f20af0424ae4344bfcce0568ae7e163f2587"
+    },
+    {
+      "path": "phase1/src/calc/index.mjs",
+      "size_bytes": 9093,
+      "sha256": "97261f73cf6a4eef35bfe9ab3a064555dd2a972f766eec43032d3c5f11754aa7"
+    },
+    {
+      "path": "phase1/src/contracts/birth_input.mjs",
+      "size_bytes": 5725,
+      "sha256": "13029f31656baa455a68488cd25afbbbe1a3ea3a4159034e31a0026f40b70686"
+    },
+    {
+      "path": "phase1/src/contracts/calculation_result.mjs",
+      "size_bytes": 6135,
+      "sha256": "16346166e13fc181a2d38b2c4c0a00d1ae8c6436185ac18d9452b6a28467b2a5"
+    },
+    {
+      "path": "phase1/src/contracts/common.mjs",
+      "size_bytes": 6441,
+      "sha256": "f4e7ccff4b1c3689bf460b3463d369cae40816746a0f78e7e18160e9ccc57d84"
+    },
+    {
+      "path": "phase1/src/contracts/index.mjs",
+      "size_bytes": 1749,
+      "sha256": "b9e9798b3798eead50c83f6d35d84a57155e37c53bd9683d948eb2e687ac4f37"
+    },
+    {
+      "path": "phase1/src/contracts/integration_result.mjs",
+      "size_bytes": 6837,
+      "sha256": "32f62562dcd9729fd889b88f34f4f89d4c6fc2329433c14eaf39ffc32f0addbc"
+    },
+    {
+      "path": "phase1/src/contracts/interpretation_evidence.mjs",
+      "size_bytes": 3388,
+      "sha256": "2746636267d48b1bd8d0764e82da60078a622ffb86fa56406dbdcd175e5e3368"
+    },
+    {
+      "path": "phase1/src/contracts/localized_report.mjs",
+      "size_bytes": 2664,
+      "sha256": "e56561c4c6ad015429e78d124df3b3005f99706e0f604b5b74a7f7f040a6a9e0"
+    },
+    {
+      "path": "phase1/src/contracts/narrative_plan.mjs",
+      "size_bytes": 4955,
+      "sha256": "e0fea349519ffef84d504b98a9efc531416d697ef106454a3e849b00d47c8357"
+    },
+    {
+      "path": "phase1/src/data_sources.mjs",
+      "size_bytes": 857,
+      "sha256": "4a11417808a2593fe44a0dc97ccdc329634cc8e38240fdd601b039464822d07f"
+    },
+    {
+      "path": "phase1/src/monpu/age_context.mjs",
+      "size_bytes": 2589,
+      "sha256": "a35e719166b18dfb7893899cad8c1928127e343f4fae00fdeeb0ceb51cdf84be"
+    },
+    {
+      "path": "phase1/src/monpu/basic.mjs",
+      "size_bytes": 19026,
+      "sha256": "b95a42f6966aecfbe71ecfd249c272664e8e0aa51ae152cb9dd0ee0276067379"
+    },
+    {
+      "path": "phase1/src/narrative/index.mjs",
+      "size_bytes": 9828,
+      "sha256": "69dde7c44a7b6fb994bda9407e936845c89f9d36f2a9e9bd7b560db545e0fa27"
+    },
+    {
+      "path": "phase1/src/permission/contamination.mjs",
+      "size_bytes": 4932,
+      "sha256": "83c0e58cf09bb2ec25d094885eb6c4aadd23c1b9f64002afbcde8dd8a352f722"
+    },
+    {
+      "path": "phase1/src/permission/index.mjs",
+      "size_bytes": 21244,
+      "sha256": "545e77ae426bdccbcf1abd181534b5d587e3574b0da193b76c00d68d84fd32d0"
+    },
+    {
+      "path": "phase1/src/report/en.mjs",
+      "size_bytes": 20797,
+      "sha256": "8acd2d25639259212f516f03a0d34b38bb375b950a663fb48c44d67f3be644e9"
+    },
+    {
+      "path": "phase1/src/report/ja.mjs",
+      "size_bytes": 19757,
+      "sha256": "bb110646b550f993616d8f56ea7bed15dfa6ffce03772fccff50d23b512912a4"
+    },
+    {
+      "path": "phase1/src/ui/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase1/src/ui/app.mjs",
+      "size_bytes": 11940,
+      "sha256": "64d801ff5c2bdc923370f38fd1cf2de98feab9417c0c5c11c38b5eb6ce6d88e4"
+    },
+    {
+      "path": "phase1/src/ui/page.mjs",
+      "size_bytes": 3625,
+      "sha256": "b0ccff3252fa85864024e8444fc01ff0fd912e6d15fbe26923bda15173bce798"
+    },
+    {
+      "path": "phase1/tests/bilingual.mjs",
+      "size_bytes": 8973,
+      "sha256": "8a7172d526a5ff38427e3c0acae2179fc70742c69b560f7c8c35210dc87d5029"
+    },
+    {
+      "path": "phase1/tests/fix460.mjs",
+      "size_bytes": 19652,
+      "sha256": "8bc7a8b3182f882f6130e0113e2a164c51e4609075842d21c22b436ac1306128"
+    },
+    {
+      "path": "phase1/tests/fixtures/.gitkeep",
+      "size_bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "phase1/tests/frozen_check.mjs",
+      "size_bytes": 2340,
+      "sha256": "35bfc8049917b9fa57edb285989d957d376800d5a3c172a23c471646069b4251"
+    },
+    {
+      "path": "phase1/tests/harness.mjs",
+      "size_bytes": 1144,
+      "sha256": "2558ddc3e3bfedfd7d8f914dc49f9ed58806b38661a657ff8a77e76be64ede82"
+    },
+    {
+      "path": "phase1/tests/regression.mjs",
+      "size_bytes": 8404,
+      "sha256": "dcc666e665072d02a8cc797475efa627487f671b4c975a652245b403745e1d6b"
+    },
+    {
+      "path": "phase1/tests/smoke.mjs",
+      "size_bytes": 10438,
+      "sha256": "f1cf7892433db928bc28ff1df49a389eaf92e637c7aca7eff3ae673204d5235a"
+    },
+    {
+      "path": "phase1/tests/stage2_calc.mjs",
+      "size_bytes": 4288,
+      "sha256": "ef2d723a8e565c2b9221b2b9c93f6c42eab8ea61a658c97ce54263cb54ce1e05"
+    },
+    {
+      "path": "phase1/tests/stage2_content.mjs",
+      "size_bytes": 4603,
+      "sha256": "a66f0ca3ac8c041232cfeb601209df9c0c51750b2483f095656b5a5fd2176a67"
+    },
+    {
+      "path": "phase1/tests/stage2_monpu.mjs",
+      "size_bytes": 10535,
+      "sha256": "02023139fa2ca2a96e395fc19ed673af8b28cd6679f0eb8ad903cc42303ba913"
+    },
+    {
+      "path": "phase1/tests/stage3_narrative.mjs",
+      "size_bytes": 5639,
+      "sha256": "7e9329cca16755727256fe74ee364d1ba2b6373fa204c1e252c73cdf94cae380"
+    },
+    {
+      "path": "phase1/tests/stage3_permission.mjs",
+      "size_bytes": 13551,
+      "sha256": "06cb3e632b920a9017814dcb5bd6e83009d9cdac00267a34f2c0142a62b58eaf"
+    },
+    {
+      "path": "phase1/tests/stage3_report_ja.mjs",
+      "size_bytes": 5108,
+      "sha256": "1a1f79d9cf0a9bda8bc0bf352ab7146a83bcf643b4264d8ca1a90fb1c6edd99a"
+    },
+    {
+      "path": "phase1/tests/stage4_en.mjs",
+      "size_bytes": 4735,
+      "sha256": "5cd08cc81bada2917f57822e061685ba9310ad15b8ced0aa51244e1f6ff6f2fe"
+    },
+    {
+      "path": "phase1/tests/stage4_ui.mjs",
+      "size_bytes": 5813,
+      "sha256": "0c8b775c416f6d52bc638492e70df40cea8f646886deef30c9adfe512e75f510"
+    }
+  ]
+}

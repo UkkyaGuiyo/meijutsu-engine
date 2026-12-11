@@ -1,0 +1,69 @@
+{
+  "package": "年月日紋譜 設計改訂 提出物 (EVP-456 R456-1〜R456-3 / EVP-457-R2 対応)",
+  "created": "2026-12-11",
+  "purpose": "正式設計書 v2 の設計改訂一式（改訂補遺・基本式の独立仕様書・第20命術の登録定義案・訂正記録・実施記録）の同一性を、サイズと SHA-256 で固定する提出物マニフェスト。",
+  "basis": [
+    "EVP/1-20261211-456 (456-R): R456-1〜R456-3",
+    "EVP/1-20261211-457-R2: 紋譜命術の独立登録",
+    "所有者決定 (2026-12-11): 選択機能の有効化は段階的 (Phase 1 は紋譜命術の登録のみ)"
+  ],
+  "files": [
+    {
+      "path": "notes/nenmon_formal_design_v2_addendum_v2.md",
+      "description": "A. 改訂補遺（設計書 v2 設計補遺 改訂版）",
+      "size_bytes": 36778,
+      "sha256": "810efec625982f1cc17c1da43312aaec67a00d6101293056ce8be670ce2106e6"
+    },
+    {
+      "path": "notes/nenmon_monpu_basic_spec_v1.md",
+      "description": "B. 紋譜命術・基本式 独立仕様書 v1",
+      "size_bytes": 36379,
+      "sha256": "3c190532389f871953227934df2e59addc61eda4b1f64fe4d3cd85c0f43e145b"
+    },
+    {
+      "path": "notes/nenmon_monpu_registration_v1.md",
+      "description": "C. 第20命術「紋譜命術（仮称）」登録定義案 v1",
+      "size_bytes": 9191,
+      "sha256": "edcb99d42ca4c83bbd8bf7e8f8a7dd7e17c3e7fef17ce2b00f9c7fa52bf0c1a0"
+    },
+    {
+      "path": "notes/nenmon_phase0_corrections_note_2026-12-11.md",
+      "description": "J. Phase 0 軽微な差異の訂正記録",
+      "size_bytes": 4553,
+      "sha256": "f22d452a4a92cf6623ff08ca5c649bf1e50d6232940b09a5e851ae2c25050af7"
+    },
+    {
+      "path": "notes/nenmon_design_revision_results_2026-12-11.md",
+      "description": "K. 設計改訂 実施記録",
+      "size_bytes": 12669,
+      "sha256": "5e753e31825674726e6f851b9b25783f1d25714e2d9963d9393e003c1dd7d2ce"
+    }
+  ],
+  "self_exclusion_note": "本マニフェスト自身は、自己参照を避けるため収録対象に含めない。",
+  "unchanged_existing_files": [
+    {
+      "path": "notes/nenmon_formal_design_v2.md",
+      "sha256": "623c80222cac882801b18c64288bd453bfaeed9ff43a94a03c39ec46c4ad4c94"
+    },
+    {
+      "path": "notes/nenmon_formal_design_v2_addendum.md",
+      "sha256": "d6b17ba0c2edc0924273165c7df53059a6e81a96cdc301442acca1d285af6b71"
+    },
+    {
+      "path": "notes/nenmon_phase0_inventory_2026-12-11_v2.md",
+      "sha256": "b0c370582cecbbb5b49558a717153c0438495dcb156f2a44aff6db44c32c61ef"
+    },
+    {
+      "path": "reading/content_data.json",
+      "sha256": "fc0e7b2c634ab85adf31206f795f3bdfd79b365dbb08117cccaf20a574574c9d"
+    },
+    {
+      "path": "site/index.html",
+      "sha256": "1288e48ec2f913d73c0e7f5393886eab45efe970e70dd21675e2925b69aab284"
+    },
+    {
+      "path": "notes/phase0-baseline/manifest.json",
+      "sha256": "9756b195ac2d9a143b0c3657889bb75cc1d48391a3b8d14fd4d9f69cd875b88a"
+    }
+  ]
+}

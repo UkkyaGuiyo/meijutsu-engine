@@ -1,0 +1,14 @@
+{
+  "case_id": "G4",
+  "birth": {
+    "year": 2015,
+    "month": 8,
+    "day": 10
+  },
+  "label": "未成年・章題切替の例",
+  "reference": {
+    "date": "2026-12-11",
+    "timezone": "Asia/Tokyo",
+    "now_supplied": "2026-12-11T12:00:00+09:00"
+  }
+}

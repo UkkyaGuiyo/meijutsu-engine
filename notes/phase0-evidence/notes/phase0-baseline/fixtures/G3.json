@@ -1,0 +1,14 @@
+{
+  "case_id": "G3",
+  "birth": {
+    "year": 2000,
+    "month": 2,
+    "day": 29
+  },
+  "label": "サイトのサンプルチップ、閏日生まれ",
+  "reference": {
+    "date": "2026-12-11",
+    "timezone": "Asia/Tokyo",
+    "now_supplied": "2026-12-11T12:00:00+09:00"
+  }
+}

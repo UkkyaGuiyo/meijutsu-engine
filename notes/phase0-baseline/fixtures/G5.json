@@ -1,0 +1,14 @@
+{
+  "case_id": "G5",
+  "birth": {
+    "year": 1950,
+    "month": 1,
+    "day": 4
+  },
+  "label": "マスター数・優勢なし・フォールバックの例",
+  "reference": {
+    "date": "2026-12-11",
+    "timezone": "Asia/Tokyo",
+    "now_supplied": "2026-12-11T12:00:00+09:00"
+  }
+}

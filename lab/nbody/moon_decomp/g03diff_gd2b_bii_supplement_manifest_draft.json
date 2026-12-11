@@ -1,0 +1,756 @@
+{
+  "approved_runner": {
+    "file": "g03diff_gd2b_bii_run.py",
+    "note": "reused by import (child units, fixed-input verification, environment and provenance checks, multiprecision helpers, process observation, the single-instance lock); not modified. The monitoring loop is the supplement-local variant of F482-3 (see _run_unit_supp); the approved _run_unit itself is not called, because it consumes the child's files on success",
+    "sha256": "dc15f06104b9036f1c745bbeb347fbf43a179c1d9b19aaeabd0da2a39f71b9fd"
+  },
+  "authorization": {
+    "note": "state at manifest finalization: EVP/1-20261211-481-R authorized the creation of the supplement runner, the supplement manifest design and isolated mock / regression tests only, and EVP/1-20261211-482-R authorized this limited correction; the supplementary integration itself is NOT_AUTHORIZED and requires a separate limited authorization, recorded in the separate authorization file and checked against this finalized manifest's SHA-256. The parent run's authorization (EVP/1-20261211-479-R) applies to the parent run only and is not reused.",
+    "parent_authorization_reused": false,
+    "status": "NOT_AUTHORIZED"
+  },
+  "environment": {
+    "deadline_clock": "CLOCK_MONOTONIC via time.monotonic (suspend time excluded by the clock's definition)",
+    "delta_poll_max_s": 60.0,
+    "libc_has_prctl": true,
+    "longdouble_eps_is_2^-63": true,
+    "longdouble_mantissa_bits": 64,
+    "machine": "x86_64",
+    "mpmath": {
+      "distribution_version": "0.0.0",
+      "module_file": "/usr/lib/python3/dist-packages/mpmath/__init__.py",
+      "module_version": "1.2.1",
+      "package_dir": "/usr/lib/python3/dist-packages/mpmath",
+      "package_tree_sha256": "46aab2c68f7b8912945d743fe58a4af0c0b744c14579ff5ebee6feb99a5316cf"
+    },
+    "numpy": "1.26.4",
+    "platform": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+    "poll_interval_s": 5.0,
+    "python": "3.12.3",
+    "scipy": "1.11.4",
+    "scipy_module": "/usr/lib/python3/dist-packages/scipy/__init__.py",
+    "scipy_source_sha256": {
+      "common.py": "b0591dec5b4865b22a250aafa96a200a117154b299a09139016b5658ba9ec18d",
+      "dop853_coefficients.py": "3ab62f5b41eee97eec3a1dfb154e7c80d9200bbeca56961c95ec2ffc04463001",
+      "rk.py": "7c3f6a18010dc7e17611e68a903d24faa0ab755484d172fbea60ac2b925515a0"
+    }
+  },
+  "environment_note": "the volatile fields (pid, monotonic probe, process liveness check) are excluded from this record and from the manifest's identity; agreement of the remaining fields with the parent run's record and with the execution environment is a run precondition, verified through the approved environment_matches (F482-2)",
+  "evidence_layout": {
+    "files": [
+      "manifest.json",
+      "authorization.json",
+      "results.json",
+      "run_state.json",
+      "evidence_manifest.json",
+      "comparison_with_original.json",
+      "report.md",
+      "units/"
+    ],
+    "root": "supplement/<supplement_run_id>/",
+    "units": "units/<unit_id>/ holds args.json, output.json (the unit payload, preserved verbatim), watch.json (the watchdog record), log.txt, and the child's own files child_args.json / child_output.json / child_log.txt, kept on success and on failure; nothing is deleted, so every aggregated value can be traced back to the raw unit output"
+  },
+  "execution_units": [
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, main setting) for B2-1e-06@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-06@I-S-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, digits setting) for B2-1e-06@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-06@I-S-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, setting setting) for B2-1e-06@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-06@I-S-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, main setting) for B2-1e-06@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-06@I-S-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, digits setting) for B2-1e-06@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-06@I-S-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, setting setting) for B2-1e-06@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-06@I-S-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, main setting) for B2-1e-09@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-09@I-S-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, digits setting) for B2-1e-09@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-09@I-S-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, setting setting) for B2-1e-09@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-09@I-S-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, main setting) for B2-1e-09@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-09@I-S-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, digits setting) for B2-1e-09@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-09@I-S-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, setting setting) for B2-1e-09@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-09@I-S-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, main setting) for B2-1e-12@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-12@I-S-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, digits setting) for B2-1e-12@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-12@I-S-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, setting setting) for B2-1e-12@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-12@I-S-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, main setting) for B2-1e-12@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-12@I-S-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, digits setting) for B2-1e-12@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-12@I-S-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-S",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 9,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, setting setting) for B2-1e-12@I-S; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-12@I-S-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, main setting) for B2-1e-06@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-06@I-M-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, digits setting) for B2-1e-06@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-06@I-M-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, setting setting) for B2-1e-06@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-06@I-M-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, main setting) for B2-1e-06@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-06@I-M-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, digits setting) for B2-1e-06@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-06@I-M-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, setting setting) for B2-1e-06@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-06@I-M-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, main setting) for B2-1e-09@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-09@I-M-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, digits setting) for B2-1e-09@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-09@I-M-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, setting setting) for B2-1e-09@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-09@I-M-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, main setting) for B2-1e-09@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-09@I-M-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, digits setting) for B2-1e-09@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-09@I-M-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, setting setting) for B2-1e-09@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-09@I-M-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, main setting) for B2-1e-12@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-12@I-M-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, digits setting) for B2-1e-12@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-12@I-M-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "ref3",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (ref3, setting setting) for B2-1e-12@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-ref3-B2-1e-12@I-M-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 80,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, main setting) for B2-1e-12@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-12@I-M-main"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -40
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, digits setting) for B2-1e-12@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-12@I-M-digits"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-M",
+        "cost_cap_s": 1800.0,
+        "dps": 120,
+        "tol_exp": -50
+      },
+      "cap_s": 1800.0,
+      "expected_samples": 41,
+      "group": "A",
+      "kind": "refvar",
+      "purpose": "F480-2 (i): re-acquire the multiprecision reference state samples (refvar, setting setting) for B2-1e-12@I-M; all samples preserved as multiprecision strings",
+      "unit_id": "A-refvar-B2-1e-12@I-M-setting"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-S"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 9,
+      "group": "B",
+      "kind": "two_arm",
+      "purpose": "F480-2 (ii): re-acquire the two-arm contrast state samples (base and delta preserved) for B2-1e-06@I-S",
+      "unit_id": "B-twoarm-B2-1e-06@I-S"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-S"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 9,
+      "group": "B",
+      "kind": "two_arm",
+      "purpose": "F480-2 (ii): re-acquire the two-arm contrast state samples (base and delta preserved) for B2-1e-09@I-S",
+      "unit_id": "B-twoarm-B2-1e-09@I-S"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-S"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 9,
+      "group": "B",
+      "kind": "two_arm",
+      "purpose": "F480-2 (ii): re-acquire the two-arm contrast state samples (base and delta preserved) for B2-1e-12@I-S",
+      "unit_id": "B-twoarm-B2-1e-12@I-S"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-06@I-M"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 41,
+      "group": "B",
+      "kind": "two_arm",
+      "purpose": "F480-2 (ii): re-acquire the two-arm contrast state samples (base and delta preserved) for B2-1e-06@I-M",
+      "unit_id": "B-twoarm-B2-1e-06@I-M"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-M"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 41,
+      "group": "B",
+      "kind": "two_arm",
+      "purpose": "F480-2 (ii): re-acquire the two-arm contrast state samples (base and delta preserved) for B2-1e-09@I-M",
+      "unit_id": "B-twoarm-B2-1e-09@I-M"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-12@I-M"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 41,
+      "group": "B",
+      "kind": "two_arm",
+      "purpose": "F480-2 (ii): re-acquire the two-arm contrast state samples (base and delta preserved) for B2-1e-12@I-M",
+      "unit_id": "B-twoarm-B2-1e-12@I-M"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-L",
+        "routes": [
+          1
+        ],
+        "setting": "M"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 201,
+      "group": "C",
+      "kind": "a1",
+      "purpose": "F480-2 (iii)/(iv): re-acquire the BIi-L A1 state samples and the full step statistics for setting M, route 1 (the _unit_a1 record is preserved entire)",
+      "unit_id": "C-a1-B2-1e-09@I-L-settingM-route1"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-L",
+        "routes": [
+          2
+        ],
+        "setting": "M"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 201,
+      "group": "C",
+      "kind": "a1",
+      "purpose": "F480-2 (iii)/(iv): re-acquire the BIi-L A1 state samples and the full step statistics for setting M, route 2 (the _unit_a1 record is preserved entire)",
+      "unit_id": "C-a1-B2-1e-09@I-L-settingM-route2"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-L",
+        "routes": [
+          1
+        ],
+        "setting": "H"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 201,
+      "group": "C",
+      "kind": "a1",
+      "purpose": "F480-2 (iii)/(iv): re-acquire the BIi-L A1 state samples and the full step statistics for setting H, route 1 (the _unit_a1 record is preserved entire)",
+      "unit_id": "C-a1-B2-1e-09@I-L-settingH-route1"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-L",
+        "setting": "M"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 201,
+      "group": "D",
+      "kind": "two_arm",
+      "purpose": "F480-2: re-acquire the BIi-L two-arm contrast state samples at setting M so the setting-change spread can be recomputed from preserved states",
+      "unit_id": "D-twoarm-B2-1e-09@I-L-settingM"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-L",
+        "setting": "H"
+      },
+      "cap_s": 3600.0,
+      "expected_samples": 201,
+      "group": "D",
+      "kind": "two_arm",
+      "purpose": "F480-2: re-acquire the BIi-L two-arm contrast state samples at setting H so the setting-change spread can be recomputed from preserved states",
+      "unit_id": "D-twoarm-B2-1e-09@I-L-settingH"
+    },
+    {
+      "args": {
+        "case_id": "B2-1e-09@I-M",
+        "mode": "link",
+        "routes": [
+          1
+        ],
+        "setting": "M"
+      },
+      "cap_s": 3600,
+      "expected_periods": 5,
+      "expected_samples": 41,
+      "group": "E",
+      "kind": "a1",
+      "purpose": "F480-1 missing linked-control comparison",
+      "unit_id": "E-linked-B2-1e-09@I-M"
+    }
+  ],
+  "fixed_inputs": {
+    "G03_DIFF_BII_FORMAL_SPEC_v6.md": "0281419ff02aa9bfc52048a076fb44e21f224338acea01f2a1d2f834b473d715",
+    "G03_DIFF_BII_FORMAL_SPEC_v6_ADDENDUM_EVP477.md": "52c9b04c195987f76b453030d080c4d46fb2b359a91f30cfb4290530a7c115b6",
+    "elis_verdict_438_formal_spec_v6_accept.md": "8f61770af641275554ad74e5ac943b47def680de75b1b1ea50078e99ebc7a043",
+    "g03diff_bii_audit.py": "20195e97650a00c44b204e7609a94852fbc88fdd4be68c890fc201424f301326",
+    "g03diff_bii_audit_manifest.json": "7364c0cc9e290746a20d0ea5377a85627734d706a05b9222a64c28e178621c9c",
+    "g03diff_bii_audit_results.json": "4f220a4a40580ea73b0a257880097bf29037d866c781524ec4418e0dd9a328b9",
+    "g03diff_gd2a_driver.py": "cd6056a288e996ca6ebda9099b1484248ea7fb92ae81b1b5ecc442069cf8a69a",
+    "g03diff_gd2b_cases.json": "52518838bae67e8bf1a764a02558d5086a9086cb8d401cffff7f541748b80af6",
+    "g03diff_gd2b_core.py": "f758252a6f4912ce95741cd731f780e093c7f25f005beeb4bea1a658e0a0a305",
+    "g03diff_gd2b_gate.py": "85dd274bc2115340a671e93cf1b9c2fcf4a0ec16a3626dafaa72a2e121a699f5",
+    "g03diff_gd2b_gate2.py": "a7615fd6f6b7d6dc5cfd6feb50dfeaa94f2b3def4f916ca8b37a4337d18f4131",
+    "g03diff_gd2b_gate2_manifest.json": "56e22c01b78c2751fd2e0151e9b11beb2f3ac95b04f998cc67f043d6d3c1e28b",
+    "g03diff_gd2b_gate2_results.json": "9c784fd45fd29701a8f5343b1c28357e57218f6831f88808e71a4431a12f0c6a",
+    "g03diff_gd2b_gate_manifest.json": "da6234d51eb55bd58cc294e80e0cfb3f9822aadcbc23ee8260ac2fb84962bb2c",
+    "g03diff_gd2b_gate_results.json": "03a6dd08b68d6f0c8eff002e22f9d3a7db212687b1ee37291065f9e59d6e764c",
+    "g03diff_gd2b_r2.py": "e85965324d809355c55d33cc9c73e83c7c39d4900fab93b9b966187539e01c5c",
+    "g03diff_gd2b_r3.py": "f8d5022212358b0b435ac0ce753849c442ada3a977fe4c27f4d2c020770d259f",
+    "g03diff_gd2b_r4.py": "3ba35cbdf2a8ef857f2442d8e1b8fc09d4d318bdaa83089e64fe07a50ad4b703",
+    "g03diff_gd2b_r5.py": "00a291b99028f1602b37cc4e61ca27068ba81be4b2e972f503aae34cf7ba258b",
+    "g03diff_gd2b_ref.py": "b268fa1bf323c6d61af0461570200d7508e95a765ebadc1c4f28de5880d4204a",
+    "g03diff_gd2b_run.py": "e5767afdee372a745c66e53b73eb222984a934e31dfd6baee7c48aa5c5ff0392",
+    "g03diff_gd2b_taylor.py": "ba3cc9a2f897fec9826b55550e6e164ff0a8443afed75d2aa3ca094dede70f73"
+  },
+  "kind": "G03-DIFF GD-2b B-ii limited supplement manifest",
+  "monitoring": {
+    "clock": "CLOCK_MONOTONIC via time.monotonic (the approved watchdog's deadline clock)",
+    "reference_limit_s": 1800.0,
+    "single_run_limit_s": 3600.0,
+    "stage_limit_s": 21600.0
+  },
+  "parent_manifest_sha256": "7b073c7a9bbdeadd36f9d132ea0e6721005c63c0b3829028aace07eb3e52b80b",
+  "parent_results_sha256": "111be69802941e2a6296fb5e3aab52e0168558dbe747f08623d786b7b0f61e10",
+  "parent_run_id": "7b073c7a9bbdeadd36f9d132ea0e6721005c63c0b3829028aace07eb3e52b80b",
+  "purpose": {
+    "F480-1": "the linked-control comparison for B2-1e-09@I-M, missing from the formal run because the frozen case table's linked_control_cases does not list it",
+    "F480-2": "the section 4.3 evidence the formal run did not preserve: S/M multiprecision reference state samples, the full per-method reference error indicators, BIi-L M1/H1 state samples, BIi-L step statistics, and the S/M and BIi-L two-arm state samples",
+    "form": "a separate evidence set under a new supplement_run_id; the parent run's results are neither re-run nor modified, and supplement values are never presented as parent-run values"
+  },
+  "specification": "G03_DIFF_BII_FORMAL_SPEC_v6 + G03_DIFF_BII_FORMAL_SPEC_v6_ADDENDUM_EVP477",
+  "supplement_run_id_rule": "the supplement_run_id is the SHA-256 of the finalized manifest FILE (the canonical bytes written by the finalize command to g03diff_gd2b_bii_supplement_manifest.json). The run command loads that file, derives the run_id from its bytes, and never rebuilds or modifies the manifest",
+  "supplement_runner": {
+    "file": "g03diff_gd2b_bii_supplement.py",
+    "sha256": "775fe5133dfec2c85656adde738f9c666807f537a117ec7faa56e6b90ba3b1b5"
+  }
+}

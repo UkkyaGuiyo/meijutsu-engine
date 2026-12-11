@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="icon" href="data:," />
+    <title>年月日紋譜 ― 生年月日から読む鑑定書</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;600;700;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #0a0906;
+        --bg-2: #100e09;
+        --panel: #14110a;
+        --panel-2: #1a1710;
+        --ink: #ece4cf;
+        --ink-2: #b6ab8d;
+        --ink-3: #857c62;
+        --gold: #c9a63f;
+        --gold-bright: #ecd27c;
+        --gold-dim: #6f5f2a;
+        --line: #37301c;
+        --line-soft: #282310;
+        --danger: #e08a76;
+        --danger-bg: #2b1712;
+        --radius: 10px;
+        --font-serif: "Shippori Mincho B1", "Hiragino Mincho ProN", "Yu Mincho", serif;
+        --font-sans: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        * { animation: none !important; transition: none !important; }
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--font-serif);
+        font-size: 16.5px;
+        line-height: 1.9;
+        -webkit-font-smoothing: antialiased;
+      }
+      button, select, input { font-family: inherit; font-size: 1rem; color: inherit; }
+      button, select, input:not([type="checkbox"], [type="radio"]) { min-height: 2.9rem; }
+      a { color: var(--gold-bright); }
+      .wrap { max-width: 780px; margin: 0 auto; padding: 0 22px; }
+      .en { font-family: var(--font-sans); letter-spacing: 0.32em; text-transform: uppercase; }
+
+      /* ---------- Hero ---------- */
+      .hero { text-align: center; padding: 64px 0 30px; }
+      .emblem { width: 148px; height: 148px; margin: 0 auto 26px; display: block; }
+      .hero .en { font-size: 0.72rem; color: var(--gold); margin: 0 0 14px; }
+      .hero h1 {
+        font-size: clamp(2.9rem, 11vw, 4.4rem); font-weight: 800;
+        letter-spacing: 0.14em; line-height: 1.2; margin: 0 0 18px; color: var(--ink);
+      }
+      .hero h1 .gold { color: var(--gold-bright); }
+      .hero-rule { display: flex; align-items: center; gap: 14px; max-width: 420px; margin: 0 auto 26px; }
+      .hero-rule::before, .hero-rule::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold-dim)); }
+      .hero-rule::after { background: linear-gradient(90deg, var(--gold-dim), transparent); }
+      .hero-rule span { color: var(--gold); font-size: 0.8rem; }
+      .hero-lead { max-width: 36em; margin: 0 auto 30px; color: var(--ink-2); font-size: 1.02rem; line-height: 2.1; }
+      .hero-lead strong { color: var(--gold-bright); font-weight: 700; }
+      .hero-facts { list-style: none; display: flex; flex-wrap: wrap; justify-content: center; gap: 10px 26px; margin: 0 0 36px; padding: 0; font-family: var(--font-sans); font-size: 0.82rem; color: var(--ink-2); }
+      .hero-facts b { color: var(--gold-bright); font-weight: 700; }
+      .btn-gold {
+        display: inline-block; background: transparent; color: var(--gold-bright);
+        border: 1px solid var(--gold); padding: 13px 42px; border-radius: 999px;
+        font-family: var(--font-serif); font-size: 1.05rem; font-weight: 700; letter-spacing: 0.18em;
+        text-decoration: none; cursor: pointer; min-height: 3.2rem;
+      }
+      .btn-gold:hover { background: rgba(201,166,63,0.12); }
+
+      /* ---------- Sections ---------- */
+      section { padding: 54px 0 6px; }
+      .sec-head { text-align: center; margin-bottom: 26px; }
+      .sec-head .en { font-size: 0.68rem; color: var(--gold); display: block; margin-bottom: 8px; }
+      .sec-head h2 { font-size: clamp(1.55rem, 5.5vw, 2rem); font-weight: 700; letter-spacing: 0.12em; margin: 0; }
+      .sec-sub { color: var(--ink-2); font-size: 0.94rem; line-height: 2; max-width: 40em; margin: 0 auto 26px; text-align: center; }
+      .gold-rule { border: none; height: 1px; background: var(--line); margin: 60px auto 0; max-width: 780px; }
+
+      /* ---------- Form ---------- */
+      .form-card {
+        background: var(--panel); border: 1px solid var(--line);
+        outline: 1px solid var(--line-soft); outline-offset: 5px;
+        border-radius: var(--radius); padding: 32px 30px 28px;
+      }
+      .form-grid { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 14px; }
+      .field label { display: block; font-family: var(--font-sans); font-size: 0.82rem; font-weight: 700; letter-spacing: 0.08em; color: var(--ink-2); margin-bottom: 8px; }
+      .field input, .field select {
+        width: 100%; padding: 10px 14px; background: var(--bg-2);
+        border: 1px solid var(--gold-dim); border-radius: 7px; color: var(--ink);
+        font-family: var(--font-sans);
+      }
+      .field input:focus, .field select:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
+      .form-actions { text-align: center; margin-top: 28px; }
+      .btn-submit {
+        background: var(--gold); color: #171204; border: none; cursor: pointer;
+        font-family: var(--font-serif); font-weight: 800; letter-spacing: 0.2em;
+        padding: 13px 52px; border-radius: 999px; min-height: 3.3rem; font-size: 1.08rem;
+      }
+      .btn-submit:hover { background: var(--gold-bright); }
+      .form-note { font-family: var(--font-sans); font-size: 0.8rem; color: var(--ink-3); margin: 16px 0 0; line-height: 1.8; }
+      .form-error { display: none; margin: 18px 0 0; padding: 11px 16px; border-radius: 7px; background: var(--danger-bg); color: var(--danger); font-family: var(--font-sans); font-size: 0.9rem; }
+      .form-error.show { display: block; }
+      .samples { margin-top: 24px; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: center; }
+      .samples span { font-family: var(--font-sans); font-size: 0.8rem; color: var(--ink-3); }
+      .chip {
+        border: 1px solid var(--line); background: var(--panel-2); color: var(--ink-2);
+        border-radius: 999px; padding: 6px 16px; cursor: pointer; font-family: var(--font-sans); font-size: 0.84rem; min-height: 2.4rem;
+      }
+      .chip:hover { border-color: var(--gold); color: var(--gold-bright); }
+
+      /* ---------- Reading (鑑定書) ---------- */
+      .result-empty {
+        border: 1px dashed var(--gold-dim); border-radius: var(--radius);
+        padding: 46px 24px; text-align: center; color: var(--ink-3); letter-spacing: 0.1em;
+      }
+      .doc {
+        background: var(--panel); border: 1px solid var(--gold-dim);
+        outline: 1px solid var(--line-soft); outline-offset: 6px;
+        border-radius: 4px; padding: clamp(28px, 6vw, 54px) clamp(22px, 6vw, 58px) 40px;
+      }
+      .doc-head { text-align: center; margin-bottom: 8px; }
+      .doc-head .en { font-size: 0.66rem; color: var(--gold); display: block; margin-bottom: 10px; }
+      .doc-date { font-size: clamp(1.5rem, 6vw, 2.05rem); font-weight: 800; letter-spacing: 0.08em; margin: 0; }
+      .doc-date .gold { color: var(--gold-bright); }
+      .doc-meta { font-family: var(--font-sans); font-size: 0.82rem; color: var(--ink-2); margin: 10px 0 0; }
+      .doc-elements { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin: 20px 0 4px; }
+      .doc-elements span {
+        border: 1px solid var(--gold-dim); border-radius: 999px; padding: 4px 16px;
+        font-size: 0.88rem; color: var(--ink);
+      }
+      .doc-elements span b { color: var(--gold-bright); font-weight: 700; }
+      .doc-head-rule { display: flex; align-items: center; gap: 12px; margin: 26px 0 6px; }
+      .doc-head-rule::before, .doc-head-rule::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+      .doc-head-rule i { font-style: normal; color: var(--gold); font-size: 0.75rem; }
+      .chapter { margin-top: 40px; }
+      .chapter:first-of-type { margin-top: 26px; }
+      .chapter-no { font-family: var(--font-sans); font-size: 0.68rem; letter-spacing: 0.3em; color: var(--gold); margin: 0 0 4px; text-transform: uppercase; }
+      .chapter h3 { font-size: 1.32rem; font-weight: 700; letter-spacing: 0.08em; margin: 0 0 16px; padding-bottom: 10px; border-bottom: 1px solid var(--line-soft); }
+      .chapter p { margin: 0 0 1.1em; color: var(--ink); line-height: 2.1; }
+      .chapter p:last-child { margin-bottom: 0; }
+      /* ---------- Ad slots（広告枠：コード未投入時は表示されず、レイアウトにも影響しない） ---------- */
+      .ad-slot { margin: 36px auto; max-width: 760px; text-align: center; }
+      .ad-slot:empty { display: none; }
+      .chapter.intro p:first-of-type::first-letter {
+        font-size: 2.5em; line-height: 1; float: left; padding: 6px 10px 0 0; color: var(--gold-bright); font-weight: 800;
+      }
+      .doc-total { text-align: right; font-family: var(--font-sans); font-size: 0.78rem; color: var(--ink-3); margin-top: 34px; }
+      .fade-in { animation: fadeIn 0.6s ease both; }
+      @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+      /* ---------- Evidence ---------- */
+      .evidence { margin-top: 44px; }
+      .evidence > h3 { text-align: center; font-size: 1.25rem; letter-spacing: 0.1em; margin: 0 0 6px; }
+      .evidence > p { text-align: center; color: var(--ink-2); font-size: 0.88rem; margin: 0 0 22px; }
+      .ev-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; margin-bottom: 14px; }
+      .ev-role { font-family: var(--font-sans); font-size: 0.74rem; font-weight: 700; letter-spacing: 0.2em; color: var(--gold); margin: 0 0 2px; }
+      .ev-name { font-size: 1.3rem; font-weight: 800; letter-spacing: 0.06em; margin: 0 0 4px; }
+      .ev-name .sub { font-size: 0.85rem; color: var(--ink-2); font-weight: 500; margin-left: 8px; }
+      .ev-headline { color: var(--gold-bright); font-weight: 700; margin: 0 0 10px; }
+      .ev-text { color: var(--ink-2); font-size: 0.94rem; line-height: 2; margin: 0; }
+      .calc-notes { margin-top: 20px; font-family: var(--font-sans); font-size: 0.82rem; color: var(--ink-2); }
+      .calc-notes summary { cursor: pointer; font-weight: 700; color: var(--ink); padding: 8px 0; letter-spacing: 0.06em; }
+      .calc-notes ul { margin: 6px 0 0; padding-left: 1.3em; line-height: 1.9; }
+      .calc-notes li { margin-bottom: 5px; }
+      .calc-notes b { color: var(--gold-bright); font-weight: 700; }
+      .attr-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 6px; }
+      .attr-chips span { font-family: var(--font-sans); font-size: 0.8rem; border: 1px solid var(--line); background: var(--panel-2); border-radius: 999px; padding: 3px 13px; color: var(--ink-2); }
+      .attr-chips span b { color: var(--gold-bright); }
+
+      /* ---------- About ---------- */
+      .about-grid { display: grid; gap: 14px; }
+      .about-card { background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 24px 26px; }
+      .about-card h3 { margin: 0 0 8px; font-size: 1.12rem; letter-spacing: 0.08em; }
+      .about-card h3 .en { font-size: 0.62rem; color: var(--gold); display: block; margin-bottom: 5px; }
+      .about-card p { margin: 0; color: var(--ink-2); font-size: 0.93rem; line-height: 2; }
+      .about-card p b { color: var(--ink); }
+      .about-card ul { margin: 8px 0 0; padding-left: 1.25em; color: var(--ink-2); font-size: 0.93rem; line-height: 2; }
+
+      footer { margin-top: 76px; border-top: 1px solid var(--line); padding: 30px 0 48px; text-align: center; color: var(--ink-3); font-family: var(--font-sans); font-size: 0.82rem; line-height: 1.9; }
+      footer .fname { font-family: var(--font-serif); font-size: 1.15rem; color: var(--gold-bright); letter-spacing: 0.22em; margin-bottom: 8px; }
+      footer p { margin: 0 auto 6px; max-width: 44em; }
+
+      @media (max-width: 640px) {
+        .form-grid { grid-template-columns: 1fr 1fr; }
+        .form-grid .field:first-child { grid-column: 1 / -1; }
+        .form-card { padding: 26px 20px 22px; }
+        .emblem { width: 118px; height: 118px; }
+        section { padding-top: 44px; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="wrap">
+        <svg class="emblem" viewBox="0 0 200 200" fill="none" stroke="#c9a63f" aria-hidden="true">
+          <circle cx="100" cy="100" r="96" stroke-width="1" opacity="0.55" />
+          <circle cx="100" cy="100" r="86" stroke-width="0.75" opacity="0.9" />
+          <circle cx="100" cy="100" r="58" stroke-width="0.75" opacity="0.9" />
+          <g stroke-width="0.6" opacity="0.65">
+            <line x1="100" y1="14" x2="100" y2="42" /><line x1="100" y1="158" x2="100" y2="186" />
+            <line x1="14" y1="100" x2="42" y2="100" /><line x1="158" y1="100" x2="186" y2="100" />
+            <line x1="39.2" y1="39.2" x2="59" y2="59" /><line x1="141" y1="141" x2="160.8" y2="160.8" />
+            <line x1="160.8" y1="39.2" x2="141" y2="59" /><line x1="59" y1="141" x2="39.2" y2="160.8" />
+            <line x1="100" y1="4" x2="100" y2="14" /><line x1="100" y1="186" x2="100" y2="196" />
+            <line x1="4" y1="100" x2="14" y2="100" /><line x1="186" y1="100" x2="196" y2="100" />
+          </g>
+          <rect x="71" y="71" width="58" height="58" transform="rotate(45 100 100)" stroke-width="0.75" opacity="0.8" />
+          <text x="100" y="118" text-anchor="middle" font-size="42" fill="#ecd27c" stroke="none" style="font-family: 'Shippori Mincho B1', serif; font-weight: 800;">紋</text>
+        </svg>
+        <p class="en">Nengappi Monpu</p>
+        <h1>年月日<span class="gold">紋譜</span></h1>
+        <div class="hero-rule"><span>◆</span></div>
+        <p class="hero-lead">
+          生年月日は、一つの紋を描きます。数秘術のライフパス、西洋占星術の太陽サイン、四柱推命の十二運――三つの計算結果を、意味の属性を通じて<strong>一人の人物として統合</strong>し、鑑定書の形で読み解きます。要素を並べるのではなく、矛盾する力は決められた規則で一つの意味へ畳む。同じ生年月日でも、年齢が変われば立っている場面が変わり、過去・現在・未来と悩みの章は年齢に合わせて組み替わります。
+        </p>
+        <ul class="hero-facts">
+          <li>主軸 <b>3</b>（ライフパス／太陽サイン／十二運）</li>
+          <li>意味属性 <b>16</b>（8つの対立軸）</li>
+          <li>鑑定書 <b>導入＋6章＋結び</b></li>
+          <li>年齢区分 <b>10</b>（年齢で場面が変わる）</li>
+        </ul>
+        <a class="btn-gold" href="#draw">鑑定書を作成する</a>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section id="draw">
+        <div class="sec-head"><span class="en">Your Birth Date</span><h2>生年月日を入れる</h2></div>
+        <p class="sec-sub">生年月日を入れると、その場で計算し、鑑定書を作成します。計算はこのページの中で完結し、入力がどこかへ送られることはありません。</p>
+        <form class="form-card" id="draw-form" novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="f-year">生年（西暦）</label>
+              <input id="f-year" type="number" inputmode="numeric" placeholder="例：1990" min="1900" max="2100" />
+            </div>
+            <div class="field">
+              <label for="f-month">月</label>
+              <select id="f-month"><option value="">選択してください</option></select>
+            </div>
+            <div class="field">
+              <label for="f-day">日</label>
+              <select id="f-day"><option value="">選択してください</option></select>
+            </div>
+          </div>
+          <p class="form-error" id="form-error" role="alert"></p>
+          <div class="form-actions">
+            <button type="submit" class="btn-submit">鑑定書を作成する</button>
+            <p class="form-note">太陽サインは出生日正午の太陽黄経で判定します。節入りの判定も同じく正午時点の黄経によるため、境界の前後では出生時刻により結果が変わり得ます。</p>
+          </div>
+          <div class="samples">
+            <span>例で試す：</span>
+            <button type="button" class="chip" data-sample="1990-03-24">1990年3月24日</button>
+            <button type="button" class="chip" data-sample="1975-06-15">1975年6月15日</button>
+            <button type="button" class="chip" data-sample="2000-02-29">2000年2月29日（閏日）</button>
+          </div>
+        </form>
+      </section>
+
+      <!-- AD SLOT 1: 入力フォームと鑑定書の間。広告コードは配備時にここへ差し込む -->
+      <div class="ad-slot" data-ad-slot="before-result"></div>
+
+      <section id="result-section">
+        <div class="sec-head"><span class="en">The Reading</span><h2>鑑定書</h2></div>
+        <div id="result">
+          <div class="result-empty">まだ鑑定書は作成されていません。<br />上の欄に生年月日を入れてください。</div>
+        </div>
+      </section>
+
+      <hr class="gold-rule" />
+
+      <!-- AD SLOT 2: 鑑定書と「この鑑定について」の間 -->
+      <div class="ad-slot" data-ad-slot="after-result"></div>
+
+      <section id="about">
+        <div class="sec-head"><span class="en">How It Works</span><h2>紋譜の仕組み</h2></div>
+        <p class="sec-sub">年月日紋譜は、既存の占術の解釈文を寄せ集めたものではありません。複数の命術の「計算結果」だけを材料に、意味の組み立て方そのものを設計した読みです。</p>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3><span class="en">Three Axes</span>三つの主軸</h3>
+            <p><b>ライフパス</b>（数秘術）は「何を求めるか」――目的と動機。<b>太陽サイン</b>（西洋占星術）は「どう働きかけるか」――外界への接し方。<b>十二運</b>（四柱推命）は「どう進めるか」――行動の進め方。この三軸だけを主軸とし、それぞれ独立に意味属性を出します。</p>
+          </div>
+          <div class="about-card">
+            <h3><span class="en">Attributes</span>意味属性と統合</h3>
+            <p>各要素は、8つの対立軸に属する16の属性（主導／協調、慎重／大胆、持続／瞬発など）のいずれかを持ちます。属性は優劣ではありません。集計では出現元と件数を保持し、<b>2件以上重なった属性を「強化」</b>として人物像の核に置きます。対立軸の両極が現れた場合は、段階分離（判断と実行で分ける）→ 条件転換（場面で切り替える）→ 優先順位（ライフパス＞太陽サイン＞十二運）→ 補償 の順で解決し、解けない部分は生成しません。両論併記で逃げることはしません。</p>
+          </div>
+          <div class="about-card">
+            <h3><span class="en">Time &amp; Concern</span>時間と悩みの扱い</h3>
+            <p>三軸は生来の固定情報です。年齢は特性そのものを変えません。年齢が決めるのは<b>「いま立っている人生の場面」</b>（10区分：基礎形成期〜長期継続期）であり、同じ特性でも年代によって現れる場面が変わります。過去は完了した区分、現在は現在の区分、未来は次の区分の場面に特性を重ねて描きます（区分が多い場合は圧縮規則で要約します）。運勢周期の計算は含みません。悩みの章は、現在の区分のテーマと属性の強さを照合して<b>テーマを一つだけ</b>提示し、次の章で同じ属性の対処を示します。未成年の場合は「悩み」と呼ばず「今の時期に大切なこと」として提示します。</p>
+          </div>
+          <div class="about-card">
+            <h3><span class="en">Engine</span>計算について</h3>
+            <ul>
+              <li>ライフパス：月・日・年を個別に還元してから合わせる方式。11と22はマスター数として還元しません（33は対象外）。</li>
+              <li>太陽サイン：出生日正午（日本時間）の太陽黄経を近似式で求め、30°区画で判定します。</li>
+              <li>十二運：日柱はユリウス通日から一意に算出。月支は節（太陽黄経315°から30°ごとの節）で判定し、日干×月支の対応表で十二運を決めます。</li>
+              <li>計算規則は計算エンジン meijutsu-engine の実装に沿い、文章の材料は属性と要素テキストだけに限定しています。</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p class="fname">年月日紋譜</p>
+        <p>この鑑定書は、紋譜の計算結果に基づく自己理解のための読み物です。医療・法律・投資などの専門的な判断の代わりにはなりません。</p>
+        <p>計算エンジン： <a href="https://github.com/UkkyaGuiyo/meijutsu-engine" target="_blank" rel="noopener">meijutsu-engine（GitHub）</a></p>
+      </div>
+    </footer>
+
+    <script>
+      "use strict";
+      /* ===== コンテンツデータ（正本: meijutsu-engine/reading/content_data.json をそのまま埋め込み） ===== */
+      var CONTENT = {"meta":{"title":"年月日紋譜 読みのコンテンツデータ","version":"1.0.0","design_source":"notes/elis_research_21_reading_content.md (E.L.I.S. 依頼 #21 / EVP/1-20261209-281)","notes":"要素テキストは属性割り当て表と意味が一致するよう執筆。element_texts のうち life_path.1, life_path.7, sun_sign.aries, sun_sign.virgo, twelve_stage.kenroku, twelve_stage.zetsu の6件は E.L.I.S. 完成文を原文のまま収録 (source: elis_original)。他は同文体での新規執筆 (source: original)。属性コードは内部処理用であり、サイトには原則表示しない。"},"element_texts":{"life_path":{"1":{"headline":"自分の手で道を切り開くことを求める人","text":"この人を動かすのは、自分の意思で何かを始め、自分の判断で結果を生み出したいという欲求だ。誰かが決めた道を歩くより、自分で選んだ道に責任を持つことに意味を見いだす。考えが固まると行動への移行が速く、周囲の反応を待たずに着手する。反面、自分で進められることまで他人に任せるのが苦手で、協力を求める前に一人で抱え込む。人生の課題は、主導権を手放さずに他者の力も活用することだ。","attributes":["LEAD","BOLD","BURST","CHANGE"],"source":"elis_original"},"2":{"headline":"人との調和の中で、安心できる関係を築く人","text":"この人が求めるのは、周囲との調和を保ちながら、誰もが安心して関われる関係を築くことだ。人の表情や場の空気をよく観察し、相手が何を必要としているかを考えてから言葉を選ぶ。自分の意見を押し通すより、異なる意見の間を取り持つ場面で力を発揮する。反面、対立を避けようとして自分の希望を後回しにし、気づかないうちに無理を重ねることがある。人生の課題は、穏やかな関わりを保ちながら、自分の気持ちも同じように大切にすることだ。","attributes":["COOP","OBSERVE","REFLECT","SOCIAL"],"source":"original"},"3":{"headline":"感じたことを言葉にして、周囲と分かち合う人","text":"この人を動かすのは、感じたことや思いついたことを言葉にして、周囲と分かち合いたいという欲求だ。会話の中で考えを広げることを好み、人と関わる場面で発想が活発になる。興味を持ったことには素早く反応し、その場の空気を明るく変える力を持つ。反面、関心が次々と移りやすく、始めたことを最後まで続ける前に新しい話題へ移ってしまう。人生の課題は、表現の勢いを保ちながら、届けたい相手と内容を絞り、形になるまで育てることだ。","attributes":["EXPRESS","SOCIAL","BURST","CHANGE"],"source":"original"},"4":{"headline":"確かな順序で積み上げ、続けられる基盤を作る人","text":"この人が求めるのは、物事を確かな順序で積み上げ、安心して続けられる基盤を作ることだ。取り組む前に手順と条件を確かめ、無理のない計画を立ててから動き出す。一度決めたことは途中で投げ出さず、同じ作業でも着実に続ける粘り強さを持つ。反面、計画から外れる変更を受け入れるのに時間がかかり、慎重さが判断の遅れにつながることがある。人生の課題は、安定した進め方を守りながら、変化が必要なときには計画そのものを見直すことだ。","attributes":["PLAN","CAUTIOUS","SUSTAIN","STABLE"],"source":"original"},"5":{"headline":"未知の経験を求めて、自分の世界を広げる人","text":"この人を動かすのは、まだ経験していない世界に触れ、自分の可能性を広げたいという欲求だ。変化のある環境に刺激を受け、状況に応じて素早く動き方を変える。決まった手順に縛られるより、実際に試しながら学ぶことで力を伸ばしていく。反面、同じ状態が長く続くと退屈を覚え、実りのある取り組みまで途中で手放してしまうことがある。人生の課題は、自由に動き続けるための軸を持ち、広げた経験を一つの力として結びつけることだ。","attributes":["CHANGE","BOLD","RESPOND","EXPLORE"],"source":"original"},"6":{"headline":"身近な人の安心を、実務的な支えで守る人","text":"この人が求めるのは、身近な人が安心して暮らせる状態を、実務的な支えによって保つことだ。相手に必要なことを具体的に考え、目立たない作業でも責任を持って根気よく続ける。約束を守り、生活や仕事の基盤を整える場面で信頼を集めやすい。反面、周囲の世話を自分の責任と捉えすぎて、自分の疲れや希望に気づくのが遅れることがある。人生の課題は、支える力を保ちながら、支えられることも受け入れ、負担の境界を自分で決めることだ。","attributes":["COOP","PRACTICAL","SUSTAIN","STABLE"],"source":"original"},"7":{"headline":"物事の奥にある答えを求める人","text":"この人の原動力は、表面に現れた情報だけで納得せず、その背後にある理由を突き止めたいという欲求だ。周囲が結論を急いでいても、自分が理解できるまで考えることをやめない。人の言葉をそのまま受け取るより、事実を集め、自分の頭で確かめることを重視する。そのため、答えを出すまでに時間がかかることもあるが、一度納得した知識や判断は簡単には揺らがない。人生の課題は、考えることを続けながら、得た答えを現実の行動へ移すことだ。","attributes":["EXPLORE","REFLECT","OBSERVE","CAUTIOUS"],"source":"elis_original"},"8":{"headline":"自分の判断で動かし、目に見える成果を生む人","text":"この人が求めるのは、自分の判断で資源や人を動かし、目に見える成果を生み出すことだ。目標を定めると、達成に必要な手段を現実的に組み立て、大胆な決断も避けない。責任の所在が明確な立場でこそ力を発揮し、結果をもって周囲からの信頼を得ていく。反面、成果への意識が強すぎると、過程にいる人の事情や、数字に表れない価値を軽く扱うことがある。人生の課題は、主導する力を保ちながら、権限と成果を周囲と分かち合うことだ。","attributes":["LEAD","PRACTICAL","PLAN","BOLD"],"source":"original"},"9":{"headline":"得た理解を広く役立てたいと願う人","text":"この人を動かすのは、自分の経験や理解を、周囲や社会の役に立つ形へ広げたいという欲求だ。多様な価値観に触れることをいとわず、物事を広い視点から捉え直そうとする。内面で考えを深める時間を持ち、人の立場や考え方の違いを受け止める度量がある。反面、関心の範囲が広がりすぎると、優先順位が定まらず、力を分散させてしまうことがある。人生の課題は、大切にしたい目的を絞り、その実現のために自分の力を集中させることだ。","attributes":["COOP","EXPLORE","REFLECT","CHANGE"],"source":"original"},"11":{"headline":"言葉になる前の気づきを捉え、形にして届ける人","text":"この人を動かすのは、言葉になる前の気づきや直感を捉え、それを表現して周囲に届けたいという欲求だ。場の空気や人の感情の変化に敏感で、表面の言葉の奥にあるものを感じ取る。内面で受け取ったものを、言葉や創作などの形に変えることで力を発揮する。反面、周囲の刺激を受けすぎると心身が疲れやすく、感じたことをうまく言葉にできないもどかしさも抱える。人生の課題は、鋭い感覚を守るために休息と距離を取り、気づきを具体的な行動へ移すことだ。","attributes":["EXPLORE","EXPRESS","REFLECT","SOCIAL"],"source":"original"},"22":{"headline":"大きな構想を、現実の仕組みとして築き上げる人","text":"この人が求めるのは、大きな構想を現実の仕組みとして築き上げ、長く使われる形に残すことだ。理想を語るだけで終わらせず、必要な手順と資源を計画し、地道な作業を積み重ねる。全体を見渡して人を配置し、責任を持って先頭に立つ力がある。反面、構想の規模が大きい分、抱える負担も大きくなり、完璧を求めて自分にも周囲にも厳しくなることがある。人生の課題は、計画を段階に分けて任せる部分を作り、大きな仕事を一人で背負わないことだ。","attributes":["PLAN","PRACTICAL","SUSTAIN","LEAD"],"source":"original"}},"sun_sign":{"aries":{"headline":"機会を見つけたら、自分から動く人","text":"この人は、周囲の状況が完全に整うのを待たず、目の前に現れた機会へ自分から働きかける。初めての場所でも、まず何ができるかを考え、動きながら必要な情報を集めていく。人との関係でも、遠回しな探り合いより率直な意思表示を好む。判断から行動までの距離が短いため、周囲には決断の速い人物として映る。反面、始めることに意識が向きすぎると、後始末や継続の段取りが後回しになる。外界との関わりでは、勢いを成果へ結びつけることが重要になる。","attributes":["LEAD","BOLD","BURST"],"source":"elis_original"},"taurus":{"headline":"自分の感覚で確かめたものを土台に、着実に関わる人","text":"この人は、急な変化より、自分の感覚で確かめた確かなものを土台に関わっていく。心地よさや実用性を大切にし、約束したことは自分のペースで最後まで続ける。人との関係でも、言葉の華やかさより、態度の一貫性や誠実さを見て信頼を判断する。一度決めたことを変えるには時間がかかるが、その分、関わった相手や物事を大切に扱う。反面、慣れた状態を守ろうとして、必要な変化まで先延ばしにすることがある。外界との関わりでは、確かさの中に小さな更新を取り入れることが重要になる。","attributes":["STABLE","SUSTAIN","CAUTIOUS"],"source":"original"},"gemini":{"headline":"新しい情報に触れて、世界との関わりを広げる人","text":"この人は、未知の情報や新しい話題に触れることで、外の世界との関わりを広げていく。状況の変化に素早く反応し、その場に合った言葉や動きを選ぶことができる。人との関係では、会話のやり取りそのものを楽しみ、異なる立場の人の間を軽やかに行き来する。興味の対象が広いため、多くの分野の入口を知っている。反面、関心が移りやすく、一つの話題を深める前に次の刺激へ向かうことがある。外界との関わりでは、広げた関心の中から深める対象を選ぶことが重要になる。","attributes":["EXPLORE","RESPOND","EXPRESS"],"source":"original"},"cancer":{"headline":"身近な人と安心できる関係を守る人","text":"この人は、身近な人や慣れた環境を守ることを大切にし、安心できる関係の中で力を発揮する。相手の感情の変化に気づきやすく、言葉にされない不安や疲れにも目が向く。人との関係では、広く浅く付き合うより、信頼できる相手と深く長く関わることを好む。過去の経験や思い出を大切にし、それを判断の材料にする。反面、身近なものを守ろうとする意識が強まると、外からの変化を受け入れにくくなることがある。外界との関わりでは、安心の範囲を少しずつ広げていくことが重要になる。","attributes":["COOP","REFLECT","STABLE"],"source":"original"},"leo":{"headline":"自分を表に出し、場を引っ張る人","text":"この人は、自分の存在や考えを表に出し、周囲に認められることで力を得ていく。人前に立つ場面でも物おじせず、場を引っ張る役割を引き受ける。大切な相手には惜しみなく力を貸し、堂々とした態度で周囲を励ます。人との関係では、率直で明るい関わりを好み、駆け引きを嫌う。反面、評価への意識が強まると、批判を受け入れにくくなり、自分のやり方を譲れなくなることがある。外界との関わりでは、認められたい気持ちを、周囲と分かち合える成果へ向けることが重要になる。","attributes":["LEAD","EXPRESS","BOLD"],"source":"original"},"virgo":{"headline":"細部を確かめてから、確かな形にする人","text":"この人は、目の前の出来事をそのまま受け入れず、細かな違いや不足を見つけ出す。何かを進めるときには、手順や条件を確認し、問題が起きる可能性を先に探す。人との関係でも、口約束より実際の行動を重視し、信頼は日々の積み重ねによって判断する。大きな変化を急ぐより、目の前にある問題を一つずつ解決することに力を発揮する。反面、細部の確認に時間を使いすぎると、全体を前へ進める機会を逃す。外界との関わりでは、正確さを実際の成果へ変えることが重要になる。","attributes":["OBSERVE","PLAN","CAUTIOUS"],"source":"elis_original"},"libra":{"headline":"周囲のバランスを取り、納得できる形を探す人","text":"この人は、周囲とのバランスを取りながら、誰もが納得できる形を探して関わっていく。場の空気や立場の違いをよく見て、対立が起きる前に調整しようとする。人との関係では、礼儀と公平さを大切にし、相手の意見を聞いたうえで自分の考えを整える。段取りを考えて物事を進めるため、急な衝突を避ける工夫ができる。反面、公平さを求めるあまり決断が遅れ、自分の本音を後回しにすることがある。外界との関わりでは、自分なりの判断基準を持って選ぶことが重要になる。","attributes":["COOP","SOCIAL","PLAN"],"source":"original"},"scorpio":{"headline":"物事の本質に深く関わろうとする人","text":"この人は、表面的な関わりでは満足せず、物事や人の本質に深く関わろうとする。観察を続け、言葉の奥にある意図や、表に出ない事情まで捉えようとする。人との関係では、信頼した相手には強い責任感を持ち、長く関わり続ける。一方、信頼するまでの過程は慎重で、内面を簡単には見せない。反面、深く関わる分だけ期待も大きくなり、相手との行き違いを強く受け止めることがある。外界との関わりでは、感じたことを少しずつ言葉にして共有することが重要になる。","attributes":["REFLECT","EXPLORE","SUSTAIN"],"source":"original"},"sagittarius":{"headline":"未知の世界へ視野を広げていく人","text":"この人は、未知の場所や考え方に向かって視野を広げることで、外の世界と関わっていく。学ぶことや移動することに前向きで、細かな手順より大きな目的を先に捉える。人との関係では、率直で開かれた態度を取り、異なる文化や価値観の相手とも関わりを持とうとする。楽観的な見通しが、周囲の背中を押すこともある。反面、広げることに意識が向くと、目の前の細部や約束の確認が疎かになることがある。外界との関わりでは、広げた視野を確かな行動と結びつけることが重要になる。","attributes":["EXPLORE","CHANGE","BOLD"],"source":"original"},"capricorn":{"headline":"目標へ向けて着実に積み上げる人","text":"この人は、目標に向かって着実に積み上げることを、外の世界との関わり方の軸にしている。感情より実績や手順を重視し、責任ある役割を引き受けると最後までやり遂げようとする。人との関係では、言葉より行動で信頼を示し、約束の履行を何より大切にする。長期的な視点で物事を計画し、目先の流行に流されにくい。反面、責任感が強すぎると、助けを求めることを弱さと考え、一人で抱え込むことがある。外界との関わりでは、休むことや頼ることも計画のうちに入れることが重要になる。","attributes":["PLAN","PRACTICAL","SUSTAIN"],"source":"original"},"aquarius":{"headline":"既存のやり方にとらわれず、新しい形を持ち込む人","text":"この人は、既存のやり方にとらわれず、新しい仕組みや考え方を外の世界へ持ち込もうとする。物事を独自の視点で捉え直し、公平で合理的な形を探す。人との関係では、肩書きや慣習より考え方への共感を重視し、立場の異なる人とも対等に関わる。自分の判断軸がはっきりしているため、周囲と違う意見を持つことも避けない。反面、理想や考えが先に立つと、相手の感情への配慮が後回しになることがある。外界との関わりでは、新しい考えを人の暮らしに届く形に変えることが重要になる。","attributes":["CHANGE","EXPLORE","LEAD"],"source":"original"},"pisces":{"headline":"相手の気持ちを感じ取り、柔らかく寄り添う人","text":"この人は、相手の感情や場の雰囲気を感じ取り、柔らかく寄り添う形で外の世界と関わる。言葉にされない気持ちに気づきやすく、困っている人を放っておけない。人との関係では、競争や対立より、互いに安心できる空気を大切にする。想像力が豊かで、現実の出来事を物語や象徴として捉える力がある。反面、相手に合わせすぎると自分の境界が曖昧になり、疲れを抱えたまま気づかないことがある。外界との関わりでは、感じたことを事実と分けて確かめる習慣が重要になる。","attributes":["OBSERVE","COOP","REFLECT"],"source":"original"}},"twelve_stage":{"chosei":{"name_ja":"長生","headline":"学ぶことを力に変えながら、育っていく人","text":"この人は、新しい分野に取り組むとき、学ぶこと自体を力に変えながら進んでいく。経験のある人の知恵を素直に取り入れ、基礎を身につける過程を大切にする。急いで結果を出すより、成長に必要な時間を確保し、続ける中で少しずつ自分のやり方を育てていく。周囲の支えを受けやすい立場にあるが、その分、助けのある環境に慣れやすい。行動の鍵は、教えてもらったことを自分の実践に移し、支えがなくても進める力を少しずつ増やすことだ。","attributes":["EXPLORE","SUSTAIN","CHANGE"],"source":"original"},"mokuyoku":{"name_ja":"沐浴","headline":"環境に応じて表し方を変え、試しながら進む人","text":"この人は、環境の変化に敏感に反応し、その場に応じて自分の表し方を変えながら進んでいく。新しい人間関係や場所にも馴染みが早く、感じたことを率直に表現する。物事の始まりの時期には試行錯誤が多く、関わる相手や環境によって調子が左右されやすい。経験を通して何が自分に合うかを学んでいく過程そのものが、この人の成長の形である。一方、周囲の影響を受けやすいため、関わる環境の選び方で成果が変わる。行動の鍵は、流されやすい時期ほど、戻るべき基準と場所を決めておくことだ。","attributes":["RESPOND","CHANGE","EXPRESS"],"source":"original"},"kantai":{"name_ja":"冠帯","headline":"自分を整えて表に出し、認められる場を目指す人","text":"この人は、自分を整えて表に出すことに力を注ぎ、社会的な場面で認められることを目指して進んでいく。身なりや言葉遣い、立ち居振る舞いに意識が向き、人前で役割を果たす経験が自信につながる。周囲との関わりの中で自分の位置を確立しようとし、評価される場に立つことで力が伸びる。一方、見られ方への意識が強まると、実力以上の自分を見せようとして無理をすることがある。行動の鍵は、外側の整えと内側の実力を同じ速度で育てることだ。","attributes":["EXPRESS","LEAD","SOCIAL"],"source":"original"},"kenroku":{"name_ja":"建禄","headline":"自分の力を積み上げて、着実に前へ進む人","text":"この人は、一度に大きな結果を得ようとするより、自分が扱える範囲を確実に広げていく。物事を進めるときには、まず必要な作業を把握し、繰り返し実行できる方法を作る。経験から得た知識を次の仕事に活用し、時間をかけて自分の力に変えていく。周囲からは、任せたことを着実に進める人物として信頼されやすい。一方、既に身につけた方法に固執すると、新しいやり方を取り入れる機会を逃す。行動の鍵は、積み上げたものを守るだけでなく、必要に応じて更新することだ。","attributes":["SUSTAIN","PRACTICAL","STABLE"],"source":"elis_original"},"teio":{"name_ja":"帝旺","headline":"先頭に立ち、自分の力で物事を動かす人","text":"この人は、自分の力が最も発揮できる場面で、先頭に立って物事を動かしていく。判断に迷いが少なく、決めたことを実行する勢いがあり、周囲を引っ張る存在として頼られる。困難な局面でも主導権を手放さず、自分の責任で結果を引き受けようとする。一方、力の強さゆえに、周囲の意見やペースに合わせることが後回しになり、衝突を招くことがある。行動の鍵は、推進力の強さを自覚し、決める前に一度、関係者の声を聞く手順を挟むことだ。","attributes":["LEAD","BOLD","BURST"],"source":"original"},"sui":{"name_ja":"衰","headline":"経験をもとに見極め、無理のない進め方を選ぶ人","text":"この人は、勢いで押し切るより、経験に基づく判断で無理のない進め方を選んでいく。物事の流れが変わる兆しを早く察し、力を温存すべき場面と使うべき場面を見分ける。これまで得た知識や人脈を活かし、大きな失敗を避ける進め方が得意である。周囲からは、落ち着いた助言者として頼られることが多い。一方、守りの意識が強まると、新しい挑戦の機会まで遠ざけてしまうことがある。行動の鍵は、慎重な判断に期限を設け、見極めた後は迷わず動くことだ。","attributes":["CAUTIOUS","OBSERVE","PLAN"],"source":"original"},"byo":{"name_ja":"病","headline":"小さな違和感に気づき、立ち止まって確かめる人","text":"この人は、物事の不調和や、人の心身の小さな変化に気づきやすい進み方をする。違和感を見過ごさず、立ち止まって確かめることで、問題が大きくなる前に気づくことができる。静かな環境で考えを整理する時間を大切にし、他人の痛みや弱さに寄り添う想像力を持つ。一方、気づきの鋭さが不安の拡大につながり、確かめる前に心配を重ねてしまうことがある。行動の鍵は、感じた違和感を事実の確認に戻し、休むべきときは休む判断を自分に許すことだ。","attributes":["REFLECT","OBSERVE","CAUTIOUS"],"source":"original"},"shi":{"name_ja":"死","headline":"物事を最後まで締めくくり、区切りをつける人","text":"この人は、一つの物事を最後までやり遂げ、区切りをつけることに力を発揮する進み方をする。終わらせるべきものを見極め、静かに整理して次へ渡す役割を担うことが多い。感情に流されず、全体の流れを見て計画的に物事を締めくくる。蓄えた経験を記録や形に残すことにも向いている。一方、区切りの意識が強まると、まだ育つ途中のものまで終わったものとして扱ってしまうことがある。行動の鍵は、終わらせる判断の前に、続けられる可能性を一度だけ確かめることだ。","attributes":["PLAN","REFLECT","STABLE"],"source":"original"},"bo":{"name_ja":"墓","headline":"得たものを内側に蓄え、必要なときに使う人","text":"この人は、得た知識や資源を内側に蓄え、必要なときに取り出して使う進み方をする。表立って動くより、静かな環境で集中して取り組むときに力が安定する。物事を長く保持し、経験を積み重ねて深めていく粘り強さがある。周囲からは、多くを語らなくても信頼できる存在として見られやすい。一方、蓄える力が強い分、考えや気持ちを内に抱えたまま、周囲と共有する機会を逃すことがある。行動の鍵は、蓄えたものを定期的に外へ出し、使ってこそ価値が増えることを実感することだ。","attributes":["SUSTAIN","REFLECT","PRACTICAL"],"source":"original"},"zetsu":{"name_ja":"絶","headline":"古い流れを断ち切り、新しい動きへ移る人","text":"この人は、これまで続けてきた方法が役割を終えたと判断すると、過去への執着を切り離して次の段階へ進む。慣れ親しんだ環境に留まることより、今の状況に必要な変化を起こすことを重視する。行動の切り替えが速く、停滞した状況に新しい展開をもたらす力を持つ。ただし、切り替えを急ぐあまり、まだ利用できる経験や人間関係まで手放すことがある。重要なのは、何を終わらせるべきかを見極めることだ。過去を否定するためではなく、次へ進むために区切りをつける。","attributes":["CHANGE","RESPOND","BURST"],"source":"elis_original"},"tai":{"name_ja":"胎","headline":"まだ形のない可能性に気づき、育てていく人","text":"この人は、まだ形になっていない新しい可能性に気づき、それを育てる過程から進んでいく。未知の分野への好奇心が強く、情報や兆しを集めながら、自分の中で次の方向を形作っていく。表に出る前の準備の時期を大切にし、焦らず可能性を見極めようとする。一方、可能性の段階では周囲に理解されにくく、影響を受けて方向が揺れることもある。行動の鍵は、育てているものを急いで公表せず、確かな形になるまで守る環境と手順を用意することだ。","attributes":["EXPLORE","OBSERVE","CHANGE"],"source":"original"},"yo":{"name_ja":"養","headline":"支え合いの中で力を育て、安定して進む人","text":"この人は、人との支え合いの中で力を育て、安定した進み方を作っていく。面倒見のよい環境や人のもとで学ぶことが多く、受けた支えを次の行動の土台にできる。自分が支えられる経験を通して、他人を支える方法も身につけていく。無理のないペースを保ち、関わる人との信頼を時間をかけて深める。一方、支えのある環境に依存しすぎると、自分一人で決める場面を避けるようになることがある。行動の鍵は、支えへの感謝を保ちながら、任せられる範囲を少しずつ広げていくことだ。","attributes":["COOP","SUSTAIN","STABLE"],"source":"original"}}},"attributes":{"LEAD":{"name_ja":"主導","axis":"主体性","axis_code":"agency","pole":"A","opposite":"COOP","strength":"自分で決めて動く場面で力を発揮し、方針が曖昧な状況でも方向を示して周囲を前へ進める。","concern":"主導することへの意識が強まると、周囲の意見を聞く前に決めてしまい、協力者との間に距離が生まれやすくなる。","remedy":"決断の前に一度だけ関係者の声を聞く手順を挟むと、主導の速さを保ちながら合意も得られる。"},"COOP":{"name_ja":"協調","axis":"主体性","axis_code":"agency","pole":"B","opposite":"LEAD","strength":"異なる立場の人の間を取り持ち、それぞれが納得できる形を探すことに力を発揮する。","concern":"調和を保とうとする意識が強まると、自分の希望を後回しにして無理を重ねやすくなる。","remedy":"譲れることと譲れないことを先に決めておくと、穏やかな関わりと自分の希望を両立できる。"},"EXPLORE":{"name_ja":"探究","axis":"思考方向","axis_code":"thinking","pole":"A","opposite":"PRACTICAL","strength":"物事の仕組みや理由を深く掘り下げ、表面の情報だけでは見えない答えにたどり着く。","concern":"理解への意識が強まると、答えを出すまでの時間が長くなり、行動の機会を逃しやすくなる。","remedy":"調べる範囲と期限を先に決めると、深い理解を保ちながら行動へ移る区切りが作れる。"},"PRACTICAL":{"name_ja":"実務","axis":"思考方向","axis_code":"thinking","pole":"B","opposite":"EXPLORE","strength":"理想を具体的な手順に落とし込み、日常の中で実際に役立つ形に仕上げることに力を発揮する。","concern":"実用性への意識が強まると、目先の効率を優先し、長期的な可能性や試す余地を切り捨てやすくなる。","remedy":"効果がすぐに出ない取り組みにも小さな枠を確保すると、実務の確かさと将来への投資を両立できる。"},"EXPRESS":{"name_ja":"表現","axis":"情報表現","axis_code":"expression","pole":"A","opposite":"OBSERVE","strength":"感じたことや考えたことを言葉や形にして届け、周囲の理解や共感を引き出す。","concern":"表に出す意識が強まると、反応を求めるあまり、内容を吟味する前に発信してしまいやすくなる。","remedy":"届けたい相手と要点を一つに絞ってから表すと、表現の勢いが伝わる力に変わる。"},"OBSERVE":{"name_ja":"観察","axis":"情報表現","axis_code":"expression","pole":"B","opposite":"EXPRESS","strength":"人や物事の細かな変化を見逃さず、言葉にされない部分まで含めて状況を捉える。","concern":"観察への意識が強まると、確かめることに時間を使いすぎて、自分の意見を出す場面が遅れやすくなる。","remedy":"観察で得た材料に判断の期限を添えると、正確さを保ちながら発言や行動へ移れる。"},"CAUTIOUS":{"name_ja":"慎重","axis":"リスク姿勢","axis_code":"risk","pole":"A","opposite":"BOLD","strength":"先に起こりうる問題を探し、条件を確かめてから進めるため、大きな失敗を避けられる。","concern":"慎重さが強まると、確認が終わらないまま機会を逃し、不安だけが積み上がりやすくなる。","remedy":"確認すべき項目を数えられる形に絞り、満たしたら動くと決めると、慎重さが前進の力になる。"},"BOLD":{"name_ja":"大胆","axis":"リスク姿勢","axis_code":"risk","pole":"B","opposite":"CAUTIOUS","strength":"結果が読めない場面でも決断を避けず、機会を逃さない速さで踏み出すことができる。","concern":"大胆さが強まると、準備や確認が追いつく前に動き出し、後始末の負担が大きくなりやすくなる。","remedy":"踏み出す前に引き返す条件だけを決めておくと、大胆な行動を安全な挑戦に変えられる。"},"SUSTAIN":{"name_ja":"持続","axis":"行動速度","axis_code":"tempo","pole":"A","opposite":"BURST","strength":"一度決めた取り組みを一定のペースで続け、時間を味方にして成果を積み上げる。","concern":"持続への意識が強まると、やり方の見直しが遅れ、合わなくなった方法を続けてしまいやすくなる。","remedy":"続けること自体は守りながら、定期的に方法だけを見直す日を決めると、粘り強さと柔軟さを両立できる。"},"BURST":{"name_ja":"瞬発","axis":"行動速度","axis_code":"tempo","pole":"B","opposite":"SUSTAIN","strength":"好機や危機の場面で素早く反応し、短時間に力を集中して状況を動かすことができる。","concern":"瞬発への意識が強まると、勢いで始めたことの継続や後始末が後回しになりやすくなる。","remedy":"動き出した直後に、次の手順と担当をその場で決めると、瞬発の成果が継続へつながる。"},"PLAN":{"name_ja":"計画","axis":"行動設計","axis_code":"design","pole":"A","opposite":"RESPOND","strength":"全体の流れを先に描き、手順と条件を整えてから進めるため、無駄や行き詰まりが少ない。","concern":"計画への意識が強まると、計画から外れた出来事を受け入れるのに時間がかかりやすくなる。","remedy":"計画の中に変更の余地をあらかじめ組み込むと、秩序を保ちながら変化にも対応できる。"},"RESPOND":{"name_ja":"即応","axis":"行動設計","axis_code":"design","pole":"B","opposite":"PLAN","strength":"状況の変化に合わせて動き方を変え、決まった手順がない場面でもその場の判断で対応できる。","concern":"即応への意識が強まると、目先の対応に追われて長期的な積み上げが薄くなりやすくなる。","remedy":"対応のたびに学んだことを短く記録しておくと、即応の経験が次の判断の材料として蓄積する。"},"REFLECT":{"name_ja":"内省","axis":"意識方向","axis_code":"awareness","pole":"A","opposite":"SOCIAL","strength":"経験を内側で振り返り、自分の考えや感情を整理してから次の一手を選ぶことができる。","concern":"内省への意識が強まると、考え続けることが行動の代わりになり、気持ちを抱えたままになりやすくなる。","remedy":"振り返りに区切りを設け、得た気づきを一つだけ行動に移すと、内省が前進の材料になる。"},"SOCIAL":{"name_ja":"社交","axis":"意識方向","axis_code":"awareness","pole":"B","opposite":"REFLECT","strength":"人と関わる場を温め、関係の輪を広げながら協力のきっかけを作ることができる。","concern":"社交への意識が強まると、周囲の評価や反応に気を取られ、自分の時間が削られやすくなる。","remedy":"関わる場と休む場を分けると、人との関わりを楽しみながら自分の軸も保てる。"},"STABLE":{"name_ja":"安定","axis":"変化姿勢","axis_code":"change","pole":"A","opposite":"CHANGE","strength":"環境や関係の土台を整え、急な変化の中でも崩れない状態を保つことに力を発揮する。","concern":"安定への意識が強まると、必要な変化まで先延ばしにし、現状を守ることが目的化しやすくなる。","remedy":"変える範囲を小さく区切って試すと、安定した土台を保ちながら更新を取り入れられる。"},"CHANGE":{"name_ja":"変革","axis":"変化姿勢","axis_code":"change","pole":"B","opposite":"STABLE","strength":"役割を終えた方法や状態を見極め、新しい形へ移る決断と実行をためらわない。","concern":"変革への意識が強まると、まだ使える経験や関係まで手放し、変化自体が目的化しやすくなる。","remedy":"変えるものと残すものを分けて書き出すと、変革の力が実りのある更新に変わる。"}},"assembly":{"roles":{"life_path":"何を求めるか（目的・動機）","sun_sign":"どう働きかけるか（外界への接し方）","twelve_stage":"どう進めるか（行動の進め方）","auxiliary":"主軸を上書きせず、補足・調整のみ。最大2軸。"},"aggregation":{"method":"主軸3要素（life_path, sun_sign, twelve_stage）がそれぞれ独立に属性を出力する。各属性について、単純加算した合計ではなく {count: 出現件数, sources: [出現元の要素キー]} の形で出現元と件数を保持し、根拠を追跡可能にする。","absent_is_not_opposite":"属性が無いことを、その反対属性の存在として扱わない。","auxiliary_handling":"補助軸の属性は主軸の集計に加算せず、別枠 (auxiliary) として保持し、補足・調整にのみ使う。"},"reinforcement":{"threshold":2,"rule":"同一属性の出現件数が2件以上で「強化」として扱う (類型A)。3件一致でも文章の強さは機械的に比例させず、表現の強調は最大で2件分相当までとする。強化された属性は第1章の核候補になる。","fields":["count>=2 -> reinforced=true","count==3 -> reinforced=true, emphasis_cap=2"]},"conflict_detection":{"method":"attributes の axis_code が同じで pole が異なる属性が、集計結果の中に両方とも1件以上現れた場合、その軸を「競合あり」とする。","resolution_priority":["類型D 段階分離: 競合する属性が異なる行動段階（判断段階／実行段階）に割り当てられる場合は、段階を分けて一つの文章に統合する。","類型C 条件転換: 状況によって優先関係が切り替わる関係として定義できる場合は、切り替わる条件を明示して統合する。","類型F 優先順位: 同じ段階で競合する場合は、担当軸の役割で優先を決める。優先順位は life_path（何を求めるか）> sun_sign（どう働きかけるか）> twelve_stage（どう進めるか）。優先されなかった属性は削除せず、従属節として残す。","類型E 補償: 一方の弱点を他方の強みが補う関係が事前に定義されている場合のみ、補償として統合する。","類型G 未定義: 上記のいずれの規則も適用できない競合は生成しない。両論併記で逃げず、その組み合わせを内部的に UNDEFINED として記録し、該当箇所は決定的に「未定義」として返す。"]},"chapter1_persona":{"purpose":"第1章「あなたは、どんな人なのか」（400〜600字）。要素テキストの単純連結は禁止。属性の集計結果から統合文を組み立てる。","composition_order":["1. 核: 最も強化された属性（件数最大、同数なら役割の優先順位 life_path > sun_sign > twelve_stage の出現元を持つもの）を人物像の中心に置く。","2. 補完: 競合せず異なる役割に割り当てられる属性（類型B）を、動機（life_path）→働きかけ（sun_sign）→進め方（twelve_stage）の順に接続する。","3. 競合処理: 競合がある場合は conflict_detection.resolution_priority の順に適用する。","4. 弱点: 核となる属性の concern につながる一面を後半に置く。","5. 結び: 核となる属性の remedy の方向を、成長の方向として締める。"],"templates":["この人の中心にあるのは、{attr_name}の力である。{strength}","求めるものは{lp_trait}でありながら、外の世界へは{sun_trait}という形で働きかけ、実際の行動は{stage_trait}によって進められていく。","判断の段階では{attr_judge_name}が働き、{judge_behavior}。一方、実行の段階に入ると{attr_exec_name}が前に出て、{exec_behavior}。","普段は{attr_main_name}を軸に動くが、{condition}の場面では{attr_sub_name}が優先され、進め方が切り替わる。","その一方で、{attr_name}が強く出る場面では、{weakness}という一面も現れる。","この組み合わせが力を発揮するのは、{remedy_direction}を実践できるときである。"],"placeholder_legend":{"{attr}":"属性コード（内部処理用。表示しない）","{attr_name}":"属性の日本語名（attributes[attr].name_ja）","{strength}":"属性の strength 断片","{lp_trait}":"ライフパスの要素テキストから抽出した動機の要約","{sun_trait}":"太陽サインの要素テキストから抽出した働きかけの要約","{stage_trait}":"十二運の要素テキストから抽出した進め方の要約","{condition}":"条件転換（類型C）が発動する状況の記述","{weakness}":"核となる属性の concern に対応する弱点の記述","{remedy_direction}":"核となる属性の remedy から抽出した行動の方向"}},"time_axis_chapters":{"principle":"ライフパス・太陽サイン・十二運は固定情報であり、運勢周期の計算が無い段階では過去・現在・未来を事実として描かない。各章は「生来の特性から見た傾向」という読み物として組み立てる。根拠のない過去の出来事を創作しない。計算されていない運勢を付け加えない。","chapters":{"past":{"title":"あなたの過去","length_chars":"300〜450","frame":"特性が過去の場面でどう現れやすかったかという傾向として書く。","templates":["{trait}という特性から見ると、過去の場面では{behavior_pattern}という形が現れやすい傾向がありました。","特に{attr_name}が関わる場面では、{past_manifestation}が繰り返されやすい素地があったと読み取れます。"]},"present":{"title":"あなたの現在","length_chars":"350〜500","frame":"特性が現在の関わりの中でどう働いているかという傾向として書く。第1章の核の属性を中心に置く。","templates":["現在のあなたの中で中心に働いているのは、{attr_name}の力です。{strength}","その力は、{present_scene}のような場面で最も分かりやすく現れる傾向があります。"]},"future":{"title":"あなたの未来","length_chars":"300〜450","frame":"将来の出来事を予言せず、特性を活かした場合に開ける方向として書く。保証の表現は使わない。","templates":["{attr_name}の力を{remedy_direction}という方向に使えたとき、{future_direction}という進み方が開けていきます。","これからの時期に大切になるのは、{future_key}です。それは特性そのものが示す、無理のない伸びしろの方向です。"]}}},"concern_and_remedy_chapters":{"concern_chapter":{"title":"あなたが向き合うべき悩み","length_chars":"300〜450","frame":"生年月日から実際の悩みを特定することはできないため、「現在大きくなりやすい悩みのテーマ」として提示する。","selection_rule":"集計で最も強化された属性（件数最大、同数なら役割の優先順位で出現元を判定）の concern を1つ選ぶ。競合が検出された軸がある場合は、その競合に関わる属性のうち役割の優先順位が高い方の concern を優先する。選ばれなかった concern は使わない（複数を並べない）。"},"remedy_chapter":{"title":"その悩みを乗り越える方法","length_chars":"300〜450","frame":"悩みの章で選んだ属性と対になった remedy を使い、その属性自身の長所を活かす行動指針として展開する。","selection_rule":"concern_chapter で選定した属性と同一属性の remedy を必ず使う。別の属性の remedy を混ぜない。"}},"chapter_structure":{"intro":{"title":"あなたを形作るもの","length_chars":"150〜250","basis":"月日層（全体の基調）と出生構成層（個人差）の二層から導入する。"},"closing":{"title":"あなたへの最後の言葉","length_chars":"100〜150","basis":"第1章の核の属性と、第6章の remedy の方向を受けて締める。"},"total_length_chars":"2200〜3300"},"prohibited":["LLM による自由生成（文章生成の正本はアルゴリズム側）","属性の追加・統合規則の変更を生成側で行うこと","根拠のない過去の出来事の創作","計算されていない運勢（大運・流年・トランジット等）の追加","未定義の組み合わせの勝手な解釈と、両論併記による回避","根拠のない保証（例：絶対に成功します）"]}};
+
+      var AGE_STAGES = {"notes":"年齢コンテキスト層。設計の正本は notes/elis_research_22_age_stages.md (E.L.I.S. 追加相談 / EVP/1-20261209-282)。年齢は「人生の場面」を決め、属性は「その場面でどう振る舞うか」を決める。年齢区分は属性の一つではなく、属性を適用するコンテキストとして扱う。情報の3層分離 (A. 生来の人物特性=固定 / B. 年齢コンテキスト=本セクション / C. 運勢周期=別の計算) のうち、本セクションが扱うのは B のみ。年齢区分の変化は運勢周期の変化を意味しない。","boundary_rules":{"age_basis":"満年齢で判定する。誕生日当日から新しい区分に入る。","timezone":"日付判定は Asia/Tokyo に統一する。","leap_day_birth":"2月29日生まれは、非閏年では3月1日を年齢更新日として扱う。","stage_ids":"CURRENT_STAGE=現在の区分、PAST_STAGES=完了した区分、NEXT_STAGE=次の区分 (S9 には無い)。","axis_roles_by_age":"主軸の役割は年齢が変わっても不変。ライフパス=その年代で何を実現したいか、太陽サイン=その年代の環境へどう働きかけるか、十二運=その年代の課題をどう進めるか。"},"stages":[{"id":"S0","name":"基礎形成期","age_min":0,"age_max":5,"scene":"安心できる環境、生活習慣、探索","themes":["安心できる環境","生活習慣","探索"],"challenge":"自分のペースと周囲の環境との関係","concern_theme":"自分のペースと周囲の環境"},{"id":"S1","name":"学習・仲間期","age_min":6,"age_max":11,"scene":"学習、規則、友人、自己効力感","themes":["学習","規則","友人","自己効力感"],"challenge":"集団への参加と自分の意思表示","concern_theme":"集団への適応と自己表現"},{"id":"S2","name":"自己形成期","age_min":12,"age_max":17,"scene":"自分らしさ、自立、他者評価","themes":["自分らしさ","自立","他者評価"],"challenge":"周囲の評価と自分自身の判断","concern_theme":"他者評価と自己判断"},{"id":"S3","name":"自立移行期","age_min":18,"age_max":24,"scene":"進路、仕事、自己決定、生活管理","themes":["進路","仕事","自己決定","生活管理"],"challenge":"選択肢を広げることと選択を確定すること","concern_theme":"選択肢の多さと進路決定"},{"id":"S4","name":"生活基盤形成期","age_min":25,"age_max":39,"scene":"仕事、能力形成、人間関係、生活設計","themes":["仕事","能力形成","人間関係","生活設計"],"challenge":"自分の望む生き方と継続可能な生活の両立","concern_theme":"自分の希望と生活基盤の両立"},{"id":"S5","name":"役割拡張・再点検期","age_min":40,"age_max":54,"scene":"責任、複数の役割、人生の優先順位","themes":["責任","複数の役割","人生の優先順位"],"challenge":"他者のために使う時間と自分のために使う時間","concern_theme":"他者への責任と自分の時間"},{"id":"S6","name":"転換準備期","age_min":55,"age_max":64,"scene":"仕事や役割の見直し、将来設計","themes":["仕事や役割の見直し","将来設計"],"challenge":"役割を維持するか新しい形へ変えるか","concern_theme":"現状維持と新しい役割への転換"},{"id":"S7","name":"活動再編期","age_min":65,"age_max":74,"scene":"社会参加、役割の再構成、自分の時間","themes":["社会参加","役割の再構成","自分の時間"],"challenge":"これまでの役割に代わる自分なりの活動の発見","concern_theme":"役割の変化と自分の価値"},{"id":"S8","name":"生活再構成期","age_min":75,"age_max":89,"scene":"自律性、人間関係、生活環境の調整","themes":["自律性","人間関係","生活環境の調整"],"challenge":"自分の意思を維持しながら必要な支援を活用すること","concern_theme":"自律性と周囲の支援"},{"id":"S9","name":"長期継続期","age_min":90,"age_max":null,"scene":"自己決定、つながり、経験の継承","themes":["自己決定","つながり","経験の継承"],"challenge":"自分らしさを維持しながら周囲との関係を活用すること","concern_theme":"自己決定と人とのつながり"}],"stage_narratives":{"placeholder_legend":{"{attr_phrase}":"その人の核となる属性の現れ方を表す短い句 (例:「慎重に確かめてから進む」)。サイト側が属性データから組み立てる。","{stage_name}":"年齢区分の区分名"},"S0":{"past_frame":"0歳から5歳の時期は、安心できる環境の中で、生活のリズムと自分のペースが形作られていく段階です。{attr_phrase}という特性は、身近な人との関わりや日々の遊びと探索の中で、早い時期から現れやすい傾向がありました。","current_frame":"今は、安心できる環境の中で自分のペースを作っていく時期です。{attr_phrase}という特性は、毎日の生活と身近な人との関わりの中で育まれていきます。","next_frame":"次に訪れるのは、学びと仲間との関わりが広がる段階です。{attr_phrase}という特性は、集団の中で自分の意思を示す場面に現れていきます。"},"S1":{"past_frame":"6歳から11歳の時期は、学習や規則に触れ、友人との関わりの中で自分の力を試していく段階です。{attr_phrase}という特性は、集団に参加しながら自分の意思を示す場面で現れやすい傾向がありました。","current_frame":"今は、学ぶことと仲間との関わりを通じて、自分の力を確かめていく時期です。{attr_phrase}という特性は、集団の中で参加の仕方を選ぶ場面に現れます。","next_frame":"次に訪れるのは、自分らしさと周囲の評価の間で、自分の判断を作っていく段階です。{attr_phrase}という特性は、他者の目を意識しながらも自分の考えを保つ場面に現れていきます。"},"S2":{"past_frame":"12歳から17歳の時期は、自分らしさを求め、周囲の評価と自分の判断の間で揺れながら自立へ向かう段階です。{attr_phrase}という特性は、評価される場面で自分の考えをどう保つかという形で現れやすい傾向がありました。","current_frame":"今は、自分らしさを形作り、周囲の評価と自分の判断をどう両立させるかが中心になる時期です。{attr_phrase}という特性は、進む方向を自分で選ぼうとする場面に現れます。","next_frame":"次に訪れるのは、進路や生活の選択を自分で確定させていく段階です。{attr_phrase}という特性は、選択肢を広げることと一つに決めることの間で現れていきます。"},"S3":{"past_frame":"18歳から24歳の時期は、進路や仕事、生活管理を自分の手で担い始める段階です。{attr_phrase}という特性は、選択肢を広げながらも自分の選択を確定させる場面で現れやすい傾向がありました。","current_frame":"今は、自立への移行の中で、自己決定と生活管理を自分の力で組み立てていく時期です。{attr_phrase}という特性は、進路や働き方を選ぶ場面に最も強く現れます。","next_frame":"次に訪れるのは、仕事と生活の基盤を継続可能な形に整えていく段階です。{attr_phrase}という特性は、自分の望む生き方と続けられる生活を両立させる場面に現れていきます。"},"S4":{"past_frame":"25歳から39歳の時期は、仕事や能力形成、人間関係を通じて生活の基盤を作っていく段階です。{attr_phrase}という特性は、自分の望む生き方と継続可能な生活の両立を図る場面で現れやすい傾向がありました。","current_frame":"今は、仕事と生活の基盤を形作りながら、自分の望む生き方を実現していく時期です。{attr_phrase}という特性は、能力を伸ばす場面と生活設計の場面の両方に現れます。","next_frame":"次に訪れるのは、役割が広がり、人生の優先順位を改めて点検する段階です。{attr_phrase}という特性は、他者のために使う時間と自分のために使う時間の配分を考える場面に現れていきます。"},"S5":{"past_frame":"40歳から54歳の時期は、責任ある役割が増え、複数の役割を担いながら優先順位を点検していく段階です。{attr_phrase}という特性は、他者のために使う時間と自分のために使う時間の間で現れやすい傾向がありました。","current_frame":"今は、責任と複数の役割を引き受けながら、時間の使い方を再点検していく時期です。{attr_phrase}という特性は、役割の優先順位を決める場面に現れます。","next_frame":"次に訪れるのは、仕事や役割の形を見直し、将来の設計を具体化していく段階です。{attr_phrase}という特性は、役割を維持するか新しい形へ変えるかを考える場面に現れていきます。"},"S6":{"past_frame":"55歳から64歳の時期は、仕事や役割の見直しと将来設計が重なる段階です。{attr_phrase}という特性は、続けてきた役割を維持するか、新しい形へ変えるかという場面で現れやすい傾向がありました。","current_frame":"今は、これまでの役割を見直し、これからの生活の設計を具体化していく時期です。{attr_phrase}という特性は、現状の維持と新しい形への転換の間で現れます。","next_frame":"次に訪れるのは、社会参加や役割の形を再び組み替え、自分の時間を中心に置き直す段階です。{attr_phrase}という特性は、これまでの役割に代わる自分なりの活動を探す場面に現れていきます。"},"S7":{"past_frame":"65歳から74歳の時期は、社会参加や役割の再構成を通じて、自分の時間の使い方を組み替えていく段階です。{attr_phrase}という特性は、これまでの役割に代わる自分なりの活動を見つける場面で現れやすい傾向がありました。","current_frame":"今は、役割の形を再構成し、自分の時間をどう使うかを自分で決めていく時期です。{attr_phrase}という特性は、新しい活動や関わりを選ぶ場面に現れます。","next_frame":"次に訪れるのは、自律性を保ちながら、生活環境や人間関係を調整していく段階です。{attr_phrase}という特性は、自分の意思を維持しながら必要な支援を活用する場面に現れていきます。"},"S8":{"past_frame":"75歳から89歳の時期は、自律性を大切にしながら、生活環境や人間関係を調整していく段階です。{attr_phrase}という特性は、自分の意思を維持しながら周囲の支援を受け入れる場面で現れやすい傾向がありました。","current_frame":"今は、自分の意思を中心に置きながら、生活の環境と関わりを整えていく時期です。{attr_phrase}という特性は、必要な支援を自分の判断で選び取る場面に現れます。","next_frame":"次に訪れるのは、自己決定と人とのつながりを長く保ち、経験を周囲へ受け渡していく段階です。{attr_phrase}という特性は、自分らしさを維持しながら周囲との関係を活用する場面に現れていきます。"},"S9":{"past_frame":"90歳以降の時期は、自己決定と人とのつながりを保ちながら、積み重ねてきた経験を周囲へ受け渡していく段階です。{attr_phrase}という特性は、自分らしさを維持する場面で現れやすい傾向がありました。","current_frame":"今は、自分らしさと周囲とのつながりの両方を大切にしながら、日々を組み立てていく時期です。{attr_phrase}という特性は、自分の意思で物事を決める場面に現れます。","continuing_frame":"この先も、自己決定と人とのつながりというテーマは続いていきます。{attr_phrase}という特性は、今後も自分の意思を保ち、経験を周囲へ受け渡す場面で大切に働き続けます。"}},"attribute_concerns":{"notes":"16属性それぞれについて、現在の年齢区分の場面に置ける一般形で書いた悩み (concern_text) と、同じ属性の長所を活かす対処 (remedy_text)。悩みと対処は必ず同じ属性のペアで使う (selection_rules.same_source)。direction は設計メモの「属性→悩みの方向」。","LEAD":{"direction":"他者に任せることの難しさ","concern_text":"自分で決めて進める力が強い分、物事を他者に任せる場面で大きくなりやすい悩みです。任せた相手の進め方が自分の基準と違うと、結局自分が引き取ってしまい、負担と周囲との距離が同時に増えていきます。役割が大きくなる年代の場面ほど、この傾向は表に出やすくなります。","remedy_text":"対処の鍵は、主導する力を弱めることではなく、任せる範囲を先に明確にすることです。任せた範囲については途中で口を出さず、結果だけを確認すると決めておくと、自分の速さを保ちながら周囲の力も使えるようになります。"},"COOP":{"direction":"自分の希望を優先する難しさ","concern_text":"周囲との調和を大切にする分、自分の希望を口に出す場面で大きくなりやすい悩みです。場の空気を優先するうちに自分の希望が後回しになり、気づかないうちに無理が積み重なっていきます。関わる人が増える年代の場面ほど、この負担は静かに大きくなります。","remedy_text":"対処の鍵は、調整に入る前に自分の希望を先に決めておくことです。譲れることと譲れないことを自分の中で分けておくと、穏やかな関わりを保ちながら、自分の希望も同じ場に置けるようになります。"},"BOLD":{"direction":"準備不足による負担","concern_text":"踏み出す速さが強みである分、準備が追いつかないまま始めてしまう場面で大きくなりやすい悩みです。動き出した後の確認や後始末に追われ、本来の力を使うべき場面で余力が残らなくなります。新しい役割や環境に踏み出す年代の場面ほど、この負担は目立ちやすくなります。","remedy_text":"対処の鍵は、行動の前に最低限の確認項目だけを作っておくことです。確認項目を数えられる形にしておけば、踏み出す速さを落とさずに、後始末の負担だけを減らせます。"},"CAUTIOUS":{"direction":"決断の先送り","concern_text":"条件を確かめてから進む進め方が強い分、決断の場面で大きくなりやすい悩みです。確認すべきことが増えるほど結論が後ろへずれ、機会を逃した後も検討だけが続いていきます。選択の重みが増す年代の場面ほど、先送りの負担は大きくなります。","remedy_text":"対処の鍵は、決断の期限と判断基準を先に決めておくことです。期限が来たら、その時点でそろっている材料で決めると定めておくと、慎重さは失敗を避ける力として働き続けます。"},"BURST":{"direction":"継続への負担","concern_text":"短期間に力を集中する進め方が強い分、始めたことを続ける場面で大きくなりやすい悩みです。初動の勢いに対して継続の段取りが薄くなり、途中で止まった取り組みが積み重なっていきます。長期の取り組みが増える年代の場面ほど、この負担は表に出やすくなります。","remedy_text":"対処の鍵は、作業を小さく分割し、一つずつ終えられる形にすることです。大きな取り組みを小さな完了の積み重ねに変えると、瞬発の力を継続の成果へつなげられます。"},"SUSTAIN":{"direction":"変化への対応の遅れ","concern_text":"続ける力の強さが強みである分、やり方の変更が必要になる場面で大きくなりやすい悩みです。合わなくなった方法を続けてしまい、変化への対応が一歩遅れることが繰り返されます。環境の変化が増える年代の場面ほど、この遅れは負担として感じやすくなります。","remedy_text":"対処の鍵は、続けること自体は守りながら、小さな変更から試すことです。全体を一度に変えるのではなく、一部分だけ新しい方法に置き換えて確かめると、粘り強さを保ったまま更新を取り入れられます。"},"PLAN":{"direction":"計画から外れることへの負担","concern_text":"全体の流れを先に描く力が強い分、計画から外れる出来事が起きる場面で大きくなりやすい悩みです。想定外の変更を受け入れるのに時間がかかり、立て直しの間、気持ちも作業も止まりやすくなります。関わる人や条件が増える年代の場面ほど、想定外の場面も増えていきます。","remedy_text":"対処の鍵は、計画の中に変更の余地をあらかじめ組み込んでおくことです。予備の時間や代替の手順を最初から計画の一部にしておくと、秩序を保ちながら変化にも対応できます。"},"RESPOND":{"direction":"見通しを立てることの難しさ","concern_text":"状況に応じて動く力が強い分、先の見通しを立てる場面で大きくなりやすい悩みです。目先の対応に追われるうちに長期的な積み上げが薄くなり、後になって準備不足に気づくことがあります。将来の設計が求められる年代の場面ほど、この難しさは表に出やすくなります。","remedy_text":"対処の鍵は、対応のたびに学んだことを短く記録し、次の判断の材料として残すことです。大きな計画を立てる代わりに、節目ごとに現在地だけを確認すると、即応の柔らかさを保ちながら見通しも持てるようになります。"},"EXPRESS":{"direction":"意見を強く出しすぎること","concern_text":"感じたことを言葉にする力が強い分、意見を出す場面で大きくなりやすい悩みです。伝える勢いが先に立つと、相手が受け取る前に次の言葉が重なり、意図より強く伝わってしまうことがあります。人との関わりが広がる年代の場面ほど、この行き違いは起こりやすくなります。","remedy_text":"対処の鍵は、届けたい相手と要点を一つに絞ってから表すことです。要点が定まれば、表現の勢いは相手を圧倒する力ではなく、理解を引き出す力に変わります。"},"OBSERVE":{"direction":"考えを外へ伝えることの難しさ","concern_text":"観察して捉える力が強い分、自分の考えを外へ伝える場面で大きくなりやすい悩みです。材料はそろっているのに発言の機会が後ろへずれ、周囲には考えが伝わらないままになります。自分の判断が求められる年代の場面ほど、この難しさは負担になりやすくなります。","remedy_text":"対処の鍵は、観察で得た材料に伝える期限を添えることです。完璧に整理できてからではなく、期限が来たら現時点の考えを出すと決めておくと、正確さを保ちながら考えを共有できます。"},"EXPLORE":{"direction":"選択肢を広げすぎること","concern_text":"理解を深め選択肢を広げる力が強い分、一つに絞る場面で大きくなりやすい悩みです。調べるほど候補が増え、決めるための材料が決断そのものを遅らせていきます。進路や生き方の選択が重なる年代の場面ほど、この広がりは負担になりやすくなります。","remedy_text":"対処の鍵は、調べる範囲と期限を先に決め、その範囲の中で最も条件に合うものを選ぶことです。理解の深さを保ちながら、行動へ移る区切りを自分で作れます。"},"PRACTICAL":{"direction":"結果を急ぎすぎること","concern_text":"物事を形にする力が強い分、結果が出るまでの過程で大きくなりやすい悩みです。目先の効率を優先するあまり、時間をかけて育てる取り組みや、数字に表れない価値が後回しになります。成果が求められる年代の場面ほど、この急ぎは表に出やすくなります。","remedy_text":"対処の鍵は、効果がすぐに出ない取り組みにも小さな枠を確保しておくことです。実務の確かさはそのままに、将来への投資の時間を計画に含めると、両方を両立できます。"},"REFLECT":{"direction":"内面に意識が集中すること","concern_text":"経験を内側で整理する力が強い分、考えが内面に集まる場面で大きくなりやすい悩みです。振り返りが行動の代わりになり、気持ちや考えを抱えたまま外へ出る機会が減っていきます。一人で考える時間が増える年代の場面ほど、この集中は負担になりやすくなります。","remedy_text":"対処の鍵は、振り返りに区切りを設け、得た気づきを一つだけ行動に移すことです。小さな一歩でも外へ出れば、内省は抱え込む材料ではなく、前進の材料に変わります。"},"SOCIAL":{"direction":"他者の評価に意識が向きすぎること","concern_text":"人と関わる場を温める力が強い分、周囲の評価が気になる場面で大きくなりやすい悩みです。相手の反応に意識が向きすぎると、自分の判断や休息の時間が削られていきます。関わる人の数が増える年代の場面ほど、この負担は積み重なりやすくなります。","remedy_text":"対処の鍵は、関わる場と休む場を分けることです。人との関わりを楽しむ時間と、評価から離れて自分の軸に戻る時間を両方持つと、社交の力を長く保てます。"},"STABLE":{"direction":"現状を変えることへの抵抗","concern_text":"土台を整え保つ力が強い分、現状を変える場面で大きくなりやすい悩みです。必要な変化まで先延ばしになり、気づいたときには変更の負担が大きくなっていることがあります。環境の転換が訪れる年代の場面ほど、この抵抗は表に出やすくなります。","remedy_text":"対処の鍵は、変える範囲を小さく区切って試すことです。土台全体を動かすのではなく一部分だけを変えて確かめれば、安定を保ちながら更新を取り入れられます。"},"CHANGE":{"direction":"安定を維持することへの負担","concern_text":"新しい形へ移る力が強い分、安定した状態を保ち続ける場面で大きくなりやすい悩みです。変えること自体が目的になりやすく、まだ使える経験や関係まで手放してしまうことがあります。基盤を築く年代の場面ほど、この負担は結果に影響しやすくなります。","remedy_text":"対処の鍵は、変えるものと残すものを分けて書き出すことです。残すものを先に確定させておくと、変革の力は実りのある更新に変わり、安定も同時に守れます。"}},"selection_rules":{"steps":["1. 現在の年齢区分 (CURRENT_STAGE) の concern_theme (悩み候補テーマ) を取得する。","2. 属性スコアを算出する: Score(a) = 主軸3要素 (life_path, sun_sign, twelve_stage) のうち属性 a を含む軸の数 (0〜3)。同一軸内に同じ属性が複数回現れても1として数える。補助軸の属性はスコアに加算しない。","3. 優勢・競合を判定する: スコア3=最優勢、スコア2=優勢。対立軸の両極がともにスコア2以上なら競合として処理する。同点の非対立属性は共存として扱う。最高スコアが1の場合は「明確な優勢なし」とし、悩みを無理に選ばない。","4. 区分の concern_theme と属性の direction (attribute_concerns の悩みの方向) を照合し、最も関連の高いテーマを1つだけ選ぶ。","5. 悩み (concern_text) と対処 (remedy_text) は、必ず同じ原因属性から生成する。"],"score":{"formula":"Score(a) = 属性 a を含む主軸の数 (0〜3)。同一軸内の複数回は数えない。補助軸は加算しない。","range":[0,3]},"dominance":{"score_3":"最優勢","score_2":"優勢","conflict":"対立軸の両極がともにスコア2以上の場合は競合として処理する","coexist":"同点の非対立属性は共存として扱う","no_dominant":"最高スコアが1の場合は「明確な優勢なし」とし、悩みテーマを無理に選定しない"},"matching":"現在の区分の concern_theme と、優勢属性の direction を照合し、最も関連の高いテーマを1つ選ぶ。選ばれなかったテーマは並べない。","same_source":"悩みと対処は必ず同じ原因属性の concern_text / remedy_text のペアを使う。別の属性の対処を混ぜない。","minor_label":"0〜17歳 (S0〜S2) では「悩み」という表現を使わず、「今の時期に大切なこと」「向き合いやすい課題」と表示する。"},"past_compression":{"rule":"過去の章では、完了した年齢区分 (PAST_STAGES) のテーマと属性を組み合わせ、「その年代で特性がどう現れやすかったか」を傾向として書く。実際の出来事は創作しない。表示量は完了区分数で切り替える。","threshold":4,"four_or_fewer":"完了区分が4つ以下の場合は、全ての完了区分を個別に表示する。","five_or_more":"完了区分が5つ以上の場合は、最初の区分と直近3区分を個別に表示し、その中間の区分は一つの短い総括へ圧縮する。","s0_no_past":"現在の区分が S0 (完了区分なし) の場合は過去の章を作らず、その旨を文で扱う。"},"disclaimer":"年齢による読みの変化について：この鑑定で使う年齢区分は、人生の各時期に共通しやすい場面や課題を整理するための目安です。区分は「いま立っている場面」を示すものであり、あなたの実際の経験を言い当てるものではありません。進学・就職・結婚・出産・退職や、健康状態といった具体的な出来事を予言するものでもありません。また、年齢区分が変わることは、運勢の周期が変わることを意味しません。生年月日から導かれる特性は変わらず、年齢によって変わるのは、その特性が現れる場面です。同じ特性が年代ごとにどう現れるかを描くために、この二つを組み合わせて読んでいます。"};
+      var ATTR_PHRASE = {LEAD:"自分で決めて前に進む",COOP:"周囲と調和を図りながら進む",EXPLORE:"物事の理由を深く掘り下げて進む",PRACTICAL:"理想を具体的な手順に落として進む",EXPRESS:"感じたことを言葉にして届けながら進む",OBSERVE:"細かな変化を見逃さず確かめて進む",CAUTIOUS:"条件を確かめてから慎重に進む",BOLD:"機会を逃さず大胆に踏み出して進む",SUSTAIN:"一定のペースで粘り強く続けて進む",BURST:"好機に素早く反応して力を集中させる",PLAN:"全体の流れを描いてから進む",RESPOND:"状況に合わせて柔軟に対応しながら進む",REFLECT:"経験を内側で振り返ってから進む",SOCIAL:"人との関わりを温めながら進む",STABLE:"土台を整え崩れない状態を保って進む",CHANGE:"役割を終えたものを手放し新しい形へ進む"};
+      var STAGE_RELEVANCE = {S0:["SUSTAIN","STABLE","RESPOND","COOP"],S1:["SOCIAL","EXPRESS","COOP","OBSERVE"],S2:["SOCIAL","CAUTIOUS","REFLECT","EXPRESS"],S3:["EXPLORE","CAUTIOUS","PLAN","BOLD"],S4:["COOP","STABLE","PRACTICAL","SUSTAIN","PLAN"],S5:["LEAD","COOP","SUSTAIN","PLAN"],S6:["STABLE","CHANGE","CAUTIOUS","PLAN"],S7:["LEAD","REFLECT","SOCIAL","CHANGE"],S8:["LEAD","COOP","STABLE","REFLECT"],S9:["LEAD","COOP","SOCIAL","REFLECT"]};
+      function stageForAge(age){ for(var i=0;i<AGE_STAGES.stages.length;i++){ var s=AGE_STAGES.stages[i]; if(age>=s.age_min && (s.age_max===null || age<=s.age_max)) return {stage:s, idx:i}; } return {stage:AGE_STAGES.stages[AGE_STAGES.stages.length-1], idx:AGE_STAGES.stages.length-1}; }
+      function fillFrame(tpl, phrase, stageName){ return tpl.split("{attr_phrase}").join(phrase).split("{stage_name}").join(stageName); }
+
+      /* ===== 定数（meijutsu-engine の実装に準拠） ===== */
+      var STEMS = ["甲","乙","丙","丁","戊","己","庚","辛","壬","癸"];
+      var BRANCHES = ["子","丑","寅","卯","辰","巳","午","未","申","酉","戌","亥"];
+      /* 各天干の長生の地支index（constants.py _CHOSEI_START） */
+      var CHOSEI_START = [11, 6, 2, 9, 2, 9, 5, 0, 8, 3];
+      /* 十二運の順序。index 3 はエンジン表記「臨官」＝コンテンツ側の「建禄」 */
+      var STAGE_KEYS = ["chosei","mokuyoku","kantai","kenroku","teio","sui","byo","shi","bo","zetsu","tai","yo"];
+      var SIGN_KEYS = ["aries","taurus","gemini","cancer","leo","virgo","libra","scorpio","sagittarius","capricorn","aquarius","pisces"];
+      var SIGN_JA = { aries:"牡羊座", taurus:"牡牛座", gemini:"双子座", cancer:"蟹座", leo:"獅子座", virgo:"乙女座", libra:"天秤座", scorpio:"蠍座", sagittarius:"射手座", capricorn:"山羊座", aquarius:"水瓶座", pisces:"魚座" };
+      var MASTERS = [11, 22]; /* 33 は対象外 */
+      var DAYS_LEAP = [31, 29, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
+      var WEEKDAYS = ["日", "月", "火", "水", "木", "金", "土"];
+      var ROLE_ORDER = { life_path: 0, sun_sign: 1, twelve_stage: 2 };
+      var ROLE_LABEL = { life_path: "ライフパス", sun_sign: "太陽サイン", twelve_stage: "十二運" };
+      /* 段階分離の判定用：判断段階に属する属性／実行段階に属する属性 */
+      var JUDGE_SET = { CAUTIOUS: 1, OBSERVE: 1, PLAN: 1, REFLECT: 1, EXPLORE: 1 };
+      var EXEC_SET = { BOLD: 1, BURST: 1, RESPOND: 1, CHANGE: 1, LEAD: 1, EXPRESS: 1 };
+      /* 条件転換を優先する軸と、切り替わる条件の記述 */
+      var CONDITION_AXES = { tempo: 1, awareness: 1, expression: 1 };
+      var CONDITION_TEXT = {
+        agency: "周囲との合意が必要になる場面",
+        thinking: "長期的な視点が求められる場面",
+        expression: "まず状況を見極めるべき場面",
+        risk: "機会を逃せない場面",
+        tempo: "ここ一番の場面",
+        design: "予定外の変化が起きた場面",
+        awareness: "一人で考える時間が必要な場面",
+        change: "現状を守るべき場面"
+      };
+
+      /* ===== 計算 ===== */
+      function digitSum(n) { var s = 0; while (n > 0) { s += n % 10; n = Math.floor(n / 10); } return s; }
+      function reduceKeep(n, steps) {
+        steps.push(n);
+        while (n > 9 && MASTERS.indexOf(n) === -1) { n = digitSum(n); steps.push(n); }
+        return n;
+      }
+      /* ライフパス：個別還元方式（エンジン初期値）。月・日・年を別々に還元してから合わせる */
+      function lifePath(year, month, day) {
+        var ms = [], ds = [], ys = [], fs = [];
+        var mc = reduceKeep(month, ms);
+        var dc = reduceKeep(day, ds);
+        var yc = reduceKeep(year, ys);
+        var total = mc + dc + yc;
+        var result = reduceKeep(total, fs);
+        return { result: result, mc: mc, dc: dc, yc: yc, ms: ms, ds: ds, ys: ys, total: total, fs: fs };
+      }
+      function jdn(year, month, day) {
+        var a = Math.floor((14 - month) / 12);
+        var y = year + 4800 - a;
+        var m = month + 12 * a - 3;
+        return day + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) - Math.floor(y / 100) + Math.floor(y / 400) - 32045;
+      }
+      /* 太陽の視黄経（度）。solar_terms.py の Meeus 低精度式を移植 */
+      function solarLongitude(jd) {
+        var n = jd - 2451545.0;
+        var L0 = ((280.46646 + 0.98564736 * n) % 360 + 360) % 360;
+        var g = (357.52911 + 0.98560028 * n) * Math.PI / 180;
+        var lam = L0 + 1.9148 * Math.sin(g) + 0.0200 * Math.sin(2 * g) + 0.0003 * Math.sin(3 * g);
+        return ((lam % 360) + 360) % 360;
+      }
+      /* 出生日正午（JST）= 03:00 UTC のユリウス日 */
+      function jdNoonJST(year, month, day) {
+        return Date.UTC(year, month - 1, day, 3, 0) / 86400000 + 2440587.5;
+      }
+      /* 月支：節は黄経315°（立春・寅）から30°ごと。k = floor(((lon-315) mod 360)/30)、月支 = (2+k) mod 12 */
+      function monthBranchIndex(lon) {
+        var k = Math.floor((((lon - 315) % 360) + 360) % 360 / 30);
+        return (2 + k) % 12;
+      }
+      /* 十二運：日干 × 月支（constants.py twelve_stage の移植。陽干順行・陰干逆行） */
+      function twelveStageIndex(dayStemIdx, branchIdx) {
+        var start = CHOSEI_START[dayStemIdx];
+        var yang = dayStemIdx % 2 === 0;
+        return yang ? ((branchIdx - start) % 12 + 12) % 12 : ((start - branchIdx) % 12 + 12) % 12;
+      }
+
+      function computeChart(year, month, day) {
+        var lp = lifePath(year, month, day);
+        var lon = solarLongitude(jdNoonJST(year, month, day));
+        var signKey = SIGN_KEYS[Math.floor(lon / 30)];
+        var dayIdx = ((jdn(year, month, day) + 49) % 60 + 60) % 60;
+        var dayStemIdx = dayIdx % 10;
+        var dayBranchIdx = dayIdx % 12;
+        var mBranchIdx = monthBranchIndex(lon);
+        var stageIdx = twelveStageIndex(dayStemIdx, mBranchIdx);
+        return {
+          lp: lp,
+          lon: lon,
+          signKey: signKey,
+          dayPillar: STEMS[dayStemIdx] + BRANCHES[dayBranchIdx],
+          dayStem: STEMS[dayStemIdx],
+          monthBranch: BRANCHES[mBranchIdx],
+          stageKey: STAGE_KEYS[stageIdx],
+          stageName: CONTENT.element_texts.twelve_stage[STAGE_KEYS[stageIdx]].name_ja
+        };
+      }
+
+      /* ===== 属性の集計と統合（assembly 規則） ===== */
+      function aggregate(elements) {
+        /* elements: [{role:'life_path'|'sun_sign'|'twelve_stage', attrs:[code,...]}] */
+        var counts = {}; /* code -> {count, sources:[role,...]} */
+        elements.forEach(function (el) {
+          el.attrs.forEach(function (code) {
+            if (!counts[code]) counts[code] = { count: 0, sources: [] };
+            counts[code].count += 1;
+            if (counts[code].sources.indexOf(el.role) === -1) counts[code].sources.push(el.role);
+          });
+        });
+        return counts;
+      }
+      function minRole(sources) {
+        var m = 99;
+        sources.forEach(function (r) { if (ROLE_ORDER[r] < m) m = ROLE_ORDER[r]; });
+        return m;
+      }
+      /* 属性の並び順：件数 desc → 役割の優先順位 asc → コード順（決定的） */
+      function sortAttrs(counts, codes) {
+        return codes.slice().sort(function (a, b) {
+          if (counts[b].count !== counts[a].count) return counts[b].count - counts[a].count;
+          var d = minRole(counts[a].sources) - minRole(counts[b].sources);
+          if (d !== 0) return d;
+          return a < b ? -1 : 1;
+        });
+      }
+      function detectConflicts(counts) {
+        var byAxis = {};
+        Object.keys(counts).forEach(function (code) {
+          var at = CONTENT.attributes[code];
+          if (!at) return;
+          if (!byAxis[at.axis_code]) byAxis[at.axis_code] = [];
+          byAxis[at.axis_code].push(code);
+        });
+        var conflicts = [];
+        Object.keys(byAxis).forEach(function (axis) {
+          var codes = byAxis[axis];
+          var poles = {};
+          codes.forEach(function (c) { poles[CONTENT.attributes[c].pole] = c; });
+          if (poles.A && poles.B) conflicts.push({ axis_code: axis, a: poles.A, b: poles.B });
+        });
+        conflicts.sort(function (x, y) { return x.axis_code < y.axis_code ? -1 : 1; });
+        return conflicts;
+      }
+      function stripPeriod(s) { return s.replace(/。$/, ""); }
+      /* 競合1件を D段階分離 → C条件転換 → F優先順位 の順で解決し、文を返す。解けない場合は null（生成しない） */
+      function resolveConflict(conf, counts) {
+        var A = CONTENT.attributes[conf.a], B = CONTENT.attributes[conf.b];
+        var srcA = counts[conf.a].sources, srcB = counts[conf.b].sources;
+        function onlyStage(src) { return src.length === 1 && src[0] === "twelve_stage"; }
+        function noStage(src) { return src.indexOf("twelve_stage") === -1; }
+        /* D 段階分離：判断属性が主軸の前段（ライフパス／太陽サイン）由来で、実行属性が十二運由来のとき */
+        var judge = null, exec = null;
+        if (JUDGE_SET[conf.a] && EXEC_SET[conf.b] && noStage(srcA) && onlyStage(srcB)) { judge = conf.a; exec = conf.b; }
+        else if (JUDGE_SET[conf.b] && EXEC_SET[conf.a] && noStage(srcB) && onlyStage(srcA)) { judge = conf.b; exec = conf.a; }
+        if (judge) {
+          var J = CONTENT.attributes[judge], E = CONTENT.attributes[exec];
+          return "判断の段階では" + J.name_ja + "が働きます。" + J.strength +
+                 "一方、実行の段階に入ると" + E.name_ja + "が前に出ます。" + E.strength;
+        }
+        /* C 条件転換：場面で切り替わる軸（行動速度・意識方向・情報表現）のとき */
+        if (CONDITION_AXES[conf.axis_code]) {
+          var mainC = minRole(srcA) <= minRole(srcB) ? conf.a : conf.b;
+          var subC = mainC === conf.a ? conf.b : conf.a;
+          return "普段は" + CONTENT.attributes[mainC].name_ja + "を軸に動きますが、" +
+                 (CONDITION_TEXT[conf.axis_code] || "状況が変わる場面") + "では" +
+                 CONTENT.attributes[subC].name_ja + "が優先され、進め方が切り替わります。" +
+                 CONTENT.attributes[subC].strength;
+        }
+        /* F 優先順位：ライフパス（何を求めるか）＞太陽サイン（どう働きかけるか）＞十二運（どう進めるか） */
+        var win = null;
+        if (minRole(srcA) !== minRole(srcB)) win = minRole(srcA) < minRole(srcB) ? conf.a : conf.b;
+        else if (counts[conf.a].count !== counts[conf.b].count) win = counts[conf.a].count > counts[conf.b].count ? conf.a : conf.b;
+        if (win) {
+          var W = CONTENT.attributes[win], L = CONTENT.attributes[win === conf.a ? conf.b : conf.a];
+          return "同じ場面で" + A.name_ja + "と" + B.name_ja + "が重なるときは、" + W.name_ja + "の側が優先されます。" + W.strength +
+                 "もう一方の" + L.name_ja + "は消えるのではなく、" + stripPeriod(L.strength) + "という形で、その判断を支える位置に残ります。";
+        }
+        return null; /* G 未定義：生成しない */
+      }
+
+      /* ===== 鑑定書の組み立て（年齢コンテキスト層つき） ===== */
+      function buildReading(year, month, day, chart, age) {
+        var lpData = CONTENT.element_texts.life_path[String(chart.lp.result)];
+        var sunData = CONTENT.element_texts.sun_sign[chart.signKey];
+        var stageData = CONTENT.element_texts.twelve_stage[chart.stageKey];
+        var signJa = SIGN_JA[chart.signKey];
+        var elements = [
+          { role: "life_path", attrs: lpData.attributes },
+          { role: "sun_sign", attrs: sunData.attributes },
+          { role: "twelve_stage", attrs: stageData.attributes }
+        ];
+        var counts = aggregate(elements);
+        var allCodes = Object.keys(counts);
+        var sorted = sortAttrs(counts, allCodes);
+        var core = sorted[0];
+        var coreAttr = CONTENT.attributes[core];
+        var second = sorted.length > 1 ? sorted[1] : core;
+        var secondAttr = CONTENT.attributes[second];
+        var conflicts = detectConflicts(counts);
+        var reinforced = sortAttrs(counts, allCodes.filter(function (c) { return counts[c].count >= 2; }));
+        var phrase = ATTR_PHRASE[core] || coreAttr.name_ja;
+
+        /* --- 年齢コンテキスト --- */
+        var cur = stageForAge(age);
+        var curStage = cur.stage, curIdx = cur.idx;
+        var pastStages = AGE_STAGES.stages.slice(0, curIdx);
+        var nextStage = curIdx + 1 < AGE_STAGES.stages.length ? AGE_STAGES.stages[curIdx + 1] : null;
+        var isMinor = age <= 17;
+        var curNarr = AGE_STAGES.stage_narratives[curStage.id] || {};
+
+        /* --- 悩みの選定（selection_rules） --- */
+        var maxScore = 0;
+        allCodes.forEach(function (c) { if (counts[c].count > maxScore) maxScore = counts[c].count; });
+        var hasDominant = maxScore >= 2;
+        var concernCode = null, concernIsConflict = false;
+        if (hasDominant) {
+          var dom = allCodes.filter(function (c) { return counts[c].count >= 2; });
+          /* 競合判定：対立軸の両極がともにスコア2以上 */
+          conflicts.forEach(function (cf) {
+            if (counts[cf.a].count >= 2 && counts[cf.b].count >= 2) concernIsConflict = true;
+          });
+          /* 区分テーマとの照合：関連リストに含まれるものを優先、次にスコア、次に役割優先順位 */
+          var rel = STAGE_RELEVANCE[curStage.id] || [];
+          var ranked = dom.slice().sort(function (a, b) {
+            var ra = rel.indexOf(a), rb = rel.indexOf(b);
+            var sa = ra === -1 ? 99 : ra, sb = rb === -1 ? 99 : rb;
+            if (sa !== sb) return sa - sb;
+            if (counts[b].count !== counts[a].count) return counts[b].count - counts[a].count;
+            var d = minRole(counts[a].sources) - minRole(counts[b].sources);
+            if (d !== 0) return d;
+            return a < b ? -1 : 1;
+          });
+          concernCode = ranked[0];
+        }
+        var concernAttr = concernCode ? CONTENT.attributes[concernCode] : null;
+        var ageConcern = concernCode ? AGE_STAGES.attribute_concerns[concernCode] : null;
+
+        var chapters = [];
+        var intro =
+          "あなたの生年月日は、月日が示す全体の基調と、生年まで含めて決まる出生構成とが重なって、一つの紋を形作ります。" +
+          month + "月" + day + "日は、一年の巡りの中で太陽が" + signJa + "の領域を進む頃にあたります。" +
+          "その上に、目的を示すライフパス" + chart.lp.result + "、外界への働きかけを示す" + signJa + "、進め方を示す十二運「" + chart.stageName + "」が重なります。" +
+          "いまあなたは満" + age + "歳、「" + curStage.name + "」（" + curStage.age_min + "〜" + (curStage.age_max === null ? "" : curStage.age_max) + "歳）の場面に立っています。年齢は場面を決め、生来の特性はその場面での振る舞いを決めます。この鑑定書は、三つの要素を意味の属性を通じて一人の人物として統合し、年齢の場面に重ねて読み解いていくものです。";
+        chapters.push({ no: "Introduction", title: "あなたを形作るもの", body: [intro], intro: true });
+
+        /* 第1章 */
+        var ch1 = [];
+        ch1.push("この人の中心にあるのは、" + coreAttr.name_ja + "の力です。" + coreAttr.strength);
+        ch1.push("求めるものは「" + lpData.headline + "」でありながら、外の世界へは「" + sunData.headline + "」という形で働きかけ、実際の行動は「" + stageData.headline + "」によって進められていきます。");
+        var conflictCodes = {};
+        conflicts.forEach(function (c) { conflictCodes[c.a] = 1; conflictCodes[c.b] = 1; });
+        var complement = null;
+        for (var ci = 0; ci < sorted.length; ci++) { if (sorted[ci] !== core && !conflictCodes[sorted[ci]]) { complement = sorted[ci]; break; } }
+        if (complement) ch1.push("そこに、" + CONTENT.attributes[complement].name_ja + "の力が重なります。" + CONTENT.attributes[complement].strength);
+        conflicts.slice(0, 2).forEach(function (conf) { var s = resolveConflict(conf, counts); if (s) ch1.push(s); });
+        ch1.push("その一方で、" + coreAttr.name_ja + "が強く出る場面では、次のような一面も現れます。" + coreAttr.concern);
+        ch1.push("この組み合わせが力を発揮するのは、次の実践ができるときです。" + coreAttr.remedy);
+        chapters.push({ no: "Chapter 1", title: "あなたは、どんな人なのか", body: ch1 });
+
+        /* 第2章：過去（S0では作らない／圧縮規則） */
+        var chNo = 2;
+        if (curStage.id !== "S0" && pastStages.length > 0) {
+          var past = [];
+          past.push("ここで述べる過去は、実際に起きた出来事の記録ではなく、各年代の場面で生来の特性がどう現れやすかったかという傾向です。あなたはこれまで" + pastStages.length + "つの区分を完了し、いま「" + curStage.name + "」にいます。");
+          function pastPara(st) {
+            var n = AGE_STAGES.stage_narratives[st.id];
+            return n && n.past_frame ? fillFrame(n.past_frame, phrase, st.name) : (st.age_min + "歳から" + st.age_max + "歳の「" + st.name + "」では、" + st.scene + "が中心の場面でした。");
+          }
+          if (pastStages.length <= 4) {
+            pastStages.forEach(function (st) { past.push(pastPara(st)); });
+          } else {
+            past.push(pastPara(pastStages[0]));
+            var mid = pastStages.slice(1, pastStages.length - 3);
+            past.push("その後の「" + mid.map(function (s) { return s.name; }).join("」「") + "」の時期は、" + mid.map(function (s) { return s.scene; }).join("、") + "といった場面が重なる時期でした。" + phrase + "という特性は、それぞれの場面で形を変えながら、土台として積み重なってきました。");
+            pastStages.slice(pastStages.length - 3).forEach(function (st) { past.push(pastPara(st)); });
+          }
+          past.push("働きかけの型は" + signJa + "が示す「" + sunData.headline + "」、進め方の型は十二運「" + chart.stageName + "」が示す「" + stageData.headline + "」であり、これらが現在のあなたの土台になっています。");
+          chapters.push({ no: "Chapter " + chNo, title: "あなたの過去 ― これまでの年代", body: past });
+          chNo++;
+        }
+
+        /* 第3章：現在 */
+        var present = [];
+        present.push("あなたは現在、満" + age + "歳、「" + curStage.name + "」（" + curStage.age_min + "〜" + (curStage.age_max === null ? "" : curStage.age_max) + "歳）にいます。この区分の中心の場面は「" + curStage.scene + "」であり、課題の型は「" + curStage.challenge + "」です。");
+        if (curNarr.current_frame) present.push(fillFrame(curNarr.current_frame, phrase, curStage.name));
+        present.push("現在のあなたの中で中心に働いているのは、" + coreAttr.name_ja + "の力です。" + coreAttr.strength);
+        present.push("その力は、この年代の場面では、働きかけの型である" + signJa + "の「" + sunData.headline + "」と、進め方の型である十二運「" + chart.stageName + "」の「" + stageData.headline + "」を通じて現れます。求めるもの自体は「" + lpData.headline + "」という方向に定まっており、そこに" + secondAttr.name_ja + "の力も重なります。" + secondAttr.strength);
+        chapters.push({ no: "Chapter " + chNo, title: "あなたの現在 ― " + curStage.name, body: present });
+        chNo++;
+
+        /* 第4章：未来 */
+        var future = [];
+        if (curStage.id === "S9") {
+          if (curNarr.continuing_frame) future.push(fillFrame(curNarr.continuing_frame, phrase, curStage.name));
+          future.push(coreAttr.name_ja + "の力を、次の方向に使えたとき、無理のない進み方が開けていきます。" + coreAttr.remedy);
+        } else {
+          if (curNarr.next_frame) future.push(fillFrame(curNarr.next_frame, phrase, curStage.name));
+          if (nextStage) future.push("次の区分は「" + nextStage.name + "」（" + nextStage.age_min + "〜" + (nextStage.age_max === null ? "" : nextStage.age_max) + "歳）です。中心の場面は「" + nextStage.scene + "」へ移り、課題の型は「" + nextStage.challenge + "」となります。特性そのものは変わりません。変わるのは、その特性が現れる場面です。");
+          future.push(coreAttr.name_ja + "の力を、次の方向に使えたとき、その場面でも無理のない進み方が開けていきます。" + coreAttr.remedy);
+        }
+        future.push("ここで述べる未来は、出来事を保証するものではありません。進む方向が合っていれば、「" + stageData.headline + "」という進め方が、時間をかけて実を結びやすい傾向があると読み取れます。");
+        chapters.push({ no: "Chapter " + chNo, title: curStage.id === "S9" ? "あなたの未来 ― これからも続くテーマ" : "あなたの未来 ― 次の年代へ", body: future });
+        chNo++;
+
+        /* 第5章：悩み／今の時期に大切なこと */
+        var concernTitle = isMinor ? "今の時期に大切なこと" : "あなたが向き合うべき悩み";
+        var concern = [];
+        if (hasDominant && ageConcern) {
+          if (isMinor) {
+            concern.push("生年月日から、あなたが実際に困っていることを特定することはできません。ここでは、紋譜の組み合わせと現在の区分「" + curStage.name + "」のテーマ「" + curStage.concern_theme + "」から、今の時期に意識しておくとよい課題を一つだけ示します。");
+          } else {
+            concern.push("生年月日から、あなたが実際に抱えている悩みを特定することはできません。ここでは、紋譜の組み合わせと現在の区分「" + curStage.name + "」のテーマ「" + curStage.concern_theme + "」を照合し、現在大きくなりやすいテーマを一つだけ示します。");
+          }
+          concern.push("テーマは「" + concernAttr.name_ja + "」の方向――" + ageConcern.direction + "――にあります。" + ageConcern.concern_text);
+          if (concernIsConflict) concern.push("このテーマは、" + concernAttr.axis + "の軸で二つの力がともに強く働く場所に生まれます。どちらか一方だけの問題ではなく、両方が働くこと自体が、迷いや負担の形を作りやすい傾向があります。");
+          else if (counts[concernCode].count >= 3) concern.push("この属性は、三つの主軸すべてに現れる最も強い力です。強く働く力であるからこそ、場面によっては裏側の形も大きくなりやすい、というのがこのテーマの成り立ちです。");
+          else concern.push("この属性は、" + counts[concernCode].sources.map(function (r) { return ROLE_LABEL[r]; }).join("と") + "に重なって現れており、あなたの紋譜の中で強く働いています。日頃は強みとして働く力だからこそ、その裏側がテーマとして浮かび上がります。");
+        } else {
+          concern.push("あなたの紋譜では、特定の属性が際立って優勢という形にはなっていません。そのため、特定の属性の裏側を無理に一つのテーマとして選ぶことはしません。");
+          concern.push("代わりに、現在の区分「" + curStage.name + "」に共通しやすいテーマ――「" + curStage.concern_theme + "」――を、穏やかな形で示します。この時期は「" + curStage.challenge + "」という課題の型が中心になります。あなたの特性は、" + phrase + "という形で、この場面に現れていきます。無理に結論を急がず、場面ごとに自分のペースを確認することが、この時期の手がかりになります。");
+        }
+        chapters.push({ no: "Chapter " + chNo, title: concernTitle, body: concern });
+        chNo++;
+
+        /* 第6章：対処（同じ属性の remedy） */
+        var remedyTitle = isMinor ? "その課題への向き合い方" : "その悩みを乗り越える方法";
+        var remedy = [];
+        if (hasDominant && ageConcern) {
+          remedy.push("前の章で示したテーマに向き合う鍵は、テーマを生んだ属性そのものの中にあります。" + concernAttr.name_ja + "の力を弱めるのではなく、使い方を整えることが、この紋譜における向き合い方です。");
+          remedy.push(ageConcern.remedy_text);
+          remedy.push("これは、" + concernAttr.name_ja + "という性質を抑え込むための方法ではありません。" + concernAttr.strength + "その長所を保ったまま、裏側の形だけを小さくするための調整です。現在の区分「" + curStage.name + "」の場面――" + curStage.scene + "――の中で、無理のない範囲で一度試し、手応えを確かめながら続けてください。");
+        } else {
+          remedy.push("特定の属性に絞った対処ではなく、現在の区分の場面に合わせた一般的な向き合い方を示します。");
+          remedy.push("いまの時期の中心は「" + curStage.scene + "」です。" + phrase + "というあなたの進め方を活かしながら、課題の型である「" + curStage.challenge + "」に対しては、一度に答えを出そうとせず、小さな確認を積み重ねる進め方が合います。核となる" + coreAttr.name_ja + "については、次の実践が支えになります。" + coreAttr.remedy);
+        }
+        chapters.push({ no: "Chapter " + chNo, title: remedyTitle, body: remedy });
+
+        var closing =
+          "生年月日が描く紋は、決まった運命ではなく、持って生まれた力の配置です。属性は優劣ではなく、力の向きを示すものです。いま立っている「" + curStage.name + "」という場面の中で、中心にある" + coreAttr.name_ja + "の力を、無理のない形で使い続けること。それが、この紋譜があなたへ渡す最後の言葉です。";
+        chapters.push({ no: "Closing", title: "あなたへの最後の言葉", body: [closing] });
+
+        return { chapters: chapters, lpData: lpData, sunData: sunData, stageData: stageData, signJa: signJa, counts: counts, reinforced: reinforced, core: core, curStage: curStage, nextStage: nextStage, ageDisclaimer: AGE_STAGES.disclaimer, concernCode: concernCode };
+      }
+
+
+      /* ===== フォーム ===== */
+      var yearEl = document.getElementById("f-year");
+      var monthEl = document.getElementById("f-month");
+      var dayEl = document.getElementById("f-day");
+      var errorEl = document.getElementById("form-error");
+      var resultEl = document.getElementById("result");
+
+      (function fillMonths() {
+        for (var m = 1; m <= 12; m++) {
+          var o = document.createElement("option"); o.value = m; o.textContent = m + "月"; monthEl.appendChild(o);
+        }
+      })();
+      function isLeap(y) { return y % 4 === 0 && (y % 100 !== 0 || y % 400 === 0); }
+      function fillDays(keep) {
+        var m = parseInt(monthEl.value, 10);
+        var yv = yearEl.value.trim();
+        var y = yv === "" ? null : parseInt(yv, 10);
+        var max = 31;
+        if (m) max = (m === 2 && y !== null && !isLeap(y)) ? 28 : DAYS_LEAP[m - 1];
+        var prev = keep ? dayEl.value : "";
+        dayEl.innerHTML = '<option value="">選択してください</option>';
+        for (var d = 1; d <= max; d++) {
+          var o = document.createElement("option"); o.value = d; o.textContent = d + "日"; dayEl.appendChild(o);
+        }
+        if (prev && parseInt(prev, 10) <= max) dayEl.value = prev;
+      }
+      monthEl.addEventListener("change", function () { fillDays(true); });
+      yearEl.addEventListener("change", function () { fillDays(true); });
+      fillDays(false);
+
+      /* 現在日時（Asia/Tokyo）。満年齢・年齢区分・作成日時にだけ使う（運勢周期は作らない）
+         「いま」が必要な箇所は、すべてこの関数を呼ぶこと（供給点はここ1か所だけ） */
+      function tokyoNow() {
+        try { return new Date(new Date().toLocaleString("en-US", { timeZone: "Asia/Tokyo" })); } catch (e) { return new Date(); }
+      }
+      function fullAge(year, month, day, now) {
+        var age = now.getFullYear() - year;
+        var bm = month, bd = day;
+        /* 2月29日生まれは非閏年では3月1日を年齢更新日とする */
+        if (month === 2 && day === 29 && !isLeap(now.getFullYear())) { bm = 3; bd = 1; }
+        var m = now.getMonth() + 1, d = now.getDate();
+        if (m < bm || (m === bm && d < bd)) age -= 1;
+        return age;
+      }
+      function pad2(n) { return (n < 10 ? "0" : "") + n; }
+      function formatNow(now) {
+        return now.getFullYear() + "年" + (now.getMonth() + 1) + "月" + now.getDate() + "日 " + pad2(now.getHours()) + ":" + pad2(now.getMinutes());
+      }
+
+      function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;"); }
+      function traceText(label, steps) { return label + "：" + steps.join(" → "); }
+
+      function draw(year, month, day) {
+        var now = tokyoNow();
+        var chart = computeChart(year, month, day);
+        var age = fullAge(year, month, day, now);
+        var r = buildReading(year, month, day, chart, age);
+        var wd = WEEKDAYS[new Date(Date.UTC(year, month - 1, day)).getUTCDay()];
+        var totalChars = 0;
+        r.chapters.forEach(function (ch) { ch.body.forEach(function (p) { totalChars += p.length; }); });
+
+        var html = '<div class="fade-in">';
+        html += '<article class="doc">';
+        html += '<div class="doc-head"><span class="en">Birthdate Reading</span>' +
+          '<p class="doc-date">' + year + '年<span class="gold">' + month + '月' + day + '日</span>の鑑定書</p>' +
+          '<p class="doc-meta">' + wd + '曜日生まれ ／ 太陽黄経 ' + chart.lon.toFixed(1) + '° ／ 現在 満' + age + '歳 ／ 年齢区分「' + r.curStage.name + '」</p>' +
+          '<p class="doc-meta" style="margin-top:4px; font-size:0.76rem; color:var(--ink-3);">鑑定作成： ' + esc(formatNow(now)) + '</p>' +
+          '<div class="doc-elements">' +
+          '<span>ライフパス <b>' + chart.lp.result + '</b></span>' +
+          '<span>太陽サイン <b>' + esc(r.signJa) + '</b></span>' +
+          '<span>十二運 <b>' + esc(chart.stageName) + '</b>（日柱 ' + esc(chart.dayPillar) + '）</span>' +
+          '</div><div class="doc-head-rule"><i>◆</i></div></div>';
+
+        r.chapters.forEach(function (ch) {
+          html += '<section class="chapter' + (ch.intro ? " intro" : "") + '"><p class="chapter-no">' + ch.no + '</p><h3>' + esc(ch.title) + '</h3>';
+          ch.body.forEach(function (p) { html += "<p>" + esc(p) + "</p>"; });
+          html += "</section>";
+        });
+        html += '<p style="font-size:0.78rem; color:var(--ink-3); line-height:1.9; margin-top:28px; border-top:1px solid var(--line-soft); padding-top:16px;">' + esc(r.ageDisclaimer) + '</p>';
+        html += '<p class="doc-total">全文 約' + totalChars + '字 ／ 同じ生年月日と現在の年齢の組み合わせには、常に同じ鑑定書が返ります</p>';
+        html += "</article>";
+
+        /* 根拠：要素テキストと計算メモ */
+        html += '<div class="evidence"><h3>鑑定の根拠</h3><p>鑑定書は、以下の三つの要素と、その意味属性の集計から組み立てられています。</p>';
+        html += '<div class="ev-card"><p class="ev-role">目的・動機 ― 数秘術</p>' +
+          '<p class="ev-name">ライフパス ' + chart.lp.result + (MASTERS.indexOf(chart.lp.result) !== -1 ? '<span class="sub">マスターナンバー</span>' : "") + '</p>' +
+          '<p class="ev-headline">' + esc(r.lpData.headline) + '</p><p class="ev-text">' + esc(r.lpData.text) + "</p></div>";
+        html += '<div class="ev-card"><p class="ev-role">外界への接し方 ― 西洋占星術</p>' +
+          '<p class="ev-name">' + esc(r.signJa) + '<span class="sub">太陽黄経 ' + chart.lon.toFixed(1) + '°</span></p>' +
+          '<p class="ev-headline">' + esc(r.sunData.headline) + '</p><p class="ev-text">' + esc(r.sunData.text) + "</p></div>";
+        html += '<div class="ev-card"><p class="ev-role">行動の進め方 ― 四柱推命</p>' +
+          '<p class="ev-name">十二運「' + esc(chart.stageName) + '」<span class="sub">日干 ' + esc(chart.dayStem) + ' × 月支 ' + esc(chart.monthBranch) + '</span></p>' +
+          '<p class="ev-headline">' + esc(r.stageData.headline) + '</p><p class="ev-text">' + esc(r.stageData.text) + "</p></div>";
+
+        if (r.reinforced.length) {
+          html += '<div class="ev-card"><p class="ev-role">統合の要点</p><p class="ev-text" style="margin-bottom:8px;">複数の要素に重なって現れ、強化された属性です。属性は優劣ではなく、力の向きを示します。</p><div class="attr-chips">' +
+            r.reinforced.map(function (c) {
+              var src = r.counts[c].sources.map(function (x) { return ROLE_LABEL[x]; }).join("・");
+              return "<span>" + esc(CONTENT.attributes[c].name_ja) + " <b>×" + r.counts[c].count + "</b>（" + esc(src) + "）</span>";
+            }).join("") + "</div></div>";
+        }
+
+        html += '<details class="calc-notes"><summary>計算の根拠（出所）</summary><ul>' +
+          "<li>ライフパス（個別還元方式）： " + esc(traceText("月 " + month, chart.lp.ms)) + " ／ " + esc(traceText("日 " + day, chart.lp.ds)) + " ／ " + esc(traceText("年 " + year, chart.lp.ys)) + " → 合計 " + chart.lp.mc + "＋" + chart.lp.dc + "＋" + chart.lp.yc + "＝" + chart.lp.fs.join(" → ") + "。11と22はマスター数として保持し、33は対象外とします。</li>" +
+          "<li>太陽サイン： 出生日正午（日本時間）の太陽黄経 " + chart.lon.toFixed(2) + "° を近似式（Meeus の略式）で求め、30°区画で判定しました。黄経で判定するため、境界日でも候補併記にはなりませんが、節やサインの変わり目では出生時刻により結果が変わり得ます。</li>" +
+          "<li>日柱： I_day ＝（ユリウス通日 JDN ＋ 49）mod 60 により " + esc(chart.dayPillar) + "。月支は節（太陽黄経315°から30°ごと）により " + esc(chart.monthBranch) + "。十二運は日干 " + esc(chart.dayStem) + " × 月支 " + esc(chart.monthBranch) + " の対応表で「" + esc(chart.stageName) + "」と判定しました。</li>" +
+          "<li>文章の組み立て： 意味属性の集計（出現元と件数を保持）→ 強化の抽出 → 競合は段階分離・条件転換・優先順位の順で解決、という決定的な規則によります。同じ紋譜には同じ文章が返ります。</li>" +
+          "</ul></details>";
+        html += "</div></div>";
+        resultEl.innerHTML = html;
+        document.getElementById("result-section").scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      document.getElementById("draw-form").addEventListener("submit", function (ev) {
+        ev.preventDefault();
+        errorEl.classList.remove("show");
+        var yv = yearEl.value.trim();
+        var year = yv === "" ? null : parseInt(yv, 10);
+        if (year === null || !isFinite(year) || year < 1900 || year > 2100) {
+          errorEl.textContent = "生年は1900〜2100の西暦で入れてください。";
+          errorEl.classList.add("show"); return;
+        }
+        var month = parseInt(monthEl.value, 10);
+        var day = parseInt(dayEl.value, 10);
+        if (!month || !day) {
+          errorEl.textContent = "月と日を選択してください。";
+          errorEl.classList.add("show"); return;
+        }
+        if (month === 2 && day === 29 && !isLeap(year)) {
+          errorEl.textContent = year + "年は閏年ではないため、2月29日は存在しません。";
+          errorEl.classList.add("show"); return;
+        }
+        var birthDate = new Date(year, month - 1, day);
+        var pageNow = tokyoNow();
+        var today = new Date(pageNow.getFullYear(), pageNow.getMonth(), pageNow.getDate());
+        if (birthDate > today) {
+          errorEl.textContent = "生年月日が未来になっています。今日以前の日付を入れてください。";
+          errorEl.classList.add("show"); return;
+        }
+        draw(year, month, day);
+      });
+
+      Array.prototype.forEach.call(document.querySelectorAll("[data-sample]"), function (btn) {
+        btn.addEventListener("click", function () {
+          var parts = btn.getAttribute("data-sample").split("-");
+          errorEl.classList.remove("show");
+          yearEl.value = parts[0];
+          monthEl.value = parseInt(parts[1], 10);
+          fillDays(false); dayEl.value = parseInt(parts[2], 10);
+          draw(parseInt(parts[0], 10), parseInt(parts[1], 10), parseInt(parts[2], 10));
+        });
+      });
+    </script>
+
+  
+    <!-- AD SLOT 3: 鑑定書の第3章の後へ差し込む枠（生成された章を監視して1度だけ挿入する） -->
+    <script>
+      (function () {
+        var result = document.getElementById("result");
+        if (!result || !window.MutationObserver) return;
+        var done = false;
+        var observer = new MutationObserver(function () {
+          if (done) return;
+          var chapters = result.querySelectorAll(".chapter");
+          if (chapters.length >= 3) {
+            var slot = document.createElement("div");
+            slot.className = "ad-slot";
+            slot.setAttribute("data-ad-slot", "in-reading");
+            chapters[2].after(slot);
+            done = true;
+            observer.disconnect();
+          }
+        });
+        observer.observe(result, { childList: true });
+      })();
+    </script>
+  </body>
+</html>

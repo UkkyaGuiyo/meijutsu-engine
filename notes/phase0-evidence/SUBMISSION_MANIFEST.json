@@ -1,0 +1,270 @@
+{
+  "package": "年月日紋譜 Phase 0 基準成果物 証拠一式 (phase0-evidence)",
+  "created": "2026-12-11",
+  "purpose": "EVP/1-20261211-455 R455-1 への対応。基準成果物の実物を、基準マニフェストの記載と照合可能な形で提出するために梱包した複製一式。原本は変更していない。",
+  "source_manifest": {
+    "path": "notes/phase0-baseline/manifest.json",
+    "size_bytes": 6467,
+    "sha256": "9756b195ac2d9a143b0c3657889bb75cc1d48391a3b8d14fd4d9f69cd875b88a"
+  },
+  "verification_method": "梱包後の全ファイルについてサイズと SHA-256 を実測し、基準マニフェスト (target_files / artifacts) の記載値と照合した。manifest.json 自体は原本とのバイト同一性で照合した。",
+  "files": [
+    {
+      "path": "phase0-evidence/site/index.html",
+      "kind": "target_file",
+      "size_bytes": 135191,
+      "sha256": "1288e48ec2f913d73c0e7f5393886eab45efe970e70dd21675e2925b69aab284",
+      "manifest_recorded_size_bytes": 135191,
+      "manifest_recorded_sha256": "1288e48ec2f913d73c0e7f5393886eab45efe970e70dd21675e2925b69aab284",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/reading/content_data.json",
+      "kind": "target_file",
+      "size_bytes": 79422,
+      "sha256": "fc0e7b2c634ab85adf31206f795f3bdfd79b365dbb08117cccaf20a574574c9d",
+      "manifest_recorded_size_bytes": 79422,
+      "manifest_recorded_sha256": "fc0e7b2c634ab85adf31206f795f3bdfd79b365dbb08117cccaf20a574574c9d",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/reproduce_baseline.mjs",
+      "kind": "baseline_artifact",
+      "size_bytes": 6827,
+      "sha256": "afbe3b68891386a2330587a669d39071cf2c67e191988726846be09a59ce0569",
+      "manifest_recorded_size_bytes": 6827,
+      "manifest_recorded_sha256": "afbe3b68891386a2330587a669d39071cf2c67e191988726846be09a59ce0569",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/fixtures/G1.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 262,
+      "sha256": "d455d0b826dffa54e475f2165421e9c0626b48a88fc298cadd5a5a87334a4195",
+      "manifest_recorded_size_bytes": 262,
+      "manifest_recorded_sha256": "d455d0b826dffa54e475f2165421e9c0626b48a88fc298cadd5a5a87334a4195",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/fixtures/G2.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 277,
+      "sha256": "4ca82b2af8b15eb5173ed0fcade164dbc80a83bc4dbf0d739a2208c01f112b86",
+      "manifest_recorded_size_bytes": 277,
+      "manifest_recorded_sha256": "4ca82b2af8b15eb5173ed0fcade164dbc80a83bc4dbf0d739a2208c01f112b86",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/fixtures/G3.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 280,
+      "sha256": "3ac9d91aa49e75f022120b73eee8f7e86a0e15840ecfcf62382cc8058a6406c5",
+      "manifest_recorded_size_bytes": 280,
+      "manifest_recorded_sha256": "3ac9d91aa49e75f022120b73eee8f7e86a0e15840ecfcf62382cc8058a6406c5",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/fixtures/G4.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 259,
+      "sha256": "c608b711be537e4a063990f313a9aaa4e11e69908bbf90147be2b8110d37c394",
+      "manifest_recorded_size_bytes": 259,
+      "manifest_recorded_sha256": "c608b711be537e4a063990f313a9aaa4e11e69908bbf90147be2b8110d37c394",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/fixtures/G5.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 288,
+      "sha256": "9c67d6b4ef3f615c68bcd6d42cfd73e753e90a960a420406c3a8bdc99ffdcd8b",
+      "manifest_recorded_size_bytes": 288,
+      "manifest_recorded_sha256": "9c67d6b4ef3f615c68bcd6d42cfd73e753e90a960a420406c3a8bdc99ffdcd8b",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/fixtures/G6.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 258,
+      "sha256": "274ae27350949955804e4bb2b8e35ad54b7f93ff882dda6106ab3b1f9b06db7c",
+      "manifest_recorded_size_bytes": 258,
+      "manifest_recorded_sha256": "274ae27350949955804e4bb2b8e35ad54b7f93ff882dda6106ab3b1f9b06db7c",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/fixtures/G7.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 264,
+      "sha256": "d293ff725d2d8479afb9b42a254fb1d8eebc8e818fb70ce1091add06b92eb35a",
+      "manifest_recorded_size_bytes": 264,
+      "manifest_recorded_sha256": "d293ff725d2d8479afb9b42a254fb1d8eebc8e818fb70ce1091add06b92eb35a",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G1.reading.txt",
+      "kind": "baseline_artifact",
+      "size_bytes": 8972,
+      "sha256": "7bfbd2acd88286ce837e804c62beb19cefc21f061ee9285b9f1f98873dd32dcb",
+      "manifest_recorded_size_bytes": 8972,
+      "manifest_recorded_sha256": "7bfbd2acd88286ce837e804c62beb19cefc21f061ee9285b9f1f98873dd32dcb",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G1.result.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 12256,
+      "sha256": "68e9e97f89692d262948a2135fcb170a3117da25306935099d333c3371cb93b2",
+      "manifest_recorded_size_bytes": 12256,
+      "manifest_recorded_sha256": "68e9e97f89692d262948a2135fcb170a3117da25306935099d333c3371cb93b2",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G2.reading.txt",
+      "kind": "baseline_artifact",
+      "size_bytes": 9442,
+      "sha256": "9b85cbf97719597db9cc2994ad1f35c2403afc19798b02acef186da54a989b43",
+      "manifest_recorded_size_bytes": 9442,
+      "manifest_recorded_sha256": "9b85cbf97719597db9cc2994ad1f35c2403afc19798b02acef186da54a989b43",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G2.result.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 13318,
+      "sha256": "13dca22119b7160fb2078713967273cb265f03f44a78c88f0d32cd95e7c0f637",
+      "manifest_recorded_size_bytes": 13318,
+      "manifest_recorded_sha256": "13dca22119b7160fb2078713967273cb265f03f44a78c88f0d32cd95e7c0f637",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G3.reading.txt",
+      "kind": "baseline_artifact",
+      "size_bytes": 8978,
+      "sha256": "769bc64f2dd5e6d270f6b82bec3c1b805a9dde9106c9cf792ea07bd753ecc270",
+      "manifest_recorded_size_bytes": 8978,
+      "manifest_recorded_sha256": "769bc64f2dd5e6d270f6b82bec3c1b805a9dde9106c9cf792ea07bd753ecc270",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G3.result.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 12315,
+      "sha256": "c0d7d45aae7046846a2315f3c663f39d0434563c874cd70648f43d3b98fac9f6",
+      "manifest_recorded_size_bytes": 12315,
+      "manifest_recorded_sha256": "c0d7d45aae7046846a2315f3c663f39d0434563c874cd70648f43d3b98fac9f6",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G4.reading.txt",
+      "kind": "baseline_artifact",
+      "size_bytes": 8627,
+      "sha256": "3a638683ccdc873fb325cb7353d4c01753f7e277fb933dd5b3ff886d2c4e5a4d",
+      "manifest_recorded_size_bytes": 8627,
+      "manifest_recorded_sha256": "3a638683ccdc873fb325cb7353d4c01753f7e277fb933dd5b3ff886d2c4e5a4d",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G4.result.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 13166,
+      "sha256": "ef70cd91459078f1d8cc4b9b0eda1f741a68af5267d059d030922e998041cfc7",
+      "manifest_recorded_size_bytes": 13166,
+      "manifest_recorded_sha256": "ef70cd91459078f1d8cc4b9b0eda1f741a68af5267d059d030922e998041cfc7",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G5.reading.txt",
+      "kind": "baseline_artifact",
+      "size_bytes": 9549,
+      "sha256": "e3f842afc04b00bf8a0ba4caf798f2e4030dc0cb73e9fadc61d7f9cc35df741a",
+      "manifest_recorded_size_bytes": 9549,
+      "manifest_recorded_sha256": "e3f842afc04b00bf8a0ba4caf798f2e4030dc0cb73e9fadc61d7f9cc35df741a",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G5.result.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 15363,
+      "sha256": "36177c2e648a791fa02e4c9a4fc5e517db0af8f193361650879244023fc22e4d",
+      "manifest_recorded_size_bytes": 15363,
+      "manifest_recorded_sha256": "36177c2e648a791fa02e4c9a4fc5e517db0af8f193361650879244023fc22e4d",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G6.reading.txt",
+      "kind": "baseline_artifact",
+      "size_bytes": 7539,
+      "sha256": "e2891793504f1cf75699e1871d9ab9c50fc73afe40a36cda6f2782e735885e7e",
+      "manifest_recorded_size_bytes": 7539,
+      "manifest_recorded_sha256": "e2891793504f1cf75699e1871d9ab9c50fc73afe40a36cda6f2782e735885e7e",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G6.result.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 12535,
+      "sha256": "4029f4eef0803af4471b642b523e7785f7e307c36c84ddbca58709f871328f11",
+      "manifest_recorded_size_bytes": 12535,
+      "manifest_recorded_sha256": "4029f4eef0803af4471b642b523e7785f7e307c36c84ddbca58709f871328f11",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G7.reading.txt",
+      "kind": "baseline_artifact",
+      "size_bytes": 9770,
+      "sha256": "9c7434d18a674e477ca3a3c4f830aa742db8ee87ec5f747882ae56bdcc1e13c0",
+      "manifest_recorded_size_bytes": 9770,
+      "manifest_recorded_sha256": "9c7434d18a674e477ca3a3c4f830aa742db8ee87ec5f747882ae56bdcc1e13c0",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/expected/G7.result.json",
+      "kind": "baseline_artifact",
+      "size_bytes": 14294,
+      "sha256": "97f6a6b204a7406376f1ddf1c9d61f6c581a5bf8664f0b1700015d8c8f3ce128",
+      "manifest_recorded_size_bytes": 14294,
+      "manifest_recorded_sha256": "97f6a6b204a7406376f1ddf1c9d61f6c581a5bf8664f0b1700015d8c8f3ce128",
+      "verification_basis": "baseline_manifest",
+      "match": true
+    },
+    {
+      "path": "phase0-evidence/notes/phase0-baseline/manifest.json",
+      "kind": "baseline_manifest",
+      "size_bytes": 6467,
+      "sha256": "9756b195ac2d9a143b0c3657889bb75cc1d48391a3b8d14fd4d9f69cd875b88a",
+      "manifest_recorded_size_bytes": null,
+      "manifest_recorded_sha256": null,
+      "verification_basis": "identical_to_original",
+      "match": true
+    }
+  ],
+  "total_files": 25,
+  "all_match": true,
+  "reproduction_check": {
+    "command": "node notes/phase0-baseline/reproduce_baseline.mjs （梱包先 phase0-evidence 内の複製で実行、検証モード）",
+    "result": "G1〜G7 の result / reading が全件 MATCH、終了コード 0",
+    "note": "梱包した複製一式だけを用いても基準出力が再現できることを確認した。"
+  }
+}

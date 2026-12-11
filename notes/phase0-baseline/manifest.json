@@ -1,0 +1,146 @@
+{
+  "package": "年月日紋譜 Phase 0 基準成果物 (phase0-baseline)",
+  "created": "2026-12-11",
+  "purpose": "現行サイトの計算・統合・文章生成の出力を、再実行可能な形で固定した回帰試験の正本。EVP/1-20261211-454 R454-1 への対応として作成。",
+  "target_files": [
+    {
+      "path": "site/index.html",
+      "size_bytes": 135191,
+      "sha256": "1288e48ec2f913d73c0e7f5393886eab45efe970e70dd21675e2925b69aab284"
+    },
+    {
+      "path": "reading/content_data.json",
+      "size_bytes": 79422,
+      "sha256": "fc0e7b2c634ab85adf31206f795f3bdfd79b365dbb08117cccaf20a574574c9d"
+    }
+  ],
+  "vcs": {
+    "git": "not_a_git_repository",
+    "note": "meijutsu-engine ディレクトリは git リポジトリではないため、コミット SHA は存在しない。対象ファイルの同一性はサイズと SHA-256 で固定する。"
+  },
+  "environment": {
+    "node": "v24.22.1",
+    "platform": "Linux-7.0.0-56-generic-x86_64-with-glibc2.39",
+    "timezone_forced": "Asia/Tokyo (process.env.TZ をスクリプト内で設定)"
+  },
+  "reference_supply_rule": {
+    "reference_date": "2026-12-11",
+    "now_supplied": "2026-12-11T12:00:00+09:00",
+    "rule": "年齢・年齢区分は基準日 2026-12-11 (Asia/Tokyo) で固定する。サイトの唯一の現在日時供給点 tokyoNow() へ渡る値は、再現スクリプトが Date の無引数生成と Date.now() を 2026-12-11T12:00:00+09:00 の固定瞬間へ差し替えることで供給する。ページが表示する鑑定作成日時は 2026年12月11日 12:00 になる。サイト側の関数は一切変更しない。"
+  },
+  "reading_txt_rendering_rule": "各章は見出し行「【{no}】{title}」の後に段落を空行区切りで並べる。章と章の間も空行で区切る。ファイル末尾は改行1つ。",
+  "result_json_fields": "計算要素 (elements)、属性と出現元 (attribute_counts)、属性の並び順 (sorted_attributes)、核 (core)、競合判定と解決類型 (conflicts: D_stage_separation / C_condition_switch / F_priority / G_undefined)、悩み・対処の選択 (concern)、章構成 (chapters)、本文全文 (expected/*.reading.txt 側)。total_chars_body はサイトの draw() と同じ定義 (全章の段落文字数の合計)。",
+  "verify_command": "node notes/phase0-baseline/reproduce_baseline.mjs  (全件 MATCH で終了コード 0)",
+  "artifacts": [
+    {
+      "path": "notes/phase0-baseline/reproduce_baseline.mjs",
+      "size_bytes": 6827,
+      "sha256": "afbe3b68891386a2330587a669d39071cf2c67e191988726846be09a59ce0569"
+    },
+    {
+      "path": "notes/phase0-baseline/fixtures/G1.json",
+      "size_bytes": 262,
+      "sha256": "d455d0b826dffa54e475f2165421e9c0626b48a88fc298cadd5a5a87334a4195"
+    },
+    {
+      "path": "notes/phase0-baseline/fixtures/G2.json",
+      "size_bytes": 277,
+      "sha256": "4ca82b2af8b15eb5173ed0fcade164dbc80a83bc4dbf0d739a2208c01f112b86"
+    },
+    {
+      "path": "notes/phase0-baseline/fixtures/G3.json",
+      "size_bytes": 280,
+      "sha256": "3ac9d91aa49e75f022120b73eee8f7e86a0e15840ecfcf62382cc8058a6406c5"
+    },
+    {
+      "path": "notes/phase0-baseline/fixtures/G4.json",
+      "size_bytes": 259,
+      "sha256": "c608b711be537e4a063990f313a9aaa4e11e69908bbf90147be2b8110d37c394"
+    },
+    {
+      "path": "notes/phase0-baseline/fixtures/G5.json",
+      "size_bytes": 288,
+      "sha256": "9c67d6b4ef3f615c68bcd6d42cfd73e753e90a960a420406c3a8bdc99ffdcd8b"
+    },
+    {
+      "path": "notes/phase0-baseline/fixtures/G6.json",
+      "size_bytes": 258,
+      "sha256": "274ae27350949955804e4bb2b8e35ad54b7f93ff882dda6106ab3b1f9b06db7c"
+    },
+    {
+      "path": "notes/phase0-baseline/fixtures/G7.json",
+      "size_bytes": 264,
+      "sha256": "d293ff725d2d8479afb9b42a254fb1d8eebc8e818fb70ce1091add06b92eb35a"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G1.reading.txt",
+      "size_bytes": 8972,
+      "sha256": "7bfbd2acd88286ce837e804c62beb19cefc21f061ee9285b9f1f98873dd32dcb"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G1.result.json",
+      "size_bytes": 12256,
+      "sha256": "68e9e97f89692d262948a2135fcb170a3117da25306935099d333c3371cb93b2"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G2.reading.txt",
+      "size_bytes": 9442,
+      "sha256": "9b85cbf97719597db9cc2994ad1f35c2403afc19798b02acef186da54a989b43"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G2.result.json",
+      "size_bytes": 13318,
+      "sha256": "13dca22119b7160fb2078713967273cb265f03f44a78c88f0d32cd95e7c0f637"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G3.reading.txt",
+      "size_bytes": 8978,
+      "sha256": "769bc64f2dd5e6d270f6b82bec3c1b805a9dde9106c9cf792ea07bd753ecc270"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G3.result.json",
+      "size_bytes": 12315,
+      "sha256": "c0d7d45aae7046846a2315f3c663f39d0434563c874cd70648f43d3b98fac9f6"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G4.reading.txt",
+      "size_bytes": 8627,
+      "sha256": "3a638683ccdc873fb325cb7353d4c01753f7e277fb933dd5b3ff886d2c4e5a4d"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G4.result.json",
+      "size_bytes": 13166,
+      "sha256": "ef70cd91459078f1d8cc4b9b0eda1f741a68af5267d059d030922e998041cfc7"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G5.reading.txt",
+      "size_bytes": 9549,
+      "sha256": "e3f842afc04b00bf8a0ba4caf798f2e4030dc0cb73e9fadc61d7f9cc35df741a"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G5.result.json",
+      "size_bytes": 15363,
+      "sha256": "36177c2e648a791fa02e4c9a4fc5e517db0af8f193361650879244023fc22e4d"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G6.reading.txt",
+      "size_bytes": 7539,
+      "sha256": "e2891793504f1cf75699e1871d9ab9c50fc73afe40a36cda6f2782e735885e7e"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G6.result.json",
+      "size_bytes": 12535,
+      "sha256": "4029f4eef0803af4471b642b523e7785f7e307c36c84ddbca58709f871328f11"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G7.reading.txt",
+      "size_bytes": 9770,
+      "sha256": "9c7434d18a674e477ca3a3c4f830aa742db8ee87ec5f747882ae56bdcc1e13c0"
+    },
+    {
+      "path": "notes/phase0-baseline/expected/G7.result.json",
+      "size_bytes": 14294,
+      "sha256": "97f6a6b204a7406376f1ddf1c9d61f6c581a5bf8664f0b1700015d8c8f3ce128"
+    }
+  ]
+}
