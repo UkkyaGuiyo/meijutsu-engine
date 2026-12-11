@@ -1,0 +1,1172 @@
+{
+  "purpose": "要素→属性の写像規則の目録。解釈規則 ID は「1つの計算要素が1つの意味属性を出力する写像の1件」を1単位として付番する（改訂補遺 改訂3 §3.6）。",
+  "rule_id_format": "attribute_map.<source_feature_id>.<element_key>.<attribute_id>",
+  "source": {
+    "file": "phase1/data/content/content_data.json",
+    "note": "element_texts の attributes 配列から機械生成する。掲載順は正本 JSON の配列順を維持する。"
+  },
+  "version": "1.0",
+  "count": 116,
+  "rules": [
+    {
+      "rule_id": "attribute_map.life_path.1.LEAD",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "1",
+      "attribute_id": "LEAD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.1.BOLD",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "1",
+      "attribute_id": "BOLD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.1.BURST",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "1",
+      "attribute_id": "BURST",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.1.CHANGE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "1",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.2.COOP",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "2",
+      "attribute_id": "COOP",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.2.OBSERVE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "2",
+      "attribute_id": "OBSERVE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.2.REFLECT",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "2",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.2.SOCIAL",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "2",
+      "attribute_id": "SOCIAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.3.EXPRESS",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "3",
+      "attribute_id": "EXPRESS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.3.SOCIAL",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "3",
+      "attribute_id": "SOCIAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.3.BURST",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "3",
+      "attribute_id": "BURST",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.3.CHANGE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "3",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.4.PLAN",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "4",
+      "attribute_id": "PLAN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.4.CAUTIOUS",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "4",
+      "attribute_id": "CAUTIOUS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.4.SUSTAIN",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "4",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.4.STABLE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "4",
+      "attribute_id": "STABLE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.5.CHANGE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "5",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.5.BOLD",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "5",
+      "attribute_id": "BOLD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.5.RESPOND",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "5",
+      "attribute_id": "RESPOND",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.5.EXPLORE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "5",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.6.COOP",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "6",
+      "attribute_id": "COOP",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.6.PRACTICAL",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "6",
+      "attribute_id": "PRACTICAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.6.SUSTAIN",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "6",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.6.STABLE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "6",
+      "attribute_id": "STABLE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.7.EXPLORE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "7",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.7.REFLECT",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "7",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.7.OBSERVE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "7",
+      "attribute_id": "OBSERVE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.7.CAUTIOUS",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "7",
+      "attribute_id": "CAUTIOUS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.8.LEAD",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "8",
+      "attribute_id": "LEAD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.8.PRACTICAL",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "8",
+      "attribute_id": "PRACTICAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.8.PLAN",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "8",
+      "attribute_id": "PLAN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.8.BOLD",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "8",
+      "attribute_id": "BOLD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.9.COOP",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "9",
+      "attribute_id": "COOP",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.9.EXPLORE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "9",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.9.REFLECT",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "9",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.9.CHANGE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "9",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.11.EXPLORE",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "11",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.11.EXPRESS",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "11",
+      "attribute_id": "EXPRESS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.11.REFLECT",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "11",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.11.SOCIAL",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "11",
+      "attribute_id": "SOCIAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.22.PLAN",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "22",
+      "attribute_id": "PLAN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.22.PRACTICAL",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "22",
+      "attribute_id": "PRACTICAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.22.SUSTAIN",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "22",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.life_path.22.LEAD",
+      "source_system_id": "numerology",
+      "source_feature_id": "life_path",
+      "element_key": "22",
+      "attribute_id": "LEAD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.aries.LEAD",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "aries",
+      "attribute_id": "LEAD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.aries.BOLD",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "aries",
+      "attribute_id": "BOLD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.aries.BURST",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "aries",
+      "attribute_id": "BURST",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.taurus.STABLE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "taurus",
+      "attribute_id": "STABLE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.taurus.SUSTAIN",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "taurus",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.taurus.CAUTIOUS",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "taurus",
+      "attribute_id": "CAUTIOUS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.gemini.EXPLORE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "gemini",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.gemini.RESPOND",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "gemini",
+      "attribute_id": "RESPOND",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.gemini.EXPRESS",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "gemini",
+      "attribute_id": "EXPRESS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.cancer.COOP",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "cancer",
+      "attribute_id": "COOP",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.cancer.REFLECT",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "cancer",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.cancer.STABLE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "cancer",
+      "attribute_id": "STABLE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.leo.LEAD",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "leo",
+      "attribute_id": "LEAD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.leo.EXPRESS",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "leo",
+      "attribute_id": "EXPRESS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.leo.BOLD",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "leo",
+      "attribute_id": "BOLD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.virgo.OBSERVE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "virgo",
+      "attribute_id": "OBSERVE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.virgo.PLAN",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "virgo",
+      "attribute_id": "PLAN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.virgo.CAUTIOUS",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "virgo",
+      "attribute_id": "CAUTIOUS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.libra.COOP",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "libra",
+      "attribute_id": "COOP",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.libra.SOCIAL",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "libra",
+      "attribute_id": "SOCIAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.libra.PLAN",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "libra",
+      "attribute_id": "PLAN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.scorpio.REFLECT",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "scorpio",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.scorpio.EXPLORE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "scorpio",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.scorpio.SUSTAIN",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "scorpio",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.sagittarius.EXPLORE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "sagittarius",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.sagittarius.CHANGE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "sagittarius",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.sagittarius.BOLD",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "sagittarius",
+      "attribute_id": "BOLD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.capricorn.PLAN",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "capricorn",
+      "attribute_id": "PLAN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.capricorn.PRACTICAL",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "capricorn",
+      "attribute_id": "PRACTICAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.capricorn.SUSTAIN",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "capricorn",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.aquarius.CHANGE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "aquarius",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.aquarius.EXPLORE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "aquarius",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.aquarius.LEAD",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "aquarius",
+      "attribute_id": "LEAD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.pisces.OBSERVE",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "pisces",
+      "attribute_id": "OBSERVE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.pisces.COOP",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "pisces",
+      "attribute_id": "COOP",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.sun_sign.pisces.REFLECT",
+      "source_system_id": "western",
+      "source_feature_id": "sun_sign",
+      "element_key": "pisces",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.chosei.EXPLORE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "chosei",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.chosei.SUSTAIN",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "chosei",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.chosei.CHANGE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "chosei",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.mokuyoku.RESPOND",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "mokuyoku",
+      "attribute_id": "RESPOND",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.mokuyoku.CHANGE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "mokuyoku",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.mokuyoku.EXPRESS",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "mokuyoku",
+      "attribute_id": "EXPRESS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.kantai.EXPRESS",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "kantai",
+      "attribute_id": "EXPRESS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.kantai.LEAD",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "kantai",
+      "attribute_id": "LEAD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.kantai.SOCIAL",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "kantai",
+      "attribute_id": "SOCIAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.kenroku.SUSTAIN",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "kenroku",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.kenroku.PRACTICAL",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "kenroku",
+      "attribute_id": "PRACTICAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.kenroku.STABLE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "kenroku",
+      "attribute_id": "STABLE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.teio.LEAD",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "teio",
+      "attribute_id": "LEAD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.teio.BOLD",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "teio",
+      "attribute_id": "BOLD",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.teio.BURST",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "teio",
+      "attribute_id": "BURST",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.sui.CAUTIOUS",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "sui",
+      "attribute_id": "CAUTIOUS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.sui.OBSERVE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "sui",
+      "attribute_id": "OBSERVE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.sui.PLAN",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "sui",
+      "attribute_id": "PLAN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.byo.REFLECT",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "byo",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.byo.OBSERVE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "byo",
+      "attribute_id": "OBSERVE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.byo.CAUTIOUS",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "byo",
+      "attribute_id": "CAUTIOUS",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.shi.PLAN",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "shi",
+      "attribute_id": "PLAN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.shi.REFLECT",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "shi",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.shi.STABLE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "shi",
+      "attribute_id": "STABLE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.bo.SUSTAIN",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "bo",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.bo.REFLECT",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "bo",
+      "attribute_id": "REFLECT",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.bo.PRACTICAL",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "bo",
+      "attribute_id": "PRACTICAL",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.zetsu.CHANGE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "zetsu",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.zetsu.RESPOND",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "zetsu",
+      "attribute_id": "RESPOND",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.zetsu.BURST",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "zetsu",
+      "attribute_id": "BURST",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.tai.EXPLORE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "tai",
+      "attribute_id": "EXPLORE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.tai.OBSERVE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "tai",
+      "attribute_id": "OBSERVE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.tai.CHANGE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "tai",
+      "attribute_id": "CHANGE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.yo.COOP",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "yo",
+      "attribute_id": "COOP",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.yo.SUSTAIN",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "yo",
+      "attribute_id": "SUSTAIN",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    },
+    {
+      "rule_id": "attribute_map.twelve_stage.yo.STABLE",
+      "source_system_id": "four_pillars",
+      "source_feature_id": "twelve_stage",
+      "element_key": "yo",
+      "attribute_id": "STABLE",
+      "publication_permission": "INTEGRATION_ALLOWED",
+      "integration_permission": "allowed",
+      "basis": "改訂補遺 改訂1 §1.3 の継承範囲（現行データの要素→属性の写像）。現行サイトで実際に使用されている写像のみを登録する。"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "built_at": "2026-12-11",
+  "scope": "phase1/dist/ (all files) and the canonical content payloads bundled into it (content data, interpretation rules, registry subset)",
+  "files_checked": [
+    "assets/app.mjs",
+    "assets/data.mjs",
+    "assets/src/calc/index.mjs",
+    "assets/src/contracts/birth_input.mjs",
+    "assets/src/contracts/calculation_result.mjs",
+    "assets/src/contracts/common.mjs",
+    "assets/src/contracts/index.mjs",
+    "assets/src/contracts/integration_result.mjs",
+    "assets/src/contracts/interpretation_evidence.mjs",
+    "assets/src/contracts/localized_report.mjs",
+    "assets/src/contracts/narrative_plan.mjs",
+    "assets/src/data_sources.mjs",
+    "assets/src/monpu/age_context.mjs",
+    "assets/src/monpu/basic.mjs",
+    "assets/src/narrative/index.mjs",
+    "assets/src/permission/contamination.mjs",
+    "assets/src/permission/index.mjs",
+    "assets/src/permission/inherited_attribute_map_rules.mjs",
+    "assets/src/report/en.mjs",
+    "assets/src/report/ja.mjs",
+    "assets/src/report/plan_references.mjs",
+    "assets/src/ui/page.mjs",
+    "en/index.html",
+    "index.html"
+  ],
+  "findings": [],
+  "ok": true
+}

@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="ja"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>年月日紋譜 ― 生年月日から読む鑑定書</title>
+<meta name="description" content="生年月日から、紋譜命術の基本式による鑑定書を作成します。計算はブラウザ内で完結し、生年月日はURLに含まれません。">
+<link rel="alternate" hreflang="ja" href="/">
+<link rel="alternate" hreflang="en" href="/en/">
+<link rel="alternate" hreflang="x-default" href="/">
+<style>
+  :root { color-scheme: light; }
+  body { font-family: system-ui, sans-serif; margin: 0; color: #222; background: #faf8f4; }
+  header, main, footer { max-width: 880px; margin: 0 auto; padding: 1rem 1.25rem; }
+  header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #ddd; }
+  .brand { font-size: 1.4rem; font-weight: 700; letter-spacing: .08em; }
+  .brand-note { color: #666; font-size: .85rem; margin-left: .5rem; }
+  h1 { font-size: 1.6rem; }
+  form { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; }
+  .notice { color: #555; font-size: .85rem; }
+  section.layer { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border-bottom: 1px solid #eee; text-align: left; padding: .35rem .5rem; vertical-align: top; }
+  .chips span { display: inline-block; border: 1px solid #bbb; border-radius: 999px; padding: .1rem .6rem; margin: .15rem; font-size: .85rem; }
+  details { margin: .5rem 0; }
+  footer { color: #666; font-size: .8rem; }
+  button { font-size: 1rem; padding: .5rem 1.2rem; }
+  input[type="date"] { font-size: 1rem; padding: .4rem; }
+  .crest { text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <div><span class="brand">年月日紋譜</span><span class="brand-note">紋譜命術（仮称）・基本式</span></div>
+  <nav><a href="./en/">English</a></nav>
+</header>
+<main>
+  <h1>生年月日は、一つの紋を描きます。</h1>
+  <p>数秘術のライフパス、西洋占星術の太陽サイン、四柱推命の十二運――三つの計算結果を、意味の属性を通じて一人の人物として統合し、鑑定書の形で読み解きます。</p>
+  <form id="birth-form" method="post" action="#">
+    <h2>鑑定書を作成する</h2>
+    <p>生年月日を入れると、その場で計算し、鑑定書を作成します。計算はこのページの中で完結し、入力がどこかへ送られることはありません。</p>
+    <label for="birth-date">生年月日</label>
+    <input id="birth-date" name="birth-date" type="date" required="">
+    <button type="submit">鑑定書を作成する</button>
+    <p class="notice">厳密モードは未実装です。Phase 1 では互換モード（現行サイトと同じ計算）だけを提供します。</p>
+    <p class="notice">入力した生年月日は、このブラウザの中だけで計算に使われます。URL・解析・広告パラメータ・外部ログへは送られません。</p>
+  </form>
+  <div id="result" aria-live="polite">
+    <p>まだ鑑定書は作成されていません。上の欄に生年月日を入れてください。</p>
+  </div>
+</main>
+<footer><p>この鑑定書は、紋譜の計算結果に基づく自己理解のための読み物です。医療・法律・投資などの専門的な判断の代わりにはなりません。</p></footer>
+<script type="module" src="./assets/app.mjs"></script>
+
+
+</body></html>

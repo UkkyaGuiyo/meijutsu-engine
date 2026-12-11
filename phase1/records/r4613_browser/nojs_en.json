@@ -1,0 +1,38 @@
+{
+  "scenario": "nojs",
+  "lang": "en",
+  "pageUrl": "http://127.0.0.1:4173/en/",
+  "requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/en/",
+      "type": "Document",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "type": "Image",
+      "status": 200
+    }
+  ],
+  "failedRequests": [],
+  "exceptions": [],
+  "console": [],
+  "logEntries": [],
+  "checks": {
+    "formOuterHTML": "<form id=\"birth-form\" method=\"post\" action=\"#\"> <h2>Create your reading</h2> <p>Enter your date of birth, and the reading is calculated and created on the spot. Calculation is completed within this page, and the input is not sent anywhere.</p> <label for=\"birth-date\">Date of birth</label> <input id=\"birth-date\" type=\"date\" required=\"\" disabled=\"\"> <button id=\"birth-submit\" type=\"submit\" disabled=\"\">Create the reading</button> <p class=\"notice\">Strict mode is not implemented. In Phase 1, only compatibility mode (the same calculation as the current site) is provided.</p> <p class=\"notice\">The da",
+    "inputDisabledAttr": true,
+    "buttonDisabledAttr": true,
+    "inputHasNoName": true
+  },
+  "notes": [],
+  "summary": {
+    "totalRequests": 2,
+    "nonGetRequests": [],
+    "externalRequests": [],
+    "urlsContainingBirthDate": [],
+    "exceptionCount": 0,
+    "consoleCount": 0
+  }
+}

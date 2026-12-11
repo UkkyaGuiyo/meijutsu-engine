@@ -1,0 +1,225 @@
+{
+  "purpose": "サイト実装内にのみ存在した定義の正本。凍結正本 site/index.html の実装内定義を抽出し、Phase 1 系統の正本として一か所に定めたもの（U2-08）。値の変更は行っていない。",
+  "source": {
+    "file": "site/index.html",
+    "sha256": "1288e48ec2f913d73c0e7f5393886eab45efe970e70dd21675e2925b69aab284",
+    "note": "抽出は移行スクリプト（build/migrate_content.mjs）が凍結正本を無変更で評価して行う。--check で再抽出と比較できる。"
+  },
+  "version": "1.0",
+  "stage_relevance": {
+    "S0": [
+      "SUSTAIN",
+      "STABLE",
+      "RESPOND",
+      "COOP"
+    ],
+    "S1": [
+      "SOCIAL",
+      "EXPRESS",
+      "COOP",
+      "OBSERVE"
+    ],
+    "S2": [
+      "SOCIAL",
+      "CAUTIOUS",
+      "REFLECT",
+      "EXPRESS"
+    ],
+    "S3": [
+      "EXPLORE",
+      "CAUTIOUS",
+      "PLAN",
+      "BOLD"
+    ],
+    "S4": [
+      "COOP",
+      "STABLE",
+      "PRACTICAL",
+      "SUSTAIN",
+      "PLAN"
+    ],
+    "S5": [
+      "LEAD",
+      "COOP",
+      "SUSTAIN",
+      "PLAN"
+    ],
+    "S6": [
+      "STABLE",
+      "CHANGE",
+      "CAUTIOUS",
+      "PLAN"
+    ],
+    "S7": [
+      "LEAD",
+      "REFLECT",
+      "SOCIAL",
+      "CHANGE"
+    ],
+    "S8": [
+      "LEAD",
+      "COOP",
+      "STABLE",
+      "REFLECT"
+    ],
+    "S9": [
+      "LEAD",
+      "COOP",
+      "SOCIAL",
+      "REFLECT"
+    ]
+  },
+  "attr_phrase": {
+    "LEAD": "自分で決めて前に進む",
+    "COOP": "周囲と調和を図りながら進む",
+    "EXPLORE": "物事の理由を深く掘り下げて進む",
+    "PRACTICAL": "理想を具体的な手順に落として進む",
+    "EXPRESS": "感じたことを言葉にして届けながら進む",
+    "OBSERVE": "細かな変化を見逃さず確かめて進む",
+    "CAUTIOUS": "条件を確かめてから慎重に進む",
+    "BOLD": "機会を逃さず大胆に踏み出して進む",
+    "SUSTAIN": "一定のペースで粘り強く続けて進む",
+    "BURST": "好機に素早く反応して力を集中させる",
+    "PLAN": "全体の流れを描いてから進む",
+    "RESPOND": "状況に合わせて柔軟に対応しながら進む",
+    "REFLECT": "経験を内側で振り返ってから進む",
+    "SOCIAL": "人との関わりを温めながら進む",
+    "STABLE": "土台を整え崩れない状態を保って進む",
+    "CHANGE": "役割を終えたものを手放し新しい形へ進む"
+  },
+  "role_order": {
+    "life_path": 0,
+    "sun_sign": 1,
+    "twelve_stage": 2
+  },
+  "role_label": {
+    "life_path": "ライフパス",
+    "sun_sign": "太陽サイン",
+    "twelve_stage": "十二運"
+  },
+  "judge_set": [
+    "CAUTIOUS",
+    "EXPLORE",
+    "OBSERVE",
+    "PLAN",
+    "REFLECT"
+  ],
+  "exec_set": [
+    "BOLD",
+    "BURST",
+    "CHANGE",
+    "EXPRESS",
+    "LEAD",
+    "RESPOND"
+  ],
+  "condition_axes": [
+    "awareness",
+    "expression",
+    "tempo"
+  ],
+  "condition_text": {
+    "agency": "周囲との合意が必要になる場面",
+    "thinking": "長期的な視点が求められる場面",
+    "expression": "まず状況を見極めるべき場面",
+    "risk": "機会を逃せない場面",
+    "tempo": "ここ一番の場面",
+    "design": "予定外の変化が起きた場面",
+    "awareness": "一人で考える時間が必要な場面",
+    "change": "現状を守るべき場面"
+  },
+  "calculation_constants": {
+    "stems": [
+      "甲",
+      "乙",
+      "丙",
+      "丁",
+      "戊",
+      "己",
+      "庚",
+      "辛",
+      "壬",
+      "癸"
+    ],
+    "branches": [
+      "子",
+      "丑",
+      "寅",
+      "卯",
+      "辰",
+      "巳",
+      "午",
+      "未",
+      "申",
+      "酉",
+      "戌",
+      "亥"
+    ],
+    "chosei_start": [
+      11,
+      6,
+      2,
+      9,
+      2,
+      9,
+      5,
+      0,
+      8,
+      3
+    ],
+    "stage_keys": [
+      "chosei",
+      "mokuyoku",
+      "kantai",
+      "kenroku",
+      "teio",
+      "sui",
+      "byo",
+      "shi",
+      "bo",
+      "zetsu",
+      "tai",
+      "yo"
+    ],
+    "sign_keys": [
+      "aries",
+      "taurus",
+      "gemini",
+      "cancer",
+      "leo",
+      "virgo",
+      "libra",
+      "scorpio",
+      "sagittarius",
+      "capricorn",
+      "aquarius",
+      "pisces"
+    ],
+    "sign_ja": {
+      "aries": "牡羊座",
+      "taurus": "牡牛座",
+      "gemini": "双子座",
+      "cancer": "蟹座",
+      "leo": "獅子座",
+      "virgo": "乙女座",
+      "libra": "天秤座",
+      "scorpio": "蠍座",
+      "sagittarius": "射手座",
+      "capricorn": "山羊座",
+      "aquarius": "水瓶座",
+      "pisces": "魚座"
+    },
+    "masters": [
+      11,
+      22
+    ],
+    "weekdays": [
+      "日",
+      "月",
+      "火",
+      "水",
+      "木",
+      "金",
+      "土"
+    ]
+  }
+}

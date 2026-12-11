@@ -1,0 +1,254 @@
+{
+  "browser": "Google Chrome for Testing 156.0.8078.47 (Chrome/156.0.8078.47, headless=new, CDP)",
+  "target": "phase1/dist (ja /, en /en/), served by phase1/build/serve.mjs on 127.0.0.1:4173",
+  "testInput": "1990-03-24 (golden case G1)",
+  "scenarios": {
+    "initfail_en": {
+      "checks": {
+        "inputDisabled": true,
+        "buttonDisabled": true,
+        "inputHasNameAttr": false,
+        "inputValueAfterTyping": "",
+        "resultStillInitial": 0
+      },
+      "summary": {
+        "totalRequests": 3,
+        "nonGetRequests": [],
+        "externalRequests": [],
+        "urlsContainingBirthDate": [],
+        "exceptionCount": 0,
+        "consoleCount": 0
+      },
+      "exceptions": [],
+      "failedRequests": [
+        {
+          "requestId": "19840.2",
+          "errorText": "net::ERR_FAILED",
+          "blockedReason": null
+        }
+      ],
+      "notes": [
+        "blocked by verifier: http://127.0.0.1:4173/assets/app.mjs"
+      ],
+      "requestUrls": [
+        "http://127.0.0.1:4173/en/",
+        "http://127.0.0.1:4173/assets/app.mjs",
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4="
+      ]
+    },
+    "initfail_ja": {
+      "checks": {
+        "inputDisabled": true,
+        "buttonDisabled": true,
+        "inputHasNameAttr": false,
+        "inputValueAfterTyping": "",
+        "resultStillInitial": 0
+      },
+      "summary": {
+        "totalRequests": 3,
+        "nonGetRequests": [],
+        "externalRequests": [],
+        "urlsContainingBirthDate": [],
+        "exceptionCount": 0,
+        "consoleCount": 0
+      },
+      "exceptions": [],
+      "failedRequests": [
+        {
+          "requestId": "19812.2",
+          "errorText": "net::ERR_FAILED",
+          "blockedReason": null
+        }
+      ],
+      "notes": [
+        "blocked by verifier: http://127.0.0.1:4173/assets/app.mjs"
+      ],
+      "requestUrls": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/app.mjs",
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4="
+      ]
+    },
+    "nojs_en": {
+      "checks": {
+        "formOuterHTML": "<form id=\"birth-form\" method=\"post\" action=\"#\"> <h2>Create your reading</h2> <p>Enter your date of birth, and the reading is calculated and created on the spot. Calculation is completed within this page, and the input is not sent anywhere.</p> <label for=\"birth-date\">Date of birth</label> <input id=\"birth-date\" type=\"date\" required=\"\" disabled=\"\"> <button id=\"birth-submit\" type=\"submit\" disabled=\"\">Create the reading</button> <p class=\"notice\">Strict mode is not implemented. In Phase 1, only compatibility mode (the same calculation as the current site) is provided.</p> <p class=\"notice\">The da",
+        "inputDisabledAttr": true,
+        "buttonDisabledAttr": true,
+        "inputHasNoName": true
+      },
+      "summary": {
+        "totalRequests": 2,
+        "nonGetRequests": [],
+        "externalRequests": [],
+        "urlsContainingBirthDate": [],
+        "exceptionCount": 0,
+        "consoleCount": 0
+      },
+      "exceptions": [],
+      "failedRequests": [],
+      "notes": [],
+      "requestUrls": [
+        "http://127.0.0.1:4173/en/",
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4="
+      ]
+    },
+    "nojs_ja": {
+      "checks": {
+        "formOuterHTML": "<form id=\"birth-form\" method=\"post\" action=\"#\"> <h2>鑑定書を作成する</h2> <p>生年月日を入れると、その場で計算し、鑑定書を作成します。計算はこのページの中で完結し、入力がどこかへ送られることはありません。</p> <label for=\"birth-date\">生年月日</label> <input id=\"birth-date\" type=\"date\" required=\"\" disabled=\"\"> <button id=\"birth-submit\" type=\"submit\" disabled=\"\">鑑定書を作成する</button> <p class=\"notice\">厳密モードは未実装です。Phase 1 では互換モード（現行サイトと同じ計算）だけを提供します。</p> <p class=\"notice\">入力した生年月日は、このブラウザの中だけで計算に使われます。URL・解析・広告パラメータ・外部ログへは送られません。</p> </form>",
+        "inputDisabledAttr": true,
+        "buttonDisabledAttr": true,
+        "inputHasNoName": true
+      },
+      "summary": {
+        "totalRequests": 3,
+        "nonGetRequests": [],
+        "externalRequests": [],
+        "urlsContainingBirthDate": [],
+        "exceptionCount": 0,
+        "consoleCount": 0
+      },
+      "exceptions": [],
+      "failedRequests": [],
+      "notes": [],
+      "requestUrls": [
+        "http://127.0.0.1:4173/",
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+        "http://127.0.0.1:4173/favicon.ico"
+      ]
+    },
+    "normal_en": {
+      "checks": {
+        "typedOrder": "03241990",
+        "enabledAfterInit": true,
+        "inputHasNameAttr": false,
+        "inputValue": "1990-03-24",
+        "layerCount": 5,
+        "basisDetailsFound": true,
+        "layer5Text": "Layer 5 — EvidenceRule setmonpu.basic.v1 (version 1)Completion statusEstablishedBasis certaintyBasis certainty: conditionalAge stageS4Selected concern attributeBoldnessBasis of calculation (sources)Life Path (individual reduction method): Month 3: 3 / Day 24: 24 → 6 / Year 1990: 1990 → 19 → 10 → 1 → Total 3 + 6 + 1 = 10 → 1. 11 and 22 are kept as master numbers; 33 is out of scope.Sun Sign: The solar longitude at noon on the birth date (Japan time), 3.22°, was obtained with an approximation formula (Meeus's abbreviated formula) and judged in 30° sections. Because the judgment uses longitude, boundary dates do not produce dual candidates; however, around sign or term boundaries the result may differ depending on the birth time.Day Pillar: 戊子, from I_day = (Julian Day Number JDN + 49) mod 60. The Month Branch is 卯, judged by the solar terms (every 30° of solar longitude from 315°). The Twelve Stage was judged as “Mokuyoku” from the correspondence table of Day Stem 戊 × Month Branch 卯.Assembly of the text: by deterministic rules — aggregation of semantic attributes (keeping sources and counts) → extraction of reinforced attributes → resolution of conflicts in the order of stage separation, condition switching, and priority. The same pattern always returns the same text.Adopted evidence (10)numerology:life_path:attribute_map.life_path.1.LEAD:LEAD — Leadership — attribute_map.life_path.1.LEAD — Dependencies: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.BOLD:BOLD — Boldness — attribute_map.life_path.1.BOLD — Dependencies: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.BURST:BURST — Surge — attribute_map.life_path.1.BURST — Dependencies: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.CHANGE:CHANGE — Change — attribute_map.life_path.1.CHANGE — Dependencies: numerology:life_pathwestern:sun_sign:attribute_map.sun_sign.aries.LEAD:LEAD — Leadership — attribute_map.sun_sign.aries.LEAD — Dependencies: western:sun_signwestern:sun_sign:attribute_map.sun_sign.aries.BOLD:BOLD — Boldness — attribute_map.sun_sign.aries.BOLD — Dependencies: western:sun_signwestern:sun_sign:attribute_map.sun_sign.aries.BURST:BURST — Surge — attribute_map.sun_sign.aries.BURST — Dependencies: western:sun_signfour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.RESPOND:RESPOND — Adaptability — attribute_map.twelve_stage.mokuyoku.RESPOND — Dependencies: four_pillars:twelve_stagefour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.CHANGE:CHANGE — Change — attribute_map.twelve_stage.mokuyoku.CHANGE — Dependencies: four_p",
+        "basis": {
+          "heading": true,
+          "visibleAfterExpand": true,
+          "lifePathSteps": true,
+          "sunLongitude": true,
+          "dayPillar": true,
+          "stemBranch": true,
+          "methodNote": true
+        },
+        "crest": {
+          "viewBox": "0 0 200 200",
+          "text": "紋"
+        },
+        "urlAfterSubmit": "http://127.0.0.1:4173/en/",
+        "historyLength": 2
+      },
+      "summary": {
+        "totalRequests": 21,
+        "nonGetRequests": [],
+        "externalRequests": [],
+        "urlsContainingBirthDate": [
+          {
+            "method": "GET",
+            "url": "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+            "type": "Script",
+            "status": 200
+          }
+        ],
+        "exceptionCount": 0,
+        "consoleCount": 0
+      },
+      "exceptions": [],
+      "failedRequests": [],
+      "notes": [],
+      "requestUrls": [
+        "http://127.0.0.1:4173/en/",
+        "http://127.0.0.1:4173/assets/app.mjs",
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+        "http://127.0.0.1:4173/assets/src/monpu/basic.mjs",
+        "http://127.0.0.1:4173/assets/src/narrative/index.mjs",
+        "http://127.0.0.1:4173/assets/src/report/ja.mjs",
+        "http://127.0.0.1:4173/assets/src/report/en.mjs",
+        "http://127.0.0.1:4173/assets/data.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/index.mjs",
+        "http://127.0.0.1:4173/assets/src/data_sources.mjs",
+        "http://127.0.0.1:4173/assets/src/monpu/age_context.mjs",
+        "http://127.0.0.1:4173/assets/src/permission/index.mjs",
+        "http://127.0.0.1:4173/assets/src/calc/index.mjs",
+        "http://127.0.0.1:4173/assets/src/report/plan_references.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/calculation_result.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/interpretation_evidence.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/integration_result.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/narrative_plan.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/localized_report.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/common.mjs"
+      ]
+    },
+    "normal_ja": {
+      "checks": {
+        "typedOrder": "03241990",
+        "enabledAfterInit": true,
+        "inputHasNameAttr": false,
+        "inputValue": "1990-03-24",
+        "layerCount": 5,
+        "basisDetailsFound": true,
+        "layer5Text": "第5層 ― 根拠規則セットmonpu.basic.v1 (version 1)成立状態成立根拠の確実性確実性：条件付き年齢区分S4選定された悩みの属性大胆計算の根拠（出所）ライフパス（個別還元方式）： 月 3：3 ／ 日 24：24 → 6 ／ 年 1990：1990 → 19 → 10 → 1 → 合計 3＋6＋1＝10 → 1。11と22はマスター数として保持し、33は対象外とします。太陽サイン： 出生日正午（日本時間）の太陽黄経 3.22° を近似式（Meeus の略式）で求め、30°区画で判定しました。黄経で判定するため、境界日でも候補併記にはなりませんが、節やサインの変わり目では出生時刻により結果が変わり得ます。日柱： I_day ＝（ユリウス通日 JDN ＋ 49）mod 60 により 戊子。月支は節（太陽黄経315°から30°ごと）により 卯。十二運は日干 戊 × 月支 卯 の対応表で「沐浴」と判定しました。文章の組み立て： 意味属性の集計（出現元と件数を保持）→ 強化の抽出 → 競合は段階分離・条件転換・優先順位の順で解決、という決定的な規則によります。同じ紋譜には同じ文章が返ります。採用根拠 (10)numerology:life_path:attribute_map.life_path.1.LEAD:LEAD — 主導 — attribute_map.life_path.1.LEAD — 依存関係: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.BOLD:BOLD — 大胆 — attribute_map.life_path.1.BOLD — 依存関係: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.BURST:BURST — 瞬発 — attribute_map.life_path.1.BURST — 依存関係: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.CHANGE:CHANGE — 変革 — attribute_map.life_path.1.CHANGE — 依存関係: numerology:life_pathwestern:sun_sign:attribute_map.sun_sign.aries.LEAD:LEAD — 主導 — attribute_map.sun_sign.aries.LEAD — 依存関係: western:sun_signwestern:sun_sign:attribute_map.sun_sign.aries.BOLD:BOLD — 大胆 — attribute_map.sun_sign.aries.BOLD — 依存関係: western:sun_signwestern:sun_sign:attribute_map.sun_sign.aries.BURST:BURST — 瞬発 — attribute_map.sun_sign.aries.BURST — 依存関係: western:sun_signfour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.RESPOND:RESPOND — 即応 — attribute_map.twelve_stage.mokuyoku.RESPOND — 依存関係: four_pillars:twelve_stagefour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.CHANGE:CHANGE — 変革 — attribute_map.twelve_stage.mokuyoku.CHANGE — 依存関係: four_pillars:twelve_stagefour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.EXPRESS:EXPRESS — 表現 — attribute_map.twelve_stage.mokuyoku.EXPRESS — 依存関係: four_pillars:twelve_stage出典: 年月日紋譜コンテンツデータ（phase1/data/content/content_data.json） (element_texts.life_path.1)",
+        "basis": {
+          "heading": true,
+          "visibleAfterExpand": true,
+          "lifePathSteps": true,
+          "sunLongitude": true,
+          "dayPillar": true,
+          "stemBranch": true,
+          "methodNote": true
+        },
+        "crest": {
+          "viewBox": "0 0 200 200",
+          "text": "紋"
+        },
+        "urlAfterSubmit": "http://127.0.0.1:4173/",
+        "historyLength": 2
+      },
+      "summary": {
+        "totalRequests": 21,
+        "nonGetRequests": [],
+        "externalRequests": [],
+        "urlsContainingBirthDate": [
+          {
+            "method": "GET",
+            "url": "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+            "type": "Script",
+            "status": 200
+          }
+        ],
+        "exceptionCount": 0,
+        "consoleCount": 0
+      },
+      "exceptions": [],
+      "failedRequests": [],
+      "notes": [],
+      "requestUrls": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/app.mjs",
+        "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+        "http://127.0.0.1:4173/assets/src/monpu/basic.mjs",
+        "http://127.0.0.1:4173/assets/src/narrative/index.mjs",
+        "http://127.0.0.1:4173/assets/src/report/ja.mjs",
+        "http://127.0.0.1:4173/assets/src/report/en.mjs",
+        "http://127.0.0.1:4173/assets/data.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/index.mjs",
+        "http://127.0.0.1:4173/assets/src/data_sources.mjs",
+        "http://127.0.0.1:4173/assets/src/monpu/age_context.mjs",
+        "http://127.0.0.1:4173/assets/src/permission/index.mjs",
+        "http://127.0.0.1:4173/assets/src/calc/index.mjs",
+        "http://127.0.0.1:4173/assets/src/report/plan_references.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/calculation_result.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/interpretation_evidence.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/integration_result.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/narrative_plan.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/localized_report.mjs",
+        "http://127.0.0.1:4173/assets/src/contracts/common.mjs"
+      ]
+    }
+  }
+}

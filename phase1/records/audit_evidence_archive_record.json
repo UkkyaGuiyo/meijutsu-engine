@@ -1,0 +1,17 @@
+{
+  "purpose": "R460-1 preparation: preservation of the pre-fix Phase 1 candidate version submitted for EVP-460 audit",
+  "created_at": "2026-12-11",
+  "archive_file": "phase1/records/phase1_audit_evidence_pre460fix_2026-12-11.zip",
+  "archive_size_bytes": 367117,
+  "archive_sha256": "a736e1886224602065c3bf3a614df98416009d9e996b2d3e13381d3860a6d57c",
+  "archive_root": "phase1-audit-evidence/",
+  "manifest_file": "notes/phase1-audit-package/submission_manifest.json",
+  "manifest_size_bytes": 16014,
+  "manifest_sha256": "4551f3b5751ea9f8dd210016f95f38733e24d57ce0b8c7bb1552834210d8e47c",
+  "manifest_target_file_count": 90,
+  "manifest_target_total_size_bytes": 1258181,
+  "pre_archive_verification": "all 90 files matched manifest size_bytes and sha256",
+  "zip_roundtrip_verification": "all 90 files + manifest matched after extraction from the archive",
+  "entries_in_archive": 91,
+  "note": "This archive preserves the candidate version exactly as submitted for the EVP-460 audit, before any R460 fixes. The submitted audit package (notes/phase1-audit-package/) was not modified."
+}

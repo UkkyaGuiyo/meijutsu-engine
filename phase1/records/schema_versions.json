@@ -1,0 +1,14 @@
+{
+  "record": "データ契約のスキーマ版の記録（P1-02）",
+  "created": "2026-12-11",
+  "policy": "スキーマ版は契約ごとに独立に版管理する。各契約オブジェクトは最上位に schema_version（string）を持ち、未知のメジャー版を受けた場合は拒否する（設計補遺（初版）補遺4 §4.1）。",
+  "versions": {
+    "BirthInput": "1.0",
+    "CalculationResult": "1.0",
+    "InterpretationEvidence": "1.0",
+    "IntegrationResult": "1.0",
+    "NarrativePlan": "1.0",
+    "LocalizedReport": "1.0"
+  },
+  "implementation": "phase1/src/contracts/index.mjs の SCHEMA_VERSIONS が同じ値を保持する。"
+}

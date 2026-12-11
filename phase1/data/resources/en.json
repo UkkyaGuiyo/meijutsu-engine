@@ -1,0 +1,597 @@
+{
+  "meta": {
+    "language": "en",
+    "text_resource_version": "1.0.0",
+    "template_version": "1.0.0",
+    "status": "Working English resources prepared in-house from the language-neutral narrative plan. The English name 'Monpu' was confirmed by the owner on 2026-12-11 (U2-03 decided).",
+    "source": "English wording was authored for this Phase 1 implementation from the same narrative templates and canonical content used by the Japanese layer. No external translation service was used.",
+    "human_review_status": "PENDING_HUMAN_REVIEW"
+  },
+  "chapter_titles": {
+    "closing": "Final Words for You",
+    "concern_adult": "A Concern to Face",
+    "concern_minor": "What Matters in This Period",
+    "future": "Your Future — Toward the Next Stage",
+    "future_continuing": "Your Future — A Continuing Theme",
+    "intro": "What Shapes You",
+    "past": "Your Past — The Stages So Far",
+    "persona": "What Kind of Person Are You?",
+    "present": "Your Present — {age_stage_name}",
+    "remedy_adult": "How to Move Through This Concern",
+    "remedy_minor": "How to Approach This Challenge"
+  },
+  "sign_names": {
+    "aries": "Aries",
+    "taurus": "Taurus",
+    "gemini": "Gemini",
+    "cancer": "Cancer",
+    "leo": "Leo",
+    "virgo": "Virgo",
+    "libra": "Libra",
+    "scorpio": "Scorpio",
+    "sagittarius": "Sagittarius",
+    "capricorn": "Capricorn",
+    "aquarius": "Aquarius",
+    "pisces": "Pisces"
+  },
+  "templates": {
+    "monpu.basic.narrative.closing": {
+      "frame": "The pattern drawn by your date of birth is not a fixed fate; it is an arrangement of the strengths you were born with. Attributes do not rank you as better or worse; they show the directions in which your strengths point. Within the setting of “{age_stage_name},” where you now stand, continue using the central strength of {core_name} in a way that does not strain you. That is the final message this pattern offers you."
+    },
+    "monpu.basic.narrative.concern": {
+      "branch_conflict": "This theme arises where two strengths work strongly together along the axis of {axis_name}. It is not a problem of only one side; the fact that both are active tends to create the form of hesitation or burden.",
+      "branch_sources": "This attribute appears across {source_labels} and works strongly in your pattern. Precisely because it is a strength that usually serves you well, its reverse side can surface as a theme.",
+      "branch_three": "This attribute is the strongest force, appearing in all three main axes. Because it works so strongly, its reverse side can also become large depending on the situation; that is how this theme arises.",
+      "fallback_1": "In your pattern, no single attribute stands out as markedly dominant. For that reason, this reading does not force the reverse side of one attribute into a single theme.",
+      "fallback_2": "Instead, it gently presents a theme that is common in the current stage, “{age_stage_name}”: “{concern_theme}.” In this period, the pattern of challenge is “{challenge}.” Your characteristic way of moving appears in this setting in the form of {attr_phrase}. Rather than rushing to a conclusion, checking your own pace in each situation becomes a clue for this period.",
+      "intro_adult": "Your actual concern cannot be identified from your date of birth alone. Here, the combination in your pattern is compared with the theme of the current stage, “{age_stage_name}” — “{concern_theme}” — and only one theme that may now be growing larger is presented.",
+      "intro_minor": "What you are actually struggling with cannot be identified from your date of birth alone. Here, the combination in your pattern is compared with the theme of the current stage, “{age_stage_name}” — “{concern_theme}” — and only one challenge worth keeping in mind in this period is presented.",
+      "theme": "The theme lies in the direction of “{concern_name}” — {direction}. {concern_text}"
+    },
+    "monpu.basic.narrative.future": {
+      "closing": "The future described here does not guarantee events. It can be read as a tendency: if the direction is right, the way of proceeding expressed by “{twelve_stage_headline}” is likely, over time, to bear fruit.",
+      "next_stage": "The next stage is “{next_stage_name}” (ages {next_age_min}–{next_age_max}). The central setting shifts to “{next_scene},” and the pattern of challenge becomes “{next_challenge}.” Your characteristics themselves do not change. What changes is the setting in which they appear.",
+      "remedy_continuing": "When the strength of {core_name} can be used in the following direction, a way forward without strain opens. {core_remedy}",
+      "remedy_next": "When the strength of {core_name} can be used in the following direction, a way forward without strain opens in that setting as well. {core_remedy}"
+    },
+    "monpu.basic.narrative.intro": {
+      "frame": "Your date of birth forms a single pattern through the overlap of the overall keynote indicated by the month and day and the birth configuration determined when the year is included. Your birthday, {birth_month}/{birth_day}, falls around the time in the yearly cycle when the Sun moves through the region of {sign_name}. Upon that are layered Life Path {life_path_result}, which shows purpose; {sign_name}, which shows how you engage the outside world; and the Twelve Stage “{stage_name},” which shows how you proceed. You are now {age_years} years old and stand in the setting of “{age_stage_name}” (ages {age_min}–{age_max}). Age determines the setting, and your innate characteristics determine how you behave within it. This reading integrates the three elements through semantic attributes into a single person and reads them against the setting of your age."
+    },
+    "monpu.basic.narrative.past": {
+      "closing": "The pattern of engagement is shown by {sign_name} as “{sun_sign_headline},” and the pattern of proceeding is shown by the Twelve Stage “{stage_name}” as “{twelve_stage_headline}”; these now form your foundation.",
+      "compressed_mid": "The following period, “{stage_names},” was a time when settings such as {scenes} overlapped. The characteristic of {attr_phrase} changed form in each setting while accumulating as a foundation.",
+      "intro": "The past described here is not a record of events that actually happened. It is a tendency showing how your innate characteristics were likely to appear in the settings of each age stage. You have completed {past_stage_count} stages so far and are now in “{age_stage_name}.”",
+      "stage_fallback": "From age {age_min} to {age_max}, in “{stage_name},” the central setting was {scene}."
+    },
+    "monpu.basic.narrative.persona": {
+      "complement": "Layered onto that is the strength of {complement_name}. {complement_strength}",
+      "conflict_c": "You usually move with {main_name} at the center, but in {condition_text}, {sub_name} takes priority and the way of proceeding switches. {sub_strength}",
+      "conflict_d": "At the stage of judgment, {judge_name} is at work. {judge_strength} Once you enter the stage of execution, however, {exec_name} comes to the fore. {exec_strength}",
+      "conflict_f": "When {a_name} and {b_name} overlap in the same setting, the side of {winner_name} takes priority. {winner_strength} The other, {loser_name}, does not disappear; it remains in a position that supports that judgment, in the form of {loser_strength_no_period}.",
+      "core": "At the center of this person is the strength of {core_name}. {core_strength}",
+      "core_concern": "At the same time, when {core_name} appears strongly, the following side can also appear. {core_concern}",
+      "core_remedy": "This combination shows its strength when the following practice is possible. {core_remedy}",
+      "headlines": "What you seek is “{life_path_headline},” while you engage the outside world in the form of “{sun_sign_headline},” and your actual actions are carried forward by “{twelve_stage_headline}.”"
+    },
+    "monpu.basic.narrative.present": {
+      "combined": "In the setting of this age stage, that strength appears through {sign_name}, the pattern of engagement, expressed as “{sun_sign_headline},” and through the Twelve Stage “{stage_name},” the pattern of proceeding, expressed as “{twelve_stage_headline}.” What you seek itself is set in the direction of “{life_path_headline},” and the strength of {second_name} is layered onto it as well. {second_strength}",
+      "core": "What is working at the center of you now is the strength of {core_name}. {core_strength}",
+      "status": "You are now {age_years} years old and are in “{age_stage_name}” (ages {age_min}–{age_max}). The central setting of this stage is “{scene},” and its pattern of challenge is “{challenge}.”"
+    },
+    "monpu.basic.narrative.remedy": {
+      "closing": "This is not a method for suppressing the quality of {concern_name}. {concern_strength} It is an adjustment that keeps that strength while making only its reverse side smaller. Within the setting of the current stage, “{age_stage_name}” — {scene} — try it once within a range that does not strain you, and continue while checking how it feels.",
+      "fallback_1": "Rather than an approach narrowed to a specific attribute, this presents a general way of facing the current stage and its setting.",
+      "fallback_2": "The center of this period is “{scene}.” While making use of your way of proceeding — {attr_phrase} — a suitable approach to the pattern of challenge, “{challenge},” is not to try to answer everything at once, but to build up small confirmations. For {core_name}, your core, the following practice provides support. {core_remedy}",
+      "intro": "The key to facing the theme presented in the previous chapter lies within the very attribute that created it. The way to face it in this pattern is not to weaken the strength of {concern_name}, but to arrange how it is used."
+    }
+  },
+  "content": {
+    "attributes": {
+      "LEAD": {
+        "name": "Leadership",
+        "axis": "Agency",
+        "strength": "You show your strength when you decide and act for yourself; even when the direction is unclear, you can point the way and move the people around you forward.",
+        "concern": "When your focus on leading becomes strong, you may decide before listening to the people around you, making distance from collaborators more likely.",
+        "remedy": "If you add one step — hearing the people involved once before deciding — you can keep the speed of leadership while also gaining agreement."
+      },
+      "COOP": {
+        "name": "Cooperation",
+        "axis": "Agency",
+        "strength": "You show your strength by mediating between people in different positions and finding a form that each person can accept.",
+        "concern": "When your focus on preserving harmony becomes strong, you may put your own wishes second and accumulate strain without noticing.",
+        "remedy": "If you decide in advance what you can yield and what you cannot, you can maintain gentle relationships and your own wishes at the same time."
+      },
+      "EXPLORE": {
+        "name": "Inquiry",
+        "axis": "Thinking Orientation",
+        "strength": "You dig deeply into how things work and why, reaching answers that surface information alone does not reveal.",
+        "concern": "When your focus on understanding becomes strong, reaching an answer may take longer, and opportunities to act can be missed more easily.",
+        "remedy": "If you set the scope and deadline for research in advance, you can preserve deep understanding while creating a clear point at which to move into action."
+      },
+      "PRACTICAL": {
+        "name": "Practicality",
+        "axis": "Thinking Orientation",
+        "strength": "You show your strength by turning ideals into concrete steps and finishing them in a form that is actually useful in daily life.",
+        "concern": "When your focus on practicality becomes strong, you may prioritize immediate efficiency and cut away long-term possibilities or room to experiment.",
+        "remedy": "If you reserve a small place even for efforts whose effects will not appear immediately, you can combine practical reliability with investment in the future."
+      },
+      "EXPRESS": {
+        "name": "Expression",
+        "axis": "Information and Expression",
+        "strength": "You put feelings and thoughts into words and forms and deliver them, drawing understanding and empathy from the people around you.",
+        "concern": "When your focus on putting things out becomes strong, the desire for a response may lead you to send something before examining its content enough.",
+        "remedy": "If you narrow the intended recipient and the single main point before expressing it, the force of expression becomes the power to communicate."
+      },
+      "OBSERVE": {
+        "name": "Observation",
+        "axis": "Information and Expression",
+        "strength": "You do not miss small changes in people or things, and you grasp a situation including the parts that are not put into words.",
+        "concern": "When your focus on observation becomes strong, you may spend too much time checking, and the moment to state your own view may be delayed.",
+        "remedy": "If you attach a deadline for judgment to the material gained through observation, you can move to speech or action while preserving accuracy."
+      },
+      "CAUTIOUS": {
+        "name": "Caution",
+        "axis": "Risk Attitude",
+        "strength": "You look first for problems that could arise and proceed after checking the conditions, so major failures can be avoided.",
+        "concern": "When caution becomes strong, checking may never feel finished, opportunities may be missed, and anxiety alone may accumulate.",
+        "remedy": "If you narrow what must be checked into a countable form and decide to act once those items are met, caution becomes a force for progress."
+      },
+      "BOLD": {
+        "name": "Boldness",
+        "axis": "Risk Attitude",
+        "strength": "Even when the outcome cannot be read, you do not avoid deciding, and you can step forward quickly enough not to miss an opportunity.",
+        "concern": "When boldness becomes strong, you may start before preparation and checking catch up, increasing the burden of cleanup afterward.",
+        "remedy": "If you decide only the conditions for turning back before stepping forward, bold action can become a safer challenge."
+      },
+      "SUSTAIN": {
+        "name": "Persistence",
+        "axis": "Pace of Action",
+        "strength": "You continue an effort you have decided on at a steady pace, using time as an ally and accumulating results.",
+        "concern": "When your focus on continuing becomes strong, review of the method may be delayed, and you may keep using a method that no longer fits.",
+        "remedy": "If you protect the act of continuing itself while setting a regular day to review only the method, you can combine perseverance with flexibility."
+      },
+      "BURST": {
+        "name": "Surge",
+        "axis": "Pace of Action",
+        "strength": "You react quickly at moments of opportunity or crisis and can move a situation by concentrating force in a short time.",
+        "concern": "When your focus on surging forward becomes strong, continuation and cleanup for things begun on momentum may be put off.",
+        "remedy": "If you decide the next step and who is responsible immediately after you start moving, the result of a surge can lead to continuation."
+      },
+      "PLAN": {
+        "name": "Planning",
+        "axis": "Approach to Action",
+        "strength": "You draw the whole flow first and proceed after arranging steps and conditions, so there is little waste or deadlock.",
+        "concern": "When your focus on planning becomes strong, events outside the plan may take longer to accept.",
+        "remedy": "If you build room for change into the plan in advance, you can respond to change while preserving order."
+      },
+      "RESPOND": {
+        "name": "Adaptability",
+        "axis": "Approach to Action",
+        "strength": "You change how you move with the situation and can respond by judgment in the moment even where no fixed procedure exists.",
+        "concern": "When your focus on responding becomes strong, you may be chased by immediate responses, and long-term accumulation may become thin.",
+        "remedy": "If you briefly record what you learned each time you respond, the experience of responding accumulates as material for the next judgment."
+      },
+      "REFLECT": {
+        "name": "Reflection",
+        "axis": "Direction of Awareness",
+        "strength": "You can reflect on experience inwardly, organize your thoughts and feelings, and then choose the next move.",
+        "concern": "When your focus on reflection becomes strong, continued thinking may replace action, and feelings may remain held inside.",
+        "remedy": "If you set a boundary for reflection and move just one insight into action, reflection becomes material for progress."
+      },
+      "SOCIAL": {
+        "name": "Sociability",
+        "axis": "Direction of Awareness",
+        "strength": "You can warm the places where people connect and create opportunities for cooperation while widening the circle of relationships.",
+        "concern": "When your focus on social connection becomes strong, you may be preoccupied by other people's evaluations and reactions, and your own time may be cut away.",
+        "remedy": "If you separate places for connecting from places for resting, you can enjoy relationships while keeping your own center."
+      },
+      "STABLE": {
+        "name": "Stability",
+        "axis": "Attitude toward Change",
+        "strength": "You show your strength by arranging the foundations of environments and relationships and keeping them from collapsing even amid sudden change.",
+        "concern": "When your focus on stability becomes strong, even necessary change may be postponed, and preserving the current state can become the goal itself.",
+        "remedy": "If you divide the range of change into small parts and test them, you can bring in renewal while preserving a stable foundation."
+      },
+      "CHANGE": {
+        "name": "Change",
+        "axis": "Attitude toward Change",
+        "strength": "You discern methods and states that have finished their role and do not hesitate in the decision or action needed to move to a new form.",
+        "concern": "When your focus on change becomes strong, you may let go even of experience and relationships that are still useful, and change itself can become the goal.",
+        "remedy": "If you write down separately what will change and what will remain, the power of change becomes fruitful renewal."
+      }
+    },
+    "element_texts": {
+      "life_path": {
+        "1": {
+          "headline": "A person who seeks to carve out a path with their own hands",
+          "text": "What moves this person is the desire to start something by their own will and to produce results by their own judgment. Rather than walking a path someone else has decided, they find meaning in taking responsibility for a path they chose themselves. Once their thinking settles, they move to action quickly and begin without waiting for the reactions of others. On the other hand, they are not good at entrusting to others even what they could advance on their own, and they tend to carry things alone before asking for help. Their task in life is to make use of the strength of others without letting go of the initiative."
+        },
+        "2": {
+          "headline": "A person who builds reassuring relationships in harmony with others",
+          "text": "What this person seeks is to build relationships in which everyone can feel at ease, while keeping harmony with the people around them. They observe facial expressions and the atmosphere of a place closely, and choose their words after considering what the other person needs. Rather than pushing their own opinion through, they show their strength when mediating between differing views. On the other hand, trying to avoid conflict, they may put their own wishes aside and accumulate strain without noticing. Their task in life is to value their own feelings just as much, while keeping gentle relationships."
+        },
+        "3": {
+          "headline": "A person who puts feelings into words and shares them with others",
+          "text": "What moves this person is the desire to put what they feel and what occurs to them into words and share it with the people around them. They enjoy expanding their thinking in conversation, and their ideas become lively when they are with others. They react quickly to anything that catches their interest and have the power to brighten the atmosphere of a place. On the other hand, their interests tend to shift one after another, and they may move on to a new topic before carrying what they started through to the end. Their task in life is to narrow down the audience and the content they want to reach, and to nurture it until it takes form, while keeping the momentum of their expression."
+        },
+        "4": {
+          "headline": "A person who builds steadily in a reliable order and creates a foundation that lasts",
+          "text": "What this person seeks is to build things up in a reliable order and create a foundation that can be continued with peace of mind. Before starting, they check the steps and conditions, draw up a plan without strain, and then begin to move. Once they have decided something, they do not abandon it halfway, and they have the persistence to continue even the same work steadily. On the other hand, they take time to accept changes that depart from the plan, and their caution can lead to delays in judgment. Their task in life is to review the plan itself when change is needed, while keeping a stable way of proceeding."
+        },
+        "5": {
+          "headline": "A person who seeks unfamiliar experiences and broadens their world",
+          "text": "What moves this person is the desire to encounter worlds they have not yet experienced and to broaden their own possibilities. They are stimulated by environments with change, and change how they move quickly according to the situation. Rather than being bound by fixed procedures, they develop their strength by learning while actually trying. On the other hand, when the same state continues for long, they feel boredom, and may let go of even fruitful efforts midway. Their task in life is to hold an axis that lets them keep moving freely, and to bind their broadened experiences together into a single strength."
+        },
+        "6": {
+          "headline": "A person who protects the peace of mind of those close to them through practical support",
+          "text": "What this person seeks is to maintain, through practical support, a state in which the people close to them can live with peace of mind. They think concretely about what the other person needs, and continue even inconspicuous work with responsibility and patience. They keep promises and tend to earn trust in situations where the foundations of life and work are put in order. On the other hand, they may take the care of others as their own responsibility too much, and be slow to notice their own fatigue and wishes. Their task in life is to accept being supported as well, while keeping the power to support, and to decide the boundaries of their burden themselves."
+        },
+        "7": {
+          "headline": "A person who seeks the answer beneath the surface of things",
+          "text": "This person's driving force is the desire to get to the bottom of the reasons behind things, rather than being satisfied with the information that appears on the surface. Even when those around them hurry toward a conclusion, they do not stop thinking until they understand for themselves. Rather than taking people's words at face value, they value gathering facts and checking with their own head. For that reason, reaching an answer can take time, but knowledge and judgments once accepted do not waver easily. Their task in life is to move the answers they reach into real action, while continuing to think."
+        },
+        "8": {
+          "headline": "A person who acts on their own judgment and produces visible results",
+          "text": "What this person seeks is to move resources and people by their own judgment and produce visible results. When they set a goal, they assemble the means to achieve it realistically, and do not avoid bold decisions. They show their strength in positions where responsibility is clear, and gain the trust of others through results. On the other hand, when the awareness of results becomes too strong, they may treat the circumstances of the people in the process, and values that do not appear in numbers, too lightly. Their task in life is to share authority and results with the people around them, while keeping the power to take the lead."
+        },
+        "9": {
+          "headline": "A person who hopes to put what they have understood to use for a wider circle",
+          "text": "What moves this person is the desire to spread their own experience and understanding into forms that serve the people around them and society. They do not hesitate to encounter diverse values, and try to reframe things from a broad perspective. They take time to deepen their thoughts inside, and have the breadth to accept differences in people's positions and ways of thinking. On the other hand, when the range of their interests spreads too wide, their priorities become unsettled and their strength is dispersed. Their task in life is to narrow down the purpose they want to value, and to concentrate their strength on realizing it."
+        },
+        "11": {
+          "headline": "A person who notices insights before they become words and gives them form for others",
+          "text": "What moves this person is the desire to catch the insights and intuitions that arise before they become words, express them, and deliver them to the people around them. They are sensitive to the atmosphere of a place and to changes in people's emotions, and they sense what lies behind surface words. They show their strength by turning what they receive inside into forms such as words and creative work. On the other hand, taking in too much of the surrounding stimulation can tire mind and body, and they also carry the frustration of being unable to put what they feel into words well. Their task in life is to take rest and distance in order to protect their keen senses, and to move their insights into concrete action."
+        },
+        "22": {
+          "headline": "A person who builds a large vision as a working structure in reality",
+          "text": "What this person seeks is to build a large vision as a working structure in reality and leave it in a form that will be used for a long time. They do not end at merely talking about ideals; they plan the necessary steps and resources and accumulate steady work. They have the power to survey the whole, place people, and stand at the front with responsibility. On the other hand, because the scale of the vision is large, the burden they carry is also large, and seeking perfection can make them strict with themselves and with others. Their task in life is to divide the plan into stages and create parts to entrust to others, so that they do not carry the large work alone."
+        }
+      },
+      "sun_sign": {
+        "aries": {
+          "headline": "A person who moves first when they spot an opportunity",
+          "text": "This person does not wait until the surrounding situation is completely in place, but acts on their own toward the opportunity that appears before them. Even in a new place, they first think about what they can do, and gather the information they need as they move. In relationships, too, they prefer straightforward expression of intent over indirect probing. Because the distance from judgment to action is short, they appear to others as a person of quick decisions. On the other hand, when their attention turns too much toward starting, the tidying up and the arrangements for continuing tend to be put off. In their engagement with the outside world, it becomes important to connect momentum to results."
+        },
+        "taurus": {
+          "headline": "A person who engages steadily, building on what their own senses have confirmed",
+          "text": "This person engages steadily, building on what they have confirmed with their own senses, rather than on sudden change. They value comfort and practicality, and continue what they have promised to the end at their own pace. In relationships, too, they judge trust by consistency of attitude and sincerity rather than by flowery words. Changing something once decided takes time, but in return they treat the people and things they engage with carefully. On the other hand, trying to preserve a familiar state, they may postpone even necessary changes. In their engagement with the outside world, it becomes important to take small renewals into their certainty."
+        },
+        "gemini": {
+          "headline": "A person who encounters new information and broadens their connection with the world",
+          "text": "This person broadens their connection with the outside world by encountering unknown information and new topics. They react quickly to changes in a situation and can choose words and movements that fit the place. In relationships, they enjoy the exchange of conversation itself, and move lightly between people of different positions. Because their interests are wide, they know the entrances to many fields. On the other hand, their interests tend to shift, and they may head for the next stimulus before deepening a single topic. In their engagement with the outside world, it becomes important to choose what to deepen from among their broadened interests."
+        },
+        "cancer": {
+          "headline": "A person who protects reassuring relationships with those close to them",
+          "text": "This person values protecting the people close to them and familiar environments, and shows their strength within relationships where they can feel at ease. They notice changes in the other person's emotions easily, and their attention also turns to unspoken anxiety and fatigue. In relationships, they prefer engaging deeply and long with people they trust over associating widely and shallowly. They value past experiences and memories and use them as material for judgment. On the other hand, when the awareness of protecting what is close grows strong, it can become harder to accept change from outside. In their engagement with the outside world, it becomes important to widen the range of their reassurance little by little."
+        },
+        "leo": {
+          "headline": "A person who expresses themselves openly and leads the room",
+          "text": "This person gains strength by putting their own presence and thoughts forward and being recognized by the people around them. They are not daunted in situations where they stand before people, and take on the role of leading the room. For people they value, they lend their strength generously, and encourage others with a dignified attitude. In relationships, they prefer frank and cheerful engagement and dislike maneuvering. On the other hand, when the awareness of evaluation grows strong, criticism becomes harder to accept, and they may become unable to yield on their own way. In their engagement with the outside world, it becomes important to direct the wish to be recognized toward results that can be shared with others."
+        },
+        "virgo": {
+          "headline": "A person who checks the details before giving something a reliable form",
+          "text": "This person does not accept the events before them as they are, but finds small differences and shortcomings. When advancing something, they check the steps and conditions and look first for the possibilities of problems arising. In relationships, too, they value actual behavior over verbal promises, and judge trust by daily accumulation. Rather than hurrying a large change, they show their strength in solving the problems in front of them one by one. On the other hand, using too much time on checking details can make them miss the opportunity to move the whole forward. In their engagement with the outside world, it becomes important to turn accuracy into actual results."
+        },
+        "libra": {
+          "headline": "A person who balances the people around them and looks for a form everyone can accept",
+          "text": "This person engages while balancing the people around them, looking for a form that everyone can accept. They observe the atmosphere of a place and the differences in position well, and try to make adjustments before conflict arises. In relationships, they value courtesy and fairness, and put their own thinking in order after hearing the other person's opinion. Because they proceed with arrangements in mind, they can devise ways to avoid sudden clashes. On the other hand, seeking fairness too much can delay decisions and put their true feelings aside. In their engagement with the outside world, it becomes important to choose with their own criteria of judgment."
+        },
+        "scorpio": {
+          "headline": "A person who seeks to engage deeply with the essence of things",
+          "text": "This person is not satisfied with superficial engagement, and seeks to engage deeply with the essence of things and people. They continue observing, and try to grasp the intentions behind words and circumstances that do not appear on the surface. In relationships, they hold a strong sense of responsibility toward those they trust, and continue engaging over a long time. Meanwhile, the process of coming to trust is careful, and they do not show their inner side easily. On the other hand, because they engage deeply, their expectations also grow large, and they may take misunderstandings with the other person strongly. In their engagement with the outside world, it becomes important to put what they feel into words little by little and share it."
+        },
+        "sagittarius": {
+          "headline": "A person who widens their view toward unfamiliar worlds",
+          "text": "This person engages with the outside world by widening their view toward unknown places and ways of thinking. They are positive about learning and moving, and grasp the large purpose before the fine steps. In relationships, they take a frank and open attitude, and try to engage with people of different cultures and values. Their optimistic outlook can also push the people around them forward. On the other hand, when their attention turns toward widening, the checking of the details in front of them and of promises tends to become lax. In their engagement with the outside world, it becomes important to connect their widened view to reliable action."
+        },
+        "capricorn": {
+          "headline": "A person who builds steadily toward a goal",
+          "text": "This person makes steady building toward a goal the axis of their engagement with the outside world. They value track record and procedure over emotion, and when they take on a responsible role, they try to carry it through to the end. In relationships, they show trust through action rather than words, and value the keeping of promises above all. They plan things from a long-term perspective and are not easily swayed by passing fashions. On the other hand, when the sense of responsibility becomes too strong, they may think of asking for help as a weakness and carry things alone. In their engagement with the outside world, it becomes important to include rest and reliance on others in the plan as well."
+        },
+        "aquarius": {
+          "headline": "A person who is not bound by existing ways and brings in new forms",
+          "text": "This person tries to bring new structures and ideas into the outside world, without being bound by existing ways. They reframe things from their own perspective and look for fair and rational forms. In relationships, they value sympathy with ideas over titles and conventions, and engage on equal terms even with people in different positions. Because their own axis of judgment is clear, they do not avoid holding opinions different from those around them. On the other hand, when ideals and ideas come first, consideration for the other person's feelings tends to be put off. In their engagement with the outside world, it becomes important to turn new ideas into forms that reach people's lives."
+        },
+        "pisces": {
+          "headline": "A person who senses other people's feelings and stays gently close",
+          "text": "This person engages with the outside world by sensing the other person's feelings and the atmosphere of a place and staying gently close. They notice feelings that are not put into words easily, and cannot leave people in difficulty alone. In relationships, they value an atmosphere of mutual reassurance over competition and conflict. They have a rich imagination and the power to take real events as stories and symbols. On the other hand, matching the other person too much can blur their own boundaries, and they may not notice while carrying fatigue. In their engagement with the outside world, it becomes important to have the habit of checking what they feel separately from the facts."
+        }
+      },
+      "twelve_stage": {
+        "chosei": {
+          "headline": "A person who grows by turning learning into strength",
+          "name": "Chosei",
+          "text": "When this person takes on a new field, they advance while turning learning itself into strength. They take in the wisdom of experienced people honestly and value the process of acquiring the foundations. Rather than hurrying to produce results, they secure the time needed for growth, and gradually nurture their own way as they continue. They are in a position to receive support from those around them easily, but for that reason they can also become accustomed to an environment with help. The key to their action is to transfer what they were taught into their own practice, and to gradually increase the strength to proceed without support."
+        },
+        "mokuyoku": {
+          "headline": "A person who changes how they present themselves with the environment and advances by trying",
+          "name": "Mokuyoku",
+          "text": "This person reacts sensitively to changes in the environment, and advances while changing how they present themselves according to the place. They adapt quickly to new relationships and places, and express what they feel frankly. In the beginning period of things there is much trial and error, and their condition tends to be swayed by the people and environments they engage with. The very process of learning through experience what suits them is this person's form of growth. Meanwhile, because they are easily influenced by their surroundings, their results change with the choice of the environments they engage with. The key to their action is to decide, in periods when they are easily swept along, the standards and the place to return to."
+        },
+        "kantai": {
+          "headline": "A person who prepares themselves, steps forward, and aims to be recognized",
+          "name": "Kantai",
+          "text": "This person devotes their energy to preparing themselves and appearing in public, and advances aiming for a place where they are recognized in social settings. Their attention turns to appearance, wording, and bearing, and the experience of fulfilling a role before people leads to confidence. Within their connections with others, they try to establish their own position, and their strength grows by standing in places where they are evaluated. Meanwhile, when the awareness of how they are seen grows strong, they may strain themselves trying to show a self beyond their actual ability. The key to their action is to nurture outer preparation and inner ability at the same speed."
+        },
+        "kenroku": {
+          "headline": "A person who builds their strength and advances steadily",
+          "name": "Kenroku",
+          "text": "Rather than obtaining a large result at once, this person reliably widens the range they can handle. When advancing things, they first grasp the necessary work and create a method that can be executed repeatedly. They apply the knowledge gained from experience to the next task, and turn it into their own strength over time. They tend to be trusted by others as a person who advances what is entrusted to them steadily. Meanwhile, if they cling to methods already acquired, they miss opportunities to take in new ways. The key to their action is not only to protect what they have built up, but to renew it as needed."
+        },
+        "teio": {
+          "headline": "A person who stands at the front and moves things with their own power",
+          "name": "Teio",
+          "text": "In the situations where their own power is displayed most, this person stands at the front and moves things forward. They have little hesitation in judgment, have momentum in executing what they decide, and are relied on as a presence that pulls others along. Even in difficult situations, they do not let go of the initiative and try to take the results upon their own responsibility. Meanwhile, because of the strength of their power, matching the opinions and pace of those around them tends to be put off, which can invite conflict. The key to their action is to be aware of the strength of their drive, and to insert a step of hearing the voices of the people involved once before deciding."
+        },
+        "sui": {
+          "headline": "A person who draws on experience to judge well and chooses a sustainable way forward",
+          "name": "Sui",
+          "text": "Rather than pushing through by momentum, this person chooses a way forward without strain, based on judgments from experience. They sense early the signs that the flow of things is changing, and distinguish the situations where strength should be conserved from those where it should be used. They make use of the knowledge and connections gained so far, and are good at advancing in ways that avoid large failures. They are often relied on by others as a calm adviser. Meanwhile, when the awareness of defense grows strong, they may distance themselves even from opportunities for new challenges. The key to their action is to set a deadline for careful judgment, and after discerning, to move without hesitation."
+        },
+        "byo": {
+          "headline": "A person who notices small signs of discord, pauses, and checks",
+          "name": "Byo",
+          "text": "This person proceeds in a way that makes them notice small discords in things and small changes in people's minds and bodies easily. By not overlooking a sense of discord and stopping to check, they can notice problems before they grow large. They value time to organize their thoughts in a quiet environment, and have the imagination to stay close to the pain and weakness of others. Meanwhile, the sharpness of their noticing can lead to an expansion of anxiety, and they may pile up worry before checking. The key to their action is to return the discord they feel to a confirmation of the facts, and to allow themselves the judgment to rest when they should rest."
+        },
+        "shi": {
+          "headline": "A person who brings things to a proper close and marks a boundary",
+          "name": "Shi",
+          "text": "This person proceeds in a way that shows strength in carrying one thing through to the end and bringing it to a close. They often take the role of discerning what should be ended, organizing it quietly, and passing it to the next. Without being swayed by emotion, they look at the whole flow and close things in a planned manner. They are also suited to leaving the experience they have accumulated in records and forms. Meanwhile, when the awareness of closing grows strong, they may treat even things still growing as if they were finished. The key to their action is, before the judgment to end something, to check just once whether it can be continued."
+        },
+        "bo": {
+          "headline": "A person who stores what they have gained inside and uses it when needed",
+          "name": "Bo",
+          "text": "This person proceeds in a way that stores the knowledge and resources they have gained inside, and takes them out to use when needed. Rather than moving conspicuously, their strength is stable when they work with concentration in a quiet environment. They have the persistence to retain things for a long time and deepen them by accumulating experience. They tend to be seen by others as a trustworthy presence who does not say much. Meanwhile, because the power to store is strong, they may hold thoughts and feelings inside and miss opportunities to share them with others. The key to their action is to bring what they have stored out regularly, and to feel that its value grows by being used."
+        },
+        "zetsu": {
+          "headline": "A person who cuts off an old current and moves into a new motion",
+          "name": "Zetsu",
+          "text": "When this person judges that a method continued until now has finished its role, they detach from attachment to the past and move to the next stage. Rather than staying in a familiar environment, they value bringing about the change the present situation needs. Their switching of action is fast, and they have the power to bring new developments to stagnant situations. However, hurrying the switch can make them let go of even experience and relationships that could still be used. What matters is to discern what should be ended. They draw a line not to deny the past, but to advance to the next."
+        },
+        "tai": {
+          "headline": "A person who notices possibilities not yet formed and nurtures them",
+          "name": "Tai",
+          "text": "This person proceeds from the process of noticing new possibilities that have not yet taken form, and nurturing them. They have a strong curiosity about unknown fields, and while gathering information and signs, they shape the next direction within themselves. They value the period of preparation before appearing in public, and try to discern possibilities without hurrying. Meanwhile, at the stage of possibility, they are not easily understood by those around them, and their direction may waver under influence. The key to their action is not to publish what they are nurturing in a hurry, but to prepare an environment and procedures that protect it until it takes a reliable form."
+        },
+        "yo": {
+          "headline": "A person who develops strength through mutual support and advances steadily",
+          "name": "Yo",
+          "text": "This person develops strength within mutual support with others, and creates a stable way of advancing. They often learn under supportive environments and people, and can make the support they received the foundation of their next action. Through the experience of being supported themselves, they also acquire ways to support others. They keep a pace without strain, and deepen trust with the people they engage with over time. Meanwhile, depending too much on an environment with support can make them avoid situations where they must decide alone. The key to their action is to widen, little by little, the range they can take on, while keeping gratitude for the support."
+        }
+      }
+    },
+    "age_stages": {
+      "stages": {
+        "S0": {
+          "name": "Foundation Formation",
+          "scene": "a reassuring environment, daily routines, exploration",
+          "challenge": "the relationship between your own pace and the surrounding environment",
+          "concern_theme": "your own pace and the surrounding environment"
+        },
+        "S1": {
+          "name": "Learning and Peers",
+          "scene": "learning, rules, friends, a sense of self-efficacy",
+          "challenge": "participating in a group and expressing your own will",
+          "concern_theme": "adapting to a group and expressing yourself"
+        },
+        "S2": {
+          "name": "Self-Formation",
+          "scene": "being yourself, independence, evaluation by others",
+          "challenge": "evaluation by others and your own judgment",
+          "concern_theme": "evaluation by others and self-judgment"
+        },
+        "S3": {
+          "name": "Transition to Independence",
+          "scene": "paths forward, work, self-determination, managing daily life",
+          "challenge": "broadening choices and settling on a choice",
+          "concern_theme": "the number of choices and deciding a path forward"
+        },
+        "S4": {
+          "name": "Building Life Foundations",
+          "scene": "work, developing abilities, relationships, designing daily life",
+          "challenge": "combining the life you want with a sustainable life",
+          "concern_theme": "your hopes and the foundations of daily life"
+        },
+        "S5": {
+          "name": "Expanding Roles and Review",
+          "scene": "responsibility, multiple roles, life priorities",
+          "challenge": "time used for others and time used for yourself",
+          "concern_theme": "responsibility to others and time for yourself"
+        },
+        "S6": {
+          "name": "Preparing for Transition",
+          "scene": "reviewing work and roles, designing the future",
+          "challenge": "whether to maintain a role or change it into a new form",
+          "concern_theme": "maintaining the current state and moving into a new role"
+        },
+        "S7": {
+          "name": "Reorganizing Activities",
+          "scene": "social participation, restructuring roles, time for yourself",
+          "challenge": "finding your own activities to replace previous roles",
+          "concern_theme": "changes in roles and your own value"
+        },
+        "S8": {
+          "name": "Reorganizing Daily Life",
+          "scene": "autonomy, relationships, adjusting the living environment",
+          "challenge": "using needed support while maintaining your own will",
+          "concern_theme": "autonomy and support from others"
+        },
+        "S9": {
+          "name": "Long-Term Continuation",
+          "scene": "self-determination, connection, passing on experience",
+          "challenge": "using relationships with others while maintaining who you are",
+          "concern_theme": "self-determination and connection with people"
+        }
+      },
+      "stage_narratives": {
+        "S0": {
+          "past_frame": "The period from age 0 to 5 was a stage when, in a reassuring environment, the rhythm of daily life and your own pace were formed. The characteristic of {attr_phrase} tended to appear early, in relationships with people close to you and in daily play and exploration.",
+          "current_frame": "You are now in a period of creating your own pace within a reassuring environment. The characteristic of {attr_phrase} is nurtured in daily life and in relationships with people close to you.",
+          "next_frame": "Next comes a stage in which learning and relationships with peers broaden. The characteristic of {attr_phrase} will appear when you show your own will within a group."
+        },
+        "S1": {
+          "past_frame": "The period from age 6 to 11 was a stage of encountering learning and rules and testing your strength in relationships with friends. The characteristic of {attr_phrase} tended to appear when you showed your own will while participating in a group.",
+          "current_frame": "You are now in a period of confirming your strength through learning and relationships with peers. The characteristic of {attr_phrase} appears when you choose how to participate in a group.",
+          "next_frame": "Next comes a stage of forming your own judgment between being yourself and evaluation by others. The characteristic of {attr_phrase} will appear when you keep your own thinking while remaining aware of other people’s eyes."
+        },
+        "S2": {
+          "past_frame": "The period from age 12 to 17 was a stage of seeking to be yourself and moving toward independence while wavering between evaluation by others and your own judgment. The characteristic of {attr_phrase} tended to appear in the question of how to keep your own thinking in settings where you were evaluated.",
+          "current_frame": "You are now in a period of forming who you are, in which the center is how to balance evaluation by others with your own judgment. The characteristic of {attr_phrase} appears when you try to choose your direction for yourself.",
+          "next_frame": "Next comes a stage of settling choices about your path and daily life for yourself. The characteristic of {attr_phrase} will appear between broadening choices and deciding on one."
+        },
+        "S3": {
+          "past_frame": "The period from age 18 to 24 was a stage of beginning to carry your path, work, and management of daily life in your own hands. The characteristic of {attr_phrase} tended to appear when you settled your own choice while broadening the choices.",
+          "current_frame": "You are now in a period of building self-determination and management of daily life by your own strength during the transition to independence. The characteristic of {attr_phrase} appears most strongly when you choose a path or a way of working.",
+          "next_frame": "Next comes a stage of arranging the foundations of work and daily life into a sustainable form. The characteristic of {attr_phrase} will appear when you combine the life you want with a life you can continue."
+        },
+        "S4": {
+          "past_frame": "The period from age 25 to 39 was a stage of building the foundations of daily life through work, developing abilities, and relationships. The characteristic of {attr_phrase} tended to appear when you sought to combine the life you wanted with a sustainable life.",
+          "current_frame": "You are now in a period of realizing the life you want while forming the foundations of work and daily life. The characteristic of {attr_phrase} appears both when you extend your abilities and when you design daily life.",
+          "next_frame": "Next comes a stage in which roles broaden and life priorities are reviewed again. The characteristic of {attr_phrase} will appear when you consider the allocation of time used for others and time used for yourself."
+        },
+        "S5": {
+          "past_frame": "The period from age 40 to 54 was a stage in which responsible roles increased and priorities were reviewed while carrying multiple roles. The characteristic of {attr_phrase} tended to appear between time used for others and time used for yourself.",
+          "current_frame": "You are now in a period of reviewing how you use time while taking on responsibility and multiple roles. The characteristic of {attr_phrase} appears when you decide the priority of roles.",
+          "next_frame": "Next comes a stage of reviewing the form of work and roles and making the design of the future concrete. The characteristic of {attr_phrase} will appear when you consider whether to maintain a role or change it into a new form."
+        },
+        "S6": {
+          "past_frame": "The period from age 55 to 64 was a stage in which reviewing work and roles overlapped with designing the future. The characteristic of {attr_phrase} tended to appear when you considered whether to maintain a role you had continued or change it into a new form.",
+          "current_frame": "You are now in a period of reviewing previous roles and making the design of your life from here concrete. The characteristic of {attr_phrase} appears between maintaining the current state and moving into a new form.",
+          "next_frame": "Next comes a stage of rearranging social participation and the form of roles and placing your own time back at the center. The characteristic of {attr_phrase} will appear when you look for your own activities to replace previous roles."
+        },
+        "S7": {
+          "past_frame": "The period from age 65 to 74 was a stage of rearranging how you use your time through social participation and restructuring roles. The characteristic of {attr_phrase} tended to appear when you found your own activities to replace previous roles.",
+          "current_frame": "You are now in a period of restructuring the form of roles and deciding for yourself how to use your time. The characteristic of {attr_phrase} appears when you choose new activities and relationships.",
+          "next_frame": "Next comes a stage of adjusting the living environment and relationships while preserving autonomy. The characteristic of {attr_phrase} will appear when you use needed support while maintaining your own will."
+        },
+        "S8": {
+          "past_frame": "The period from age 75 to 89 was a stage of adjusting the living environment and relationships while valuing autonomy. The characteristic of {attr_phrase} tended to appear when you accepted support from others while maintaining your own will.",
+          "current_frame": "You are now in a period of arranging your living environment and relationships while placing your own will at the center. The characteristic of {attr_phrase} appears when you choose needed support by your own judgment.",
+          "next_frame": "Next comes a stage of keeping self-determination and connection with people for a long time and passing experience on to others. The characteristic of {attr_phrase} will appear when you use relationships with others while maintaining who you are."
+        },
+        "S9": {
+          "past_frame": "The period from age 90 onward was a stage of passing accumulated experience on to others while keeping self-determination and connection with people. The characteristic of {attr_phrase} tended to appear when you maintained who you are.",
+          "current_frame": "You are now in a period of building your days while valuing both who you are and your connections with others. The characteristic of {attr_phrase} appears when you decide things by your own will.",
+          "continuing_frame": "From here on as well, the themes of self-determination and connection with people continue. The characteristic of {attr_phrase} will continue to work importantly when you keep your own will and pass experience on to others."
+        }
+      },
+      "attribute_concerns": {
+        "LEAD": {
+          "direction": "the difficulty of leaving things to others",
+          "concern_text": "Because the strength to decide and move forward yourself is strong, this concern tends to grow in situations where you leave things to others. When the way a person you entrusted proceeds differs from your standard, you may end up taking it back yourself, increasing both your burden and the distance from others at the same time. This tendency appears more readily in stages of life when your role becomes larger.",
+          "remedy_text": "The key to responding is not to weaken the strength to lead, but to clarify the scope you will entrust in advance. If you decide not to intervene in the entrusted scope and to check only the result, you can use the strength of others while keeping your own speed."
+        },
+        "COOP": {
+          "direction": "the difficulty of prioritizing your own wishes",
+          "concern_text": "Because you value harmony with others, this concern tends to grow when you voice your own wishes. While prioritizing the atmosphere of the place, your wishes are put second, and strain accumulates before you notice. In stages of life when the number of people involved increases, this burden grows quietly.",
+          "remedy_text": "The key to responding is to decide your own wishes first, before entering coordination. If you separate within yourself what you can yield from what you cannot, you can keep gentle relationships while placing your own wishes in the same setting."
+        },
+        "BOLD": {
+          "direction": "the burden of insufficient preparation",
+          "concern_text": "Because the speed of stepping forward is a strength, this concern tends to grow when you begin before preparation has caught up. You may be chased by checking and cleanup after starting to move, leaving no reserve for the situations where your original strength should be used. This burden becomes more noticeable in stages of life when you step into new roles or environments.",
+          "remedy_text": "The key to responding is to make only a minimum checklist before acting. If the items to check are in a countable form, you can reduce only the burden of cleanup without lowering the speed of stepping forward."
+        },
+        "CAUTIOUS": {
+          "direction": "postponing decisions",
+          "concern_text": "Because your way of proceeding after checking conditions is strong, this concern tends to grow at the moment of decision. As the number of things to check increases, the conclusion shifts later, and even after an opportunity has been missed, examination alone may continue. In stages of life when choices carry more weight, the burden of postponement grows.",
+          "remedy_text": "The key to responding is to decide the deadline and criteria for a decision in advance. If you establish that, when the deadline arrives, you will decide with the material available at that point, caution continues to work as a strength for avoiding failure."
+        },
+        "BURST": {
+          "direction": "the burden of continuation",
+          "concern_text": "Because your way of concentrating strength in a short period is strong, this concern tends to grow when you continue something you have begun. Against the momentum of the first move, the arrangements for continuation may be thin, and efforts that stop midway can accumulate. In stages of life when long-term efforts increase, this burden appears more readily.",
+          "remedy_text": "The key to responding is to divide work into small pieces and make a form in which each can be finished one by one. When a large effort is changed into an accumulation of small completions, the strength of a surge can be connected to continuing results."
+        },
+        "SUSTAIN": {
+          "direction": "delay in responding to change",
+          "concern_text": "Because the strength to continue is a strength, this concern tends to grow when a method needs to change. You may continue a method that no longer fits, and responding to change may repeatedly be one step late. In stages of life when environmental changes increase, this delay is more likely to be felt as a burden.",
+          "remedy_text": "The key to responding is to protect the act of continuing itself while trying a small change first. Rather than changing everything at once, if you replace only one part with a new method and check it, you can bring in renewal while preserving perseverance."
+        },
+        "PLAN": {
+          "direction": "the burden when things depart from the plan",
+          "concern_text": "Because the strength to draw the whole flow first is strong, this concern tends to grow when an event departs from the plan. Accepting an unexpected change can take time, and during recovery both feelings and work can easily stop. In stages of life when the people and conditions involved increase, unexpected situations also increase.",
+          "remedy_text": "The key to responding is to build room for change into the plan in advance. If reserve time and alternative steps are part of the plan from the beginning, you can respond to change while preserving order."
+        },
+        "RESPOND": {
+          "direction": "the difficulty of forming an outlook",
+          "concern_text": "Because the strength to move in response to the situation is strong, this concern tends to grow when you form an outlook for what lies ahead. While you are chased by immediate responses, long-term accumulation can become thin, and you may notice insufficient preparation later. In stages of life when designing the future is required, this difficulty appears more readily.",
+          "remedy_text": "The key to responding is to record briefly what you learned each time you respond and leave it as material for the next judgment. Instead of making a large plan, if you check only your current position at each turning point, you can keep an outlook while preserving the softness of responsiveness."
+        },
+        "EXPRESS": {
+          "direction": "expressing opinions too strongly",
+          "concern_text": "Because the strength to put feelings into words is strong, this concern tends to grow when you state an opinion. When the force of conveying stands first, the next words may overlap before the other person has received them, and the message may be conveyed more strongly than intended. In stages of life when relationships broaden, this mismatch is more likely to occur.",
+          "remedy_text": "The key to responding is to narrow the intended recipient and the single main point before expressing it. Once the point is set, the force of expression changes from a force that overwhelms the other person into a force that draws out understanding."
+        },
+        "OBSERVE": {
+          "direction": "the difficulty of conveying thoughts outward",
+          "concern_text": "Because the strength to observe and grasp is strong, this concern tends to grow when you convey your own thoughts outward. Even though the material is ready, the opportunity to speak shifts later, and your thoughts may remain uncommunicated to others. In stages of life when your own judgment is required, this difficulty is more likely to become a burden.",
+          "remedy_text": "The key to responding is to attach a deadline for conveying to the material gained through observation. If you decide to present your current thinking when the deadline arrives, rather than after it has been perfectly organized, you can share your thoughts while preserving accuracy."
+        },
+        "EXPLORE": {
+          "direction": "broadening choices too far",
+          "concern_text": "Because the strength to deepen understanding and broaden choices is strong, this concern tends to grow when you narrow down to one. The more you research, the more candidates increase, and the material for deciding can delay the decision itself. In stages of life when choices about paths and ways of living overlap, this broadening is more likely to become a burden.",
+          "remedy_text": "The key to responding is to decide the scope and deadline for research in advance and choose the one that best fits the conditions within that scope. You can create your own point of moving into action while preserving depth of understanding."
+        },
+        "PRACTICAL": {
+          "direction": "rushing results too much",
+          "concern_text": "Because the strength to give things form is strong, this concern tends to grow during the process before results appear. By prioritizing immediate efficiency, efforts that take time to nurture and values that do not appear in numbers may be put second. In stages of life when results are required, this rushing appears more readily.",
+          "remedy_text": "The key to responding is to reserve a small frame even for efforts whose effects do not appear immediately. If time for investment in the future is included in the plan while practical reliability remains as it is, both can be maintained together."
+        },
+        "REFLECT": {
+          "direction": "attention concentrating inward",
+          "concern_text": "Because the strength to organize experience inwardly is strong, this concern tends to grow when thoughts gather inward. Reflection may replace action, and opportunities to go outward while holding feelings and thoughts may decrease. In stages of life when time spent thinking alone increases, this concentration is more likely to become a burden.",
+          "remedy_text": "The key to responding is to set a boundary for reflection and move just one insight gained into action. If you go outward even by a small step, reflection changes from material to hold inside into material for progress."
+        },
+        "SOCIAL": {
+          "direction": "attention turning too much to evaluation by others",
+          "concern_text": "Because the strength to warm places of connection with people is strong, this concern tends to grow when evaluation by others is on your mind. When attention turns too much to the other person’s reactions, your own judgment and time for rest can be cut away. In stages of life when the number of people involved increases, this burden accumulates more readily.",
+          "remedy_text": "The key to responding is to separate places for connecting from places for resting. If you have both time to enjoy relationships with people and time to return to your own center away from evaluation, you can keep the strength of sociability for a long time."
+        },
+        "STABLE": {
+          "direction": "resistance to changing the current state",
+          "concern_text": "Because the strength to arrange and preserve foundations is strong, this concern tends to grow when you change the current state. Even necessary change may be postponed, and by the time you notice, the burden of changing may have become large. In stages of life when environmental transitions arrive, this resistance appears more readily.",
+          "remedy_text": "The key to responding is to divide the range to change into small parts and test them. If you change and check only one part rather than moving the whole foundation, you can bring in renewal while preserving stability."
+        },
+        "CHANGE": {
+          "direction": "the burden of maintaining stability",
+          "concern_text": "Because the strength to move into a new form is strong, this concern tends to grow when you keep a stable state. Change itself can easily become the goal, and you may let go even of experience and relationships that are still useful. In stages of life when foundations are being built, this burden is more likely to affect results.",
+          "remedy_text": "The key to responding is to write down separately what will change and what will remain. If what will remain is settled first, the power of change becomes fruitful renewal, and stability can be protected at the same time."
+        }
+      }
+    },
+    "site_definitions": {
+      "attr_phrase": {
+        "LEAD": "deciding for yourself and moving forward",
+        "COOP": "moving forward while seeking harmony with others",
+        "EXPLORE": "moving forward by digging deeply into why things happen",
+        "PRACTICAL": "moving forward by turning ideals into concrete steps",
+        "EXPRESS": "moving forward by putting feelings into words and delivering them",
+        "OBSERVE": "moving forward while noticing and checking small changes",
+        "CAUTIOUS": "moving forward carefully after checking the conditions",
+        "BOLD": "moving forward by stepping out boldly without missing an opportunity",
+        "SUSTAIN": "moving forward by continuing tenaciously at a steady pace",
+        "BURST": "reacting quickly to an opportunity and concentrating your strength",
+        "PLAN": "moving forward after drawing the whole flow",
+        "RESPOND": "moving forward by responding flexibly to the situation",
+        "REFLECT": "moving forward after reflecting inwardly on experience",
+        "SOCIAL": "moving forward while warming connections with people",
+        "STABLE": "moving forward while arranging the foundation and keeping it from collapsing",
+        "CHANGE": "moving forward by letting go of what has served its role and moving into a new form"
+      },
+      "role_label": {
+        "life_path": "Life Path",
+        "sun_sign": "Sun Sign",
+        "twelve_stage": "Twelve Stage"
+      },
+      "condition_text": {
+        "agency": "when agreement with the people around you is needed",
+        "thinking": "when a long-term perspective is required",
+        "expression": "when the situation should be assessed first",
+        "risk": "when an opportunity must not be missed",
+        "tempo": "at the decisive moment",
+        "design": "when an unexpected change occurs",
+        "awareness": "when time alone to think is needed",
+        "change": "when the current state should be protected"
+      }
+    }
+  }
+}

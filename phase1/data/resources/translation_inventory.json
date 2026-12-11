@@ -1,0 +1,3454 @@
+{
+  "purpose": "翻訳対象の一覧（設計書 v2 §10.2）。P1-10（言語層・英語と用語辞書）が消費する棚卸しであり、翻訳そのものは含まない。",
+  "method": "data は正本データの文字列リーフのうち日本語を含むものを全数列挙（1リーフ = 1項目）。識別子・属性コード等の言語非依存の文字列は翻訳対象に含めない。code は凍結正本のスクリプト（データ定義を除く）の日本語文字列リテラルを連結断片単位で列挙し、同文は1件、データ側と同一文のものは重複として除いた。ui はマークアップのテキスト行を同条件で列挙した。",
+  "exclusions": [
+    "data/content/interpretation_rules.json の basis 等の管理文（同一文の繰り返しであり、利用者向け文章ではない）は翻訳対象に含めない。",
+    "site_definitions.json の purpose／source 等の管理文は翻訳対象に含めない。",
+    "年齢区分×属性の論理上の組み合わせ（設計書 v2 §10.2 の言う480項目規模）は、実データでは属性単位の表（16属性×3項目 = 48項目）として存在するため、実在する項目のみを数える（限定訂正記録兼追加設計補遺 §3）。"
+  ],
+  "total": 685,
+  "counts_by_category": {
+    "meta": 3,
+    "element_text": 82,
+    "attribute": 80,
+    "assembly": 64,
+    "age_stage_meta": 25,
+    "age_stage": 72,
+    "stage_narrative": 32,
+    "attribute_concern": 49,
+    "attr_phrase": 16,
+    "role_label": 3,
+    "condition_text": 8,
+    "site_definition": 29,
+    "sign_name": 12,
+    "code_text": 159,
+    "ui_text": 51
+  },
+  "items": [
+    {
+      "id": "content.meta.title",
+      "category": "meta",
+      "text": "年月日紋譜 読みのコンテンツデータ"
+    },
+    {
+      "id": "content.meta.design_source",
+      "category": "meta",
+      "text": "notes/elis_research_21_reading_content.md (E.L.I.S. 依頼 #21 / EVP/1-20261209-281)"
+    },
+    {
+      "id": "content.meta.notes",
+      "category": "meta",
+      "text": "要素テキストは属性割り当て表と意味が一致するよう執筆。element_texts のうち life_path.1, life_path.7, sun_sign.aries, sun_sign.virgo, twelve_stage.kenroku, twelve_stage.zetsu の6件は E.L.I.S. 完成文を原文のまま収録 (source: elis_original)。他は同文体での新規執筆 (source: original)。属性コードは内部処理用であり、サイトには原則表示しない。"
+    },
+    {
+      "id": "content.element_texts.life_path.1.headline",
+      "category": "element_text",
+      "text": "自分の手で道を切り開くことを求める人"
+    },
+    {
+      "id": "content.element_texts.life_path.1.text",
+      "category": "element_text",
+      "text": "この人を動かすのは、自分の意思で何かを始め、自分の判断で結果を生み出したいという欲求だ。誰かが決めた道を歩くより、自分で選んだ道に責任を持つことに意味を見いだす。考えが固まると行動への移行が速く、周囲の反応を待たずに着手する。反面、自分で進められることまで他人に任せるのが苦手で、協力を求める前に一人で抱え込む。人生の課題は、主導権を手放さずに他者の力も活用することだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.2.headline",
+      "category": "element_text",
+      "text": "人との調和の中で、安心できる関係を築く人"
+    },
+    {
+      "id": "content.element_texts.life_path.2.text",
+      "category": "element_text",
+      "text": "この人が求めるのは、周囲との調和を保ちながら、誰もが安心して関われる関係を築くことだ。人の表情や場の空気をよく観察し、相手が何を必要としているかを考えてから言葉を選ぶ。自分の意見を押し通すより、異なる意見の間を取り持つ場面で力を発揮する。反面、対立を避けようとして自分の希望を後回しにし、気づかないうちに無理を重ねることがある。人生の課題は、穏やかな関わりを保ちながら、自分の気持ちも同じように大切にすることだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.3.headline",
+      "category": "element_text",
+      "text": "感じたことを言葉にして、周囲と分かち合う人"
+    },
+    {
+      "id": "content.element_texts.life_path.3.text",
+      "category": "element_text",
+      "text": "この人を動かすのは、感じたことや思いついたことを言葉にして、周囲と分かち合いたいという欲求だ。会話の中で考えを広げることを好み、人と関わる場面で発想が活発になる。興味を持ったことには素早く反応し、その場の空気を明るく変える力を持つ。反面、関心が次々と移りやすく、始めたことを最後まで続ける前に新しい話題へ移ってしまう。人生の課題は、表現の勢いを保ちながら、届けたい相手と内容を絞り、形になるまで育てることだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.4.headline",
+      "category": "element_text",
+      "text": "確かな順序で積み上げ、続けられる基盤を作る人"
+    },
+    {
+      "id": "content.element_texts.life_path.4.text",
+      "category": "element_text",
+      "text": "この人が求めるのは、物事を確かな順序で積み上げ、安心して続けられる基盤を作ることだ。取り組む前に手順と条件を確かめ、無理のない計画を立ててから動き出す。一度決めたことは途中で投げ出さず、同じ作業でも着実に続ける粘り強さを持つ。反面、計画から外れる変更を受け入れるのに時間がかかり、慎重さが判断の遅れにつながることがある。人生の課題は、安定した進め方を守りながら、変化が必要なときには計画そのものを見直すことだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.5.headline",
+      "category": "element_text",
+      "text": "未知の経験を求めて、自分の世界を広げる人"
+    },
+    {
+      "id": "content.element_texts.life_path.5.text",
+      "category": "element_text",
+      "text": "この人を動かすのは、まだ経験していない世界に触れ、自分の可能性を広げたいという欲求だ。変化のある環境に刺激を受け、状況に応じて素早く動き方を変える。決まった手順に縛られるより、実際に試しながら学ぶことで力を伸ばしていく。反面、同じ状態が長く続くと退屈を覚え、実りのある取り組みまで途中で手放してしまうことがある。人生の課題は、自由に動き続けるための軸を持ち、広げた経験を一つの力として結びつけることだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.6.headline",
+      "category": "element_text",
+      "text": "身近な人の安心を、実務的な支えで守る人"
+    },
+    {
+      "id": "content.element_texts.life_path.6.text",
+      "category": "element_text",
+      "text": "この人が求めるのは、身近な人が安心して暮らせる状態を、実務的な支えによって保つことだ。相手に必要なことを具体的に考え、目立たない作業でも責任を持って根気よく続ける。約束を守り、生活や仕事の基盤を整える場面で信頼を集めやすい。反面、周囲の世話を自分の責任と捉えすぎて、自分の疲れや希望に気づくのが遅れることがある。人生の課題は、支える力を保ちながら、支えられることも受け入れ、負担の境界を自分で決めることだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.7.headline",
+      "category": "element_text",
+      "text": "物事の奥にある答えを求める人"
+    },
+    {
+      "id": "content.element_texts.life_path.7.text",
+      "category": "element_text",
+      "text": "この人の原動力は、表面に現れた情報だけで納得せず、その背後にある理由を突き止めたいという欲求だ。周囲が結論を急いでいても、自分が理解できるまで考えることをやめない。人の言葉をそのまま受け取るより、事実を集め、自分の頭で確かめることを重視する。そのため、答えを出すまでに時間がかかることもあるが、一度納得した知識や判断は簡単には揺らがない。人生の課題は、考えることを続けながら、得た答えを現実の行動へ移すことだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.8.headline",
+      "category": "element_text",
+      "text": "自分の判断で動かし、目に見える成果を生む人"
+    },
+    {
+      "id": "content.element_texts.life_path.8.text",
+      "category": "element_text",
+      "text": "この人が求めるのは、自分の判断で資源や人を動かし、目に見える成果を生み出すことだ。目標を定めると、達成に必要な手段を現実的に組み立て、大胆な決断も避けない。責任の所在が明確な立場でこそ力を発揮し、結果をもって周囲からの信頼を得ていく。反面、成果への意識が強すぎると、過程にいる人の事情や、数字に表れない価値を軽く扱うことがある。人生の課題は、主導する力を保ちながら、権限と成果を周囲と分かち合うことだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.9.headline",
+      "category": "element_text",
+      "text": "得た理解を広く役立てたいと願う人"
+    },
+    {
+      "id": "content.element_texts.life_path.9.text",
+      "category": "element_text",
+      "text": "この人を動かすのは、自分の経験や理解を、周囲や社会の役に立つ形へ広げたいという欲求だ。多様な価値観に触れることをいとわず、物事を広い視点から捉え直そうとする。内面で考えを深める時間を持ち、人の立場や考え方の違いを受け止める度量がある。反面、関心の範囲が広がりすぎると、優先順位が定まらず、力を分散させてしまうことがある。人生の課題は、大切にしたい目的を絞り、その実現のために自分の力を集中させることだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.11.headline",
+      "category": "element_text",
+      "text": "言葉になる前の気づきを捉え、形にして届ける人"
+    },
+    {
+      "id": "content.element_texts.life_path.11.text",
+      "category": "element_text",
+      "text": "この人を動かすのは、言葉になる前の気づきや直感を捉え、それを表現して周囲に届けたいという欲求だ。場の空気や人の感情の変化に敏感で、表面の言葉の奥にあるものを感じ取る。内面で受け取ったものを、言葉や創作などの形に変えることで力を発揮する。反面、周囲の刺激を受けすぎると心身が疲れやすく、感じたことをうまく言葉にできないもどかしさも抱える。人生の課題は、鋭い感覚を守るために休息と距離を取り、気づきを具体的な行動へ移すことだ。"
+    },
+    {
+      "id": "content.element_texts.life_path.22.headline",
+      "category": "element_text",
+      "text": "大きな構想を、現実の仕組みとして築き上げる人"
+    },
+    {
+      "id": "content.element_texts.life_path.22.text",
+      "category": "element_text",
+      "text": "この人が求めるのは、大きな構想を現実の仕組みとして築き上げ、長く使われる形に残すことだ。理想を語るだけで終わらせず、必要な手順と資源を計画し、地道な作業を積み重ねる。全体を見渡して人を配置し、責任を持って先頭に立つ力がある。反面、構想の規模が大きい分、抱える負担も大きくなり、完璧を求めて自分にも周囲にも厳しくなることがある。人生の課題は、計画を段階に分けて任せる部分を作り、大きな仕事を一人で背負わないことだ。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.aries.headline",
+      "category": "element_text",
+      "text": "機会を見つけたら、自分から動く人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.aries.text",
+      "category": "element_text",
+      "text": "この人は、周囲の状況が完全に整うのを待たず、目の前に現れた機会へ自分から働きかける。初めての場所でも、まず何ができるかを考え、動きながら必要な情報を集めていく。人との関係でも、遠回しな探り合いより率直な意思表示を好む。判断から行動までの距離が短いため、周囲には決断の速い人物として映る。反面、始めることに意識が向きすぎると、後始末や継続の段取りが後回しになる。外界との関わりでは、勢いを成果へ結びつけることが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.taurus.headline",
+      "category": "element_text",
+      "text": "自分の感覚で確かめたものを土台に、着実に関わる人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.taurus.text",
+      "category": "element_text",
+      "text": "この人は、急な変化より、自分の感覚で確かめた確かなものを土台に関わっていく。心地よさや実用性を大切にし、約束したことは自分のペースで最後まで続ける。人との関係でも、言葉の華やかさより、態度の一貫性や誠実さを見て信頼を判断する。一度決めたことを変えるには時間がかかるが、その分、関わった相手や物事を大切に扱う。反面、慣れた状態を守ろうとして、必要な変化まで先延ばしにすることがある。外界との関わりでは、確かさの中に小さな更新を取り入れることが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.gemini.headline",
+      "category": "element_text",
+      "text": "新しい情報に触れて、世界との関わりを広げる人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.gemini.text",
+      "category": "element_text",
+      "text": "この人は、未知の情報や新しい話題に触れることで、外の世界との関わりを広げていく。状況の変化に素早く反応し、その場に合った言葉や動きを選ぶことができる。人との関係では、会話のやり取りそのものを楽しみ、異なる立場の人の間を軽やかに行き来する。興味の対象が広いため、多くの分野の入口を知っている。反面、関心が移りやすく、一つの話題を深める前に次の刺激へ向かうことがある。外界との関わりでは、広げた関心の中から深める対象を選ぶことが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.cancer.headline",
+      "category": "element_text",
+      "text": "身近な人と安心できる関係を守る人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.cancer.text",
+      "category": "element_text",
+      "text": "この人は、身近な人や慣れた環境を守ることを大切にし、安心できる関係の中で力を発揮する。相手の感情の変化に気づきやすく、言葉にされない不安や疲れにも目が向く。人との関係では、広く浅く付き合うより、信頼できる相手と深く長く関わることを好む。過去の経験や思い出を大切にし、それを判断の材料にする。反面、身近なものを守ろうとする意識が強まると、外からの変化を受け入れにくくなることがある。外界との関わりでは、安心の範囲を少しずつ広げていくことが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.leo.headline",
+      "category": "element_text",
+      "text": "自分を表に出し、場を引っ張る人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.leo.text",
+      "category": "element_text",
+      "text": "この人は、自分の存在や考えを表に出し、周囲に認められることで力を得ていく。人前に立つ場面でも物おじせず、場を引っ張る役割を引き受ける。大切な相手には惜しみなく力を貸し、堂々とした態度で周囲を励ます。人との関係では、率直で明るい関わりを好み、駆け引きを嫌う。反面、評価への意識が強まると、批判を受け入れにくくなり、自分のやり方を譲れなくなることがある。外界との関わりでは、認められたい気持ちを、周囲と分かち合える成果へ向けることが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.virgo.headline",
+      "category": "element_text",
+      "text": "細部を確かめてから、確かな形にする人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.virgo.text",
+      "category": "element_text",
+      "text": "この人は、目の前の出来事をそのまま受け入れず、細かな違いや不足を見つけ出す。何かを進めるときには、手順や条件を確認し、問題が起きる可能性を先に探す。人との関係でも、口約束より実際の行動を重視し、信頼は日々の積み重ねによって判断する。大きな変化を急ぐより、目の前にある問題を一つずつ解決することに力を発揮する。反面、細部の確認に時間を使いすぎると、全体を前へ進める機会を逃す。外界との関わりでは、正確さを実際の成果へ変えることが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.libra.headline",
+      "category": "element_text",
+      "text": "周囲のバランスを取り、納得できる形を探す人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.libra.text",
+      "category": "element_text",
+      "text": "この人は、周囲とのバランスを取りながら、誰もが納得できる形を探して関わっていく。場の空気や立場の違いをよく見て、対立が起きる前に調整しようとする。人との関係では、礼儀と公平さを大切にし、相手の意見を聞いたうえで自分の考えを整える。段取りを考えて物事を進めるため、急な衝突を避ける工夫ができる。反面、公平さを求めるあまり決断が遅れ、自分の本音を後回しにすることがある。外界との関わりでは、自分なりの判断基準を持って選ぶことが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.scorpio.headline",
+      "category": "element_text",
+      "text": "物事の本質に深く関わろうとする人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.scorpio.text",
+      "category": "element_text",
+      "text": "この人は、表面的な関わりでは満足せず、物事や人の本質に深く関わろうとする。観察を続け、言葉の奥にある意図や、表に出ない事情まで捉えようとする。人との関係では、信頼した相手には強い責任感を持ち、長く関わり続ける。一方、信頼するまでの過程は慎重で、内面を簡単には見せない。反面、深く関わる分だけ期待も大きくなり、相手との行き違いを強く受け止めることがある。外界との関わりでは、感じたことを少しずつ言葉にして共有することが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.sagittarius.headline",
+      "category": "element_text",
+      "text": "未知の世界へ視野を広げていく人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.sagittarius.text",
+      "category": "element_text",
+      "text": "この人は、未知の場所や考え方に向かって視野を広げることで、外の世界と関わっていく。学ぶことや移動することに前向きで、細かな手順より大きな目的を先に捉える。人との関係では、率直で開かれた態度を取り、異なる文化や価値観の相手とも関わりを持とうとする。楽観的な見通しが、周囲の背中を押すこともある。反面、広げることに意識が向くと、目の前の細部や約束の確認が疎かになることがある。外界との関わりでは、広げた視野を確かな行動と結びつけることが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.capricorn.headline",
+      "category": "element_text",
+      "text": "目標へ向けて着実に積み上げる人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.capricorn.text",
+      "category": "element_text",
+      "text": "この人は、目標に向かって着実に積み上げることを、外の世界との関わり方の軸にしている。感情より実績や手順を重視し、責任ある役割を引き受けると最後までやり遂げようとする。人との関係では、言葉より行動で信頼を示し、約束の履行を何より大切にする。長期的な視点で物事を計画し、目先の流行に流されにくい。反面、責任感が強すぎると、助けを求めることを弱さと考え、一人で抱え込むことがある。外界との関わりでは、休むことや頼ることも計画のうちに入れることが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.aquarius.headline",
+      "category": "element_text",
+      "text": "既存のやり方にとらわれず、新しい形を持ち込む人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.aquarius.text",
+      "category": "element_text",
+      "text": "この人は、既存のやり方にとらわれず、新しい仕組みや考え方を外の世界へ持ち込もうとする。物事を独自の視点で捉え直し、公平で合理的な形を探す。人との関係では、肩書きや慣習より考え方への共感を重視し、立場の異なる人とも対等に関わる。自分の判断軸がはっきりしているため、周囲と違う意見を持つことも避けない。反面、理想や考えが先に立つと、相手の感情への配慮が後回しになることがある。外界との関わりでは、新しい考えを人の暮らしに届く形に変えることが重要になる。"
+    },
+    {
+      "id": "content.element_texts.sun_sign.pisces.headline",
+      "category": "element_text",
+      "text": "相手の気持ちを感じ取り、柔らかく寄り添う人"
+    },
+    {
+      "id": "content.element_texts.sun_sign.pisces.text",
+      "category": "element_text",
+      "text": "この人は、相手の感情や場の雰囲気を感じ取り、柔らかく寄り添う形で外の世界と関わる。言葉にされない気持ちに気づきやすく、困っている人を放っておけない。人との関係では、競争や対立より、互いに安心できる空気を大切にする。想像力が豊かで、現実の出来事を物語や象徴として捉える力がある。反面、相手に合わせすぎると自分の境界が曖昧になり、疲れを抱えたまま気づかないことがある。外界との関わりでは、感じたことを事実と分けて確かめる習慣が重要になる。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.chosei.name_ja",
+      "category": "element_text",
+      "text": "長生"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.chosei.headline",
+      "category": "element_text",
+      "text": "学ぶことを力に変えながら、育っていく人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.chosei.text",
+      "category": "element_text",
+      "text": "この人は、新しい分野に取り組むとき、学ぶこと自体を力に変えながら進んでいく。経験のある人の知恵を素直に取り入れ、基礎を身につける過程を大切にする。急いで結果を出すより、成長に必要な時間を確保し、続ける中で少しずつ自分のやり方を育てていく。周囲の支えを受けやすい立場にあるが、その分、助けのある環境に慣れやすい。行動の鍵は、教えてもらったことを自分の実践に移し、支えがなくても進める力を少しずつ増やすことだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.mokuyoku.name_ja",
+      "category": "element_text",
+      "text": "沐浴"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.mokuyoku.headline",
+      "category": "element_text",
+      "text": "環境に応じて表し方を変え、試しながら進む人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.mokuyoku.text",
+      "category": "element_text",
+      "text": "この人は、環境の変化に敏感に反応し、その場に応じて自分の表し方を変えながら進んでいく。新しい人間関係や場所にも馴染みが早く、感じたことを率直に表現する。物事の始まりの時期には試行錯誤が多く、関わる相手や環境によって調子が左右されやすい。経験を通して何が自分に合うかを学んでいく過程そのものが、この人の成長の形である。一方、周囲の影響を受けやすいため、関わる環境の選び方で成果が変わる。行動の鍵は、流されやすい時期ほど、戻るべき基準と場所を決めておくことだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.kantai.name_ja",
+      "category": "element_text",
+      "text": "冠帯"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.kantai.headline",
+      "category": "element_text",
+      "text": "自分を整えて表に出し、認められる場を目指す人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.kantai.text",
+      "category": "element_text",
+      "text": "この人は、自分を整えて表に出すことに力を注ぎ、社会的な場面で認められることを目指して進んでいく。身なりや言葉遣い、立ち居振る舞いに意識が向き、人前で役割を果たす経験が自信につながる。周囲との関わりの中で自分の位置を確立しようとし、評価される場に立つことで力が伸びる。一方、見られ方への意識が強まると、実力以上の自分を見せようとして無理をすることがある。行動の鍵は、外側の整えと内側の実力を同じ速度で育てることだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.kenroku.name_ja",
+      "category": "element_text",
+      "text": "建禄"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.kenroku.headline",
+      "category": "element_text",
+      "text": "自分の力を積み上げて、着実に前へ進む人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.kenroku.text",
+      "category": "element_text",
+      "text": "この人は、一度に大きな結果を得ようとするより、自分が扱える範囲を確実に広げていく。物事を進めるときには、まず必要な作業を把握し、繰り返し実行できる方法を作る。経験から得た知識を次の仕事に活用し、時間をかけて自分の力に変えていく。周囲からは、任せたことを着実に進める人物として信頼されやすい。一方、既に身につけた方法に固執すると、新しいやり方を取り入れる機会を逃す。行動の鍵は、積み上げたものを守るだけでなく、必要に応じて更新することだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.teio.name_ja",
+      "category": "element_text",
+      "text": "帝旺"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.teio.headline",
+      "category": "element_text",
+      "text": "先頭に立ち、自分の力で物事を動かす人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.teio.text",
+      "category": "element_text",
+      "text": "この人は、自分の力が最も発揮できる場面で、先頭に立って物事を動かしていく。判断に迷いが少なく、決めたことを実行する勢いがあり、周囲を引っ張る存在として頼られる。困難な局面でも主導権を手放さず、自分の責任で結果を引き受けようとする。一方、力の強さゆえに、周囲の意見やペースに合わせることが後回しになり、衝突を招くことがある。行動の鍵は、推進力の強さを自覚し、決める前に一度、関係者の声を聞く手順を挟むことだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.sui.name_ja",
+      "category": "element_text",
+      "text": "衰"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.sui.headline",
+      "category": "element_text",
+      "text": "経験をもとに見極め、無理のない進め方を選ぶ人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.sui.text",
+      "category": "element_text",
+      "text": "この人は、勢いで押し切るより、経験に基づく判断で無理のない進め方を選んでいく。物事の流れが変わる兆しを早く察し、力を温存すべき場面と使うべき場面を見分ける。これまで得た知識や人脈を活かし、大きな失敗を避ける進め方が得意である。周囲からは、落ち着いた助言者として頼られることが多い。一方、守りの意識が強まると、新しい挑戦の機会まで遠ざけてしまうことがある。行動の鍵は、慎重な判断に期限を設け、見極めた後は迷わず動くことだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.byo.name_ja",
+      "category": "element_text",
+      "text": "病"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.byo.headline",
+      "category": "element_text",
+      "text": "小さな違和感に気づき、立ち止まって確かめる人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.byo.text",
+      "category": "element_text",
+      "text": "この人は、物事の不調和や、人の心身の小さな変化に気づきやすい進み方をする。違和感を見過ごさず、立ち止まって確かめることで、問題が大きくなる前に気づくことができる。静かな環境で考えを整理する時間を大切にし、他人の痛みや弱さに寄り添う想像力を持つ。一方、気づきの鋭さが不安の拡大につながり、確かめる前に心配を重ねてしまうことがある。行動の鍵は、感じた違和感を事実の確認に戻し、休むべきときは休む判断を自分に許すことだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.shi.name_ja",
+      "category": "element_text",
+      "text": "死"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.shi.headline",
+      "category": "element_text",
+      "text": "物事を最後まで締めくくり、区切りをつける人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.shi.text",
+      "category": "element_text",
+      "text": "この人は、一つの物事を最後までやり遂げ、区切りをつけることに力を発揮する進み方をする。終わらせるべきものを見極め、静かに整理して次へ渡す役割を担うことが多い。感情に流されず、全体の流れを見て計画的に物事を締めくくる。蓄えた経験を記録や形に残すことにも向いている。一方、区切りの意識が強まると、まだ育つ途中のものまで終わったものとして扱ってしまうことがある。行動の鍵は、終わらせる判断の前に、続けられる可能性を一度だけ確かめることだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.bo.name_ja",
+      "category": "element_text",
+      "text": "墓"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.bo.headline",
+      "category": "element_text",
+      "text": "得たものを内側に蓄え、必要なときに使う人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.bo.text",
+      "category": "element_text",
+      "text": "この人は、得た知識や資源を内側に蓄え、必要なときに取り出して使う進み方をする。表立って動くより、静かな環境で集中して取り組むときに力が安定する。物事を長く保持し、経験を積み重ねて深めていく粘り強さがある。周囲からは、多くを語らなくても信頼できる存在として見られやすい。一方、蓄える力が強い分、考えや気持ちを内に抱えたまま、周囲と共有する機会を逃すことがある。行動の鍵は、蓄えたものを定期的に外へ出し、使ってこそ価値が増えることを実感することだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.zetsu.name_ja",
+      "category": "element_text",
+      "text": "絶"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.zetsu.headline",
+      "category": "element_text",
+      "text": "古い流れを断ち切り、新しい動きへ移る人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.zetsu.text",
+      "category": "element_text",
+      "text": "この人は、これまで続けてきた方法が役割を終えたと判断すると、過去への執着を切り離して次の段階へ進む。慣れ親しんだ環境に留まることより、今の状況に必要な変化を起こすことを重視する。行動の切り替えが速く、停滞した状況に新しい展開をもたらす力を持つ。ただし、切り替えを急ぐあまり、まだ利用できる経験や人間関係まで手放すことがある。重要なのは、何を終わらせるべきかを見極めることだ。過去を否定するためではなく、次へ進むために区切りをつける。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.tai.name_ja",
+      "category": "element_text",
+      "text": "胎"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.tai.headline",
+      "category": "element_text",
+      "text": "まだ形のない可能性に気づき、育てていく人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.tai.text",
+      "category": "element_text",
+      "text": "この人は、まだ形になっていない新しい可能性に気づき、それを育てる過程から進んでいく。未知の分野への好奇心が強く、情報や兆しを集めながら、自分の中で次の方向を形作っていく。表に出る前の準備の時期を大切にし、焦らず可能性を見極めようとする。一方、可能性の段階では周囲に理解されにくく、影響を受けて方向が揺れることもある。行動の鍵は、育てているものを急いで公表せず、確かな形になるまで守る環境と手順を用意することだ。"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.yo.name_ja",
+      "category": "element_text",
+      "text": "養"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.yo.headline",
+      "category": "element_text",
+      "text": "支え合いの中で力を育て、安定して進む人"
+    },
+    {
+      "id": "content.element_texts.twelve_stage.yo.text",
+      "category": "element_text",
+      "text": "この人は、人との支え合いの中で力を育て、安定した進み方を作っていく。面倒見のよい環境や人のもとで学ぶことが多く、受けた支えを次の行動の土台にできる。自分が支えられる経験を通して、他人を支える方法も身につけていく。無理のないペースを保ち、関わる人との信頼を時間をかけて深める。一方、支えのある環境に依存しすぎると、自分一人で決める場面を避けるようになることがある。行動の鍵は、支えへの感謝を保ちながら、任せられる範囲を少しずつ広げていくことだ。"
+    },
+    {
+      "id": "content.attributes.LEAD.name_ja",
+      "category": "attribute",
+      "text": "主導"
+    },
+    {
+      "id": "content.attributes.LEAD.axis",
+      "category": "attribute",
+      "text": "主体性"
+    },
+    {
+      "id": "content.attributes.LEAD.strength",
+      "category": "attribute",
+      "text": "自分で決めて動く場面で力を発揮し、方針が曖昧な状況でも方向を示して周囲を前へ進める。"
+    },
+    {
+      "id": "content.attributes.LEAD.concern",
+      "category": "attribute",
+      "text": "主導することへの意識が強まると、周囲の意見を聞く前に決めてしまい、協力者との間に距離が生まれやすくなる。"
+    },
+    {
+      "id": "content.attributes.LEAD.remedy",
+      "category": "attribute",
+      "text": "決断の前に一度だけ関係者の声を聞く手順を挟むと、主導の速さを保ちながら合意も得られる。"
+    },
+    {
+      "id": "content.attributes.COOP.name_ja",
+      "category": "attribute",
+      "text": "協調"
+    },
+    {
+      "id": "content.attributes.COOP.axis",
+      "category": "attribute",
+      "text": "主体性"
+    },
+    {
+      "id": "content.attributes.COOP.strength",
+      "category": "attribute",
+      "text": "異なる立場の人の間を取り持ち、それぞれが納得できる形を探すことに力を発揮する。"
+    },
+    {
+      "id": "content.attributes.COOP.concern",
+      "category": "attribute",
+      "text": "調和を保とうとする意識が強まると、自分の希望を後回しにして無理を重ねやすくなる。"
+    },
+    {
+      "id": "content.attributes.COOP.remedy",
+      "category": "attribute",
+      "text": "譲れることと譲れないことを先に決めておくと、穏やかな関わりと自分の希望を両立できる。"
+    },
+    {
+      "id": "content.attributes.EXPLORE.name_ja",
+      "category": "attribute",
+      "text": "探究"
+    },
+    {
+      "id": "content.attributes.EXPLORE.axis",
+      "category": "attribute",
+      "text": "思考方向"
+    },
+    {
+      "id": "content.attributes.EXPLORE.strength",
+      "category": "attribute",
+      "text": "物事の仕組みや理由を深く掘り下げ、表面の情報だけでは見えない答えにたどり着く。"
+    },
+    {
+      "id": "content.attributes.EXPLORE.concern",
+      "category": "attribute",
+      "text": "理解への意識が強まると、答えを出すまでの時間が長くなり、行動の機会を逃しやすくなる。"
+    },
+    {
+      "id": "content.attributes.EXPLORE.remedy",
+      "category": "attribute",
+      "text": "調べる範囲と期限を先に決めると、深い理解を保ちながら行動へ移る区切りが作れる。"
+    },
+    {
+      "id": "content.attributes.PRACTICAL.name_ja",
+      "category": "attribute",
+      "text": "実務"
+    },
+    {
+      "id": "content.attributes.PRACTICAL.axis",
+      "category": "attribute",
+      "text": "思考方向"
+    },
+    {
+      "id": "content.attributes.PRACTICAL.strength",
+      "category": "attribute",
+      "text": "理想を具体的な手順に落とし込み、日常の中で実際に役立つ形に仕上げることに力を発揮する。"
+    },
+    {
+      "id": "content.attributes.PRACTICAL.concern",
+      "category": "attribute",
+      "text": "実用性への意識が強まると、目先の効率を優先し、長期的な可能性や試す余地を切り捨てやすくなる。"
+    },
+    {
+      "id": "content.attributes.PRACTICAL.remedy",
+      "category": "attribute",
+      "text": "効果がすぐに出ない取り組みにも小さな枠を確保すると、実務の確かさと将来への投資を両立できる。"
+    },
+    {
+      "id": "content.attributes.EXPRESS.name_ja",
+      "category": "attribute",
+      "text": "表現"
+    },
+    {
+      "id": "content.attributes.EXPRESS.axis",
+      "category": "attribute",
+      "text": "情報表現"
+    },
+    {
+      "id": "content.attributes.EXPRESS.strength",
+      "category": "attribute",
+      "text": "感じたことや考えたことを言葉や形にして届け、周囲の理解や共感を引き出す。"
+    },
+    {
+      "id": "content.attributes.EXPRESS.concern",
+      "category": "attribute",
+      "text": "表に出す意識が強まると、反応を求めるあまり、内容を吟味する前に発信してしまいやすくなる。"
+    },
+    {
+      "id": "content.attributes.EXPRESS.remedy",
+      "category": "attribute",
+      "text": "届けたい相手と要点を一つに絞ってから表すと、表現の勢いが伝わる力に変わる。"
+    },
+    {
+      "id": "content.attributes.OBSERVE.name_ja",
+      "category": "attribute",
+      "text": "観察"
+    },
+    {
+      "id": "content.attributes.OBSERVE.axis",
+      "category": "attribute",
+      "text": "情報表現"
+    },
+    {
+      "id": "content.attributes.OBSERVE.strength",
+      "category": "attribute",
+      "text": "人や物事の細かな変化を見逃さず、言葉にされない部分まで含めて状況を捉える。"
+    },
+    {
+      "id": "content.attributes.OBSERVE.concern",
+      "category": "attribute",
+      "text": "観察への意識が強まると、確かめることに時間を使いすぎて、自分の意見を出す場面が遅れやすくなる。"
+    },
+    {
+      "id": "content.attributes.OBSERVE.remedy",
+      "category": "attribute",
+      "text": "観察で得た材料に判断の期限を添えると、正確さを保ちながら発言や行動へ移れる。"
+    },
+    {
+      "id": "content.attributes.CAUTIOUS.name_ja",
+      "category": "attribute",
+      "text": "慎重"
+    },
+    {
+      "id": "content.attributes.CAUTIOUS.axis",
+      "category": "attribute",
+      "text": "リスク姿勢"
+    },
+    {
+      "id": "content.attributes.CAUTIOUS.strength",
+      "category": "attribute",
+      "text": "先に起こりうる問題を探し、条件を確かめてから進めるため、大きな失敗を避けられる。"
+    },
+    {
+      "id": "content.attributes.CAUTIOUS.concern",
+      "category": "attribute",
+      "text": "慎重さが強まると、確認が終わらないまま機会を逃し、不安だけが積み上がりやすくなる。"
+    },
+    {
+      "id": "content.attributes.CAUTIOUS.remedy",
+      "category": "attribute",
+      "text": "確認すべき項目を数えられる形に絞り、満たしたら動くと決めると、慎重さが前進の力になる。"
+    },
+    {
+      "id": "content.attributes.BOLD.name_ja",
+      "category": "attribute",
+      "text": "大胆"
+    },
+    {
+      "id": "content.attributes.BOLD.axis",
+      "category": "attribute",
+      "text": "リスク姿勢"
+    },
+    {
+      "id": "content.attributes.BOLD.strength",
+      "category": "attribute",
+      "text": "結果が読めない場面でも決断を避けず、機会を逃さない速さで踏み出すことができる。"
+    },
+    {
+      "id": "content.attributes.BOLD.concern",
+      "category": "attribute",
+      "text": "大胆さが強まると、準備や確認が追いつく前に動き出し、後始末の負担が大きくなりやすくなる。"
+    },
+    {
+      "id": "content.attributes.BOLD.remedy",
+      "category": "attribute",
+      "text": "踏み出す前に引き返す条件だけを決めておくと、大胆な行動を安全な挑戦に変えられる。"
+    },
+    {
+      "id": "content.attributes.SUSTAIN.name_ja",
+      "category": "attribute",
+      "text": "持続"
+    },
+    {
+      "id": "content.attributes.SUSTAIN.axis",
+      "category": "attribute",
+      "text": "行動速度"
+    },
+    {
+      "id": "content.attributes.SUSTAIN.strength",
+      "category": "attribute",
+      "text": "一度決めた取り組みを一定のペースで続け、時間を味方にして成果を積み上げる。"
+    },
+    {
+      "id": "content.attributes.SUSTAIN.concern",
+      "category": "attribute",
+      "text": "持続への意識が強まると、やり方の見直しが遅れ、合わなくなった方法を続けてしまいやすくなる。"
+    },
+    {
+      "id": "content.attributes.SUSTAIN.remedy",
+      "category": "attribute",
+      "text": "続けること自体は守りながら、定期的に方法だけを見直す日を決めると、粘り強さと柔軟さを両立できる。"
+    },
+    {
+      "id": "content.attributes.BURST.name_ja",
+      "category": "attribute",
+      "text": "瞬発"
+    },
+    {
+      "id": "content.attributes.BURST.axis",
+      "category": "attribute",
+      "text": "行動速度"
+    },
+    {
+      "id": "content.attributes.BURST.strength",
+      "category": "attribute",
+      "text": "好機や危機の場面で素早く反応し、短時間に力を集中して状況を動かすことができる。"
+    },
+    {
+      "id": "content.attributes.BURST.concern",
+      "category": "attribute",
+      "text": "瞬発への意識が強まると、勢いで始めたことの継続や後始末が後回しになりやすくなる。"
+    },
+    {
+      "id": "content.attributes.BURST.remedy",
+      "category": "attribute",
+      "text": "動き出した直後に、次の手順と担当をその場で決めると、瞬発の成果が継続へつながる。"
+    },
+    {
+      "id": "content.attributes.PLAN.name_ja",
+      "category": "attribute",
+      "text": "計画"
+    },
+    {
+      "id": "content.attributes.PLAN.axis",
+      "category": "attribute",
+      "text": "行動設計"
+    },
+    {
+      "id": "content.attributes.PLAN.strength",
+      "category": "attribute",
+      "text": "全体の流れを先に描き、手順と条件を整えてから進めるため、無駄や行き詰まりが少ない。"
+    },
+    {
+      "id": "content.attributes.PLAN.concern",
+      "category": "attribute",
+      "text": "計画への意識が強まると、計画から外れた出来事を受け入れるのに時間がかかりやすくなる。"
+    },
+    {
+      "id": "content.attributes.PLAN.remedy",
+      "category": "attribute",
+      "text": "計画の中に変更の余地をあらかじめ組み込むと、秩序を保ちながら変化にも対応できる。"
+    },
+    {
+      "id": "content.attributes.RESPOND.name_ja",
+      "category": "attribute",
+      "text": "即応"
+    },
+    {
+      "id": "content.attributes.RESPOND.axis",
+      "category": "attribute",
+      "text": "行動設計"
+    },
+    {
+      "id": "content.attributes.RESPOND.strength",
+      "category": "attribute",
+      "text": "状況の変化に合わせて動き方を変え、決まった手順がない場面でもその場の判断で対応できる。"
+    },
+    {
+      "id": "content.attributes.RESPOND.concern",
+      "category": "attribute",
+      "text": "即応への意識が強まると、目先の対応に追われて長期的な積み上げが薄くなりやすくなる。"
+    },
+    {
+      "id": "content.attributes.RESPOND.remedy",
+      "category": "attribute",
+      "text": "対応のたびに学んだことを短く記録しておくと、即応の経験が次の判断の材料として蓄積する。"
+    },
+    {
+      "id": "content.attributes.REFLECT.name_ja",
+      "category": "attribute",
+      "text": "内省"
+    },
+    {
+      "id": "content.attributes.REFLECT.axis",
+      "category": "attribute",
+      "text": "意識方向"
+    },
+    {
+      "id": "content.attributes.REFLECT.strength",
+      "category": "attribute",
+      "text": "経験を内側で振り返り、自分の考えや感情を整理してから次の一手を選ぶことができる。"
+    },
+    {
+      "id": "content.attributes.REFLECT.concern",
+      "category": "attribute",
+      "text": "内省への意識が強まると、考え続けることが行動の代わりになり、気持ちを抱えたままになりやすくなる。"
+    },
+    {
+      "id": "content.attributes.REFLECT.remedy",
+      "category": "attribute",
+      "text": "振り返りに区切りを設け、得た気づきを一つだけ行動に移すと、内省が前進の材料になる。"
+    },
+    {
+      "id": "content.attributes.SOCIAL.name_ja",
+      "category": "attribute",
+      "text": "社交"
+    },
+    {
+      "id": "content.attributes.SOCIAL.axis",
+      "category": "attribute",
+      "text": "意識方向"
+    },
+    {
+      "id": "content.attributes.SOCIAL.strength",
+      "category": "attribute",
+      "text": "人と関わる場を温め、関係の輪を広げながら協力のきっかけを作ることができる。"
+    },
+    {
+      "id": "content.attributes.SOCIAL.concern",
+      "category": "attribute",
+      "text": "社交への意識が強まると、周囲の評価や反応に気を取られ、自分の時間が削られやすくなる。"
+    },
+    {
+      "id": "content.attributes.SOCIAL.remedy",
+      "category": "attribute",
+      "text": "関わる場と休む場を分けると、人との関わりを楽しみながら自分の軸も保てる。"
+    },
+    {
+      "id": "content.attributes.STABLE.name_ja",
+      "category": "attribute",
+      "text": "安定"
+    },
+    {
+      "id": "content.attributes.STABLE.axis",
+      "category": "attribute",
+      "text": "変化姿勢"
+    },
+    {
+      "id": "content.attributes.STABLE.strength",
+      "category": "attribute",
+      "text": "環境や関係の土台を整え、急な変化の中でも崩れない状態を保つことに力を発揮する。"
+    },
+    {
+      "id": "content.attributes.STABLE.concern",
+      "category": "attribute",
+      "text": "安定への意識が強まると、必要な変化まで先延ばしにし、現状を守ることが目的化しやすくなる。"
+    },
+    {
+      "id": "content.attributes.STABLE.remedy",
+      "category": "attribute",
+      "text": "変える範囲を小さく区切って試すと、安定した土台を保ちながら更新を取り入れられる。"
+    },
+    {
+      "id": "content.attributes.CHANGE.name_ja",
+      "category": "attribute",
+      "text": "変革"
+    },
+    {
+      "id": "content.attributes.CHANGE.axis",
+      "category": "attribute",
+      "text": "変化姿勢"
+    },
+    {
+      "id": "content.attributes.CHANGE.strength",
+      "category": "attribute",
+      "text": "役割を終えた方法や状態を見極め、新しい形へ移る決断と実行をためらわない。"
+    },
+    {
+      "id": "content.attributes.CHANGE.concern",
+      "category": "attribute",
+      "text": "変革への意識が強まると、まだ使える経験や関係まで手放し、変化自体が目的化しやすくなる。"
+    },
+    {
+      "id": "content.attributes.CHANGE.remedy",
+      "category": "attribute",
+      "text": "変えるものと残すものを分けて書き出すと、変革の力が実りのある更新に変わる。"
+    },
+    {
+      "id": "content.assembly.roles.life_path",
+      "category": "assembly",
+      "text": "何を求めるか（目的・動機）"
+    },
+    {
+      "id": "content.assembly.roles.sun_sign",
+      "category": "assembly",
+      "text": "どう働きかけるか（外界への接し方）"
+    },
+    {
+      "id": "content.assembly.roles.twelve_stage",
+      "category": "assembly",
+      "text": "どう進めるか（行動の進め方）"
+    },
+    {
+      "id": "content.assembly.roles.auxiliary",
+      "category": "assembly",
+      "text": "主軸を上書きせず、補足・調整のみ。最大2軸。"
+    },
+    {
+      "id": "content.assembly.aggregation.method",
+      "category": "assembly",
+      "text": "主軸3要素（life_path, sun_sign, twelve_stage）がそれぞれ独立に属性を出力する。各属性について、単純加算した合計ではなく {count: 出現件数, sources: [出現元の要素キー]} の形で出現元と件数を保持し、根拠を追跡可能にする。"
+    },
+    {
+      "id": "content.assembly.aggregation.absent_is_not_opposite",
+      "category": "assembly",
+      "text": "属性が無いことを、その反対属性の存在として扱わない。"
+    },
+    {
+      "id": "content.assembly.aggregation.auxiliary_handling",
+      "category": "assembly",
+      "text": "補助軸の属性は主軸の集計に加算せず、別枠 (auxiliary) として保持し、補足・調整にのみ使う。"
+    },
+    {
+      "id": "content.assembly.reinforcement.rule",
+      "category": "assembly",
+      "text": "同一属性の出現件数が2件以上で「強化」として扱う (類型A)。3件一致でも文章の強さは機械的に比例させず、表現の強調は最大で2件分相当までとする。強化された属性は第1章の核候補になる。"
+    },
+    {
+      "id": "content.assembly.conflict_detection.method",
+      "category": "assembly",
+      "text": "attributes の axis_code が同じで pole が異なる属性が、集計結果の中に両方とも1件以上現れた場合、その軸を「競合あり」とする。"
+    },
+    {
+      "id": "content.assembly.conflict_detection.resolution_priority[0]",
+      "category": "assembly",
+      "text": "類型D 段階分離: 競合する属性が異なる行動段階（判断段階／実行段階）に割り当てられる場合は、段階を分けて一つの文章に統合する。"
+    },
+    {
+      "id": "content.assembly.conflict_detection.resolution_priority[1]",
+      "category": "assembly",
+      "text": "類型C 条件転換: 状況によって優先関係が切り替わる関係として定義できる場合は、切り替わる条件を明示して統合する。"
+    },
+    {
+      "id": "content.assembly.conflict_detection.resolution_priority[2]",
+      "category": "assembly",
+      "text": "類型F 優先順位: 同じ段階で競合する場合は、担当軸の役割で優先を決める。優先順位は life_path（何を求めるか）> sun_sign（どう働きかけるか）> twelve_stage（どう進めるか）。優先されなかった属性は削除せず、従属節として残す。"
+    },
+    {
+      "id": "content.assembly.conflict_detection.resolution_priority[3]",
+      "category": "assembly",
+      "text": "類型E 補償: 一方の弱点を他方の強みが補う関係が事前に定義されている場合のみ、補償として統合する。"
+    },
+    {
+      "id": "content.assembly.conflict_detection.resolution_priority[4]",
+      "category": "assembly",
+      "text": "類型G 未定義: 上記のいずれの規則も適用できない競合は生成しない。両論併記で逃げず、その組み合わせを内部的に UNDEFINED として記録し、該当箇所は決定的に「未定義」として返す。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.purpose",
+      "category": "assembly",
+      "text": "第1章「あなたは、どんな人なのか」（400〜600字）。要素テキストの単純連結は禁止。属性の集計結果から統合文を組み立てる。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.composition_order[0]",
+      "category": "assembly",
+      "text": "1. 核: 最も強化された属性（件数最大、同数なら役割の優先順位 life_path > sun_sign > twelve_stage の出現元を持つもの）を人物像の中心に置く。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.composition_order[1]",
+      "category": "assembly",
+      "text": "2. 補完: 競合せず異なる役割に割り当てられる属性（類型B）を、動機（life_path）→働きかけ（sun_sign）→進め方（twelve_stage）の順に接続する。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.composition_order[2]",
+      "category": "assembly",
+      "text": "3. 競合処理: 競合がある場合は conflict_detection.resolution_priority の順に適用する。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.composition_order[3]",
+      "category": "assembly",
+      "text": "4. 弱点: 核となる属性の concern につながる一面を後半に置く。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.composition_order[4]",
+      "category": "assembly",
+      "text": "5. 結び: 核となる属性の remedy の方向を、成長の方向として締める。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.templates[0]",
+      "category": "assembly",
+      "text": "この人の中心にあるのは、{attr_name}の力である。{strength}"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.templates[1]",
+      "category": "assembly",
+      "text": "求めるものは{lp_trait}でありながら、外の世界へは{sun_trait}という形で働きかけ、実際の行動は{stage_trait}によって進められていく。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.templates[2]",
+      "category": "assembly",
+      "text": "判断の段階では{attr_judge_name}が働き、{judge_behavior}。一方、実行の段階に入ると{attr_exec_name}が前に出て、{exec_behavior}。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.templates[3]",
+      "category": "assembly",
+      "text": "普段は{attr_main_name}を軸に動くが、{condition}の場面では{attr_sub_name}が優先され、進め方が切り替わる。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.templates[4]",
+      "category": "assembly",
+      "text": "その一方で、{attr_name}が強く出る場面では、{weakness}という一面も現れる。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.templates[5]",
+      "category": "assembly",
+      "text": "この組み合わせが力を発揮するのは、{remedy_direction}を実践できるときである。"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.placeholder_legend.{attr}",
+      "category": "assembly",
+      "text": "属性コード（内部処理用。表示しない）"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.placeholder_legend.{attr_name}",
+      "category": "assembly",
+      "text": "属性の日本語名（attributes[attr].name_ja）"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.placeholder_legend.{strength}",
+      "category": "assembly",
+      "text": "属性の strength 断片"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.placeholder_legend.{lp_trait}",
+      "category": "assembly",
+      "text": "ライフパスの要素テキストから抽出した動機の要約"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.placeholder_legend.{sun_trait}",
+      "category": "assembly",
+      "text": "太陽サインの要素テキストから抽出した働きかけの要約"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.placeholder_legend.{stage_trait}",
+      "category": "assembly",
+      "text": "十二運の要素テキストから抽出した進め方の要約"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.placeholder_legend.{condition}",
+      "category": "assembly",
+      "text": "条件転換（類型C）が発動する状況の記述"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.placeholder_legend.{weakness}",
+      "category": "assembly",
+      "text": "核となる属性の concern に対応する弱点の記述"
+    },
+    {
+      "id": "content.assembly.chapter1_persona.placeholder_legend.{remedy_direction}",
+      "category": "assembly",
+      "text": "核となる属性の remedy から抽出した行動の方向"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.principle",
+      "category": "assembly",
+      "text": "ライフパス・太陽サイン・十二運は固定情報であり、運勢周期の計算が無い段階では過去・現在・未来を事実として描かない。各章は「生来の特性から見た傾向」という読み物として組み立てる。根拠のない過去の出来事を創作しない。計算されていない運勢を付け加えない。"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.past.title",
+      "category": "assembly",
+      "text": "あなたの過去"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.past.frame",
+      "category": "assembly",
+      "text": "特性が過去の場面でどう現れやすかったかという傾向として書く。"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.past.templates[0]",
+      "category": "assembly",
+      "text": "{trait}という特性から見ると、過去の場面では{behavior_pattern}という形が現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.past.templates[1]",
+      "category": "assembly",
+      "text": "特に{attr_name}が関わる場面では、{past_manifestation}が繰り返されやすい素地があったと読み取れます。"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.present.title",
+      "category": "assembly",
+      "text": "あなたの現在"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.present.frame",
+      "category": "assembly",
+      "text": "特性が現在の関わりの中でどう働いているかという傾向として書く。第1章の核の属性を中心に置く。"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.present.templates[0]",
+      "category": "assembly",
+      "text": "現在のあなたの中で中心に働いているのは、{attr_name}の力です。{strength}"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.present.templates[1]",
+      "category": "assembly",
+      "text": "その力は、{present_scene}のような場面で最も分かりやすく現れる傾向があります。"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.future.title",
+      "category": "assembly",
+      "text": "あなたの未来"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.future.frame",
+      "category": "assembly",
+      "text": "将来の出来事を予言せず、特性を活かした場合に開ける方向として書く。保証の表現は使わない。"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.future.templates[0]",
+      "category": "assembly",
+      "text": "{attr_name}の力を{remedy_direction}という方向に使えたとき、{future_direction}という進み方が開けていきます。"
+    },
+    {
+      "id": "content.assembly.time_axis_chapters.chapters.future.templates[1]",
+      "category": "assembly",
+      "text": "これからの時期に大切になるのは、{future_key}です。それは特性そのものが示す、無理のない伸びしろの方向です。"
+    },
+    {
+      "id": "content.assembly.concern_and_remedy_chapters.concern_chapter.title",
+      "category": "assembly",
+      "text": "あなたが向き合うべき悩み"
+    },
+    {
+      "id": "content.assembly.concern_and_remedy_chapters.concern_chapter.frame",
+      "category": "assembly",
+      "text": "生年月日から実際の悩みを特定することはできないため、「現在大きくなりやすい悩みのテーマ」として提示する。"
+    },
+    {
+      "id": "content.assembly.concern_and_remedy_chapters.concern_chapter.selection_rule",
+      "category": "assembly",
+      "text": "集計で最も強化された属性（件数最大、同数なら役割の優先順位で出現元を判定）の concern を1つ選ぶ。競合が検出された軸がある場合は、その競合に関わる属性のうち役割の優先順位が高い方の concern を優先する。選ばれなかった concern は使わない（複数を並べない）。"
+    },
+    {
+      "id": "content.assembly.concern_and_remedy_chapters.remedy_chapter.title",
+      "category": "assembly",
+      "text": "その悩みを乗り越える方法"
+    },
+    {
+      "id": "content.assembly.concern_and_remedy_chapters.remedy_chapter.frame",
+      "category": "assembly",
+      "text": "悩みの章で選んだ属性と対になった remedy を使い、その属性自身の長所を活かす行動指針として展開する。"
+    },
+    {
+      "id": "content.assembly.concern_and_remedy_chapters.remedy_chapter.selection_rule",
+      "category": "assembly",
+      "text": "concern_chapter で選定した属性と同一属性の remedy を必ず使う。別の属性の remedy を混ぜない。"
+    },
+    {
+      "id": "content.assembly.chapter_structure.intro.title",
+      "category": "assembly",
+      "text": "あなたを形作るもの"
+    },
+    {
+      "id": "content.assembly.chapter_structure.intro.basis",
+      "category": "assembly",
+      "text": "月日層（全体の基調）と出生構成層（個人差）の二層から導入する。"
+    },
+    {
+      "id": "content.assembly.chapter_structure.closing.title",
+      "category": "assembly",
+      "text": "あなたへの最後の言葉"
+    },
+    {
+      "id": "content.assembly.chapter_structure.closing.basis",
+      "category": "assembly",
+      "text": "第1章の核の属性と、第6章の remedy の方向を受けて締める。"
+    },
+    {
+      "id": "content.assembly.prohibited[0]",
+      "category": "assembly",
+      "text": "LLM による自由生成（文章生成の正本はアルゴリズム側）"
+    },
+    {
+      "id": "content.assembly.prohibited[1]",
+      "category": "assembly",
+      "text": "属性の追加・統合規則の変更を生成側で行うこと"
+    },
+    {
+      "id": "content.assembly.prohibited[2]",
+      "category": "assembly",
+      "text": "根拠のない過去の出来事の創作"
+    },
+    {
+      "id": "content.assembly.prohibited[3]",
+      "category": "assembly",
+      "text": "計算されていない運勢（大運・流年・トランジット等）の追加"
+    },
+    {
+      "id": "content.assembly.prohibited[4]",
+      "category": "assembly",
+      "text": "未定義の組み合わせの勝手な解釈と、両論併記による回避"
+    },
+    {
+      "id": "content.assembly.prohibited[5]",
+      "category": "assembly",
+      "text": "根拠のない保証（例：絶対に成功します）"
+    },
+    {
+      "id": "content.age_stages.notes",
+      "category": "age_stage_meta",
+      "text": "年齢コンテキスト層。設計の正本は notes/elis_research_22_age_stages.md (E.L.I.S. 追加相談 / EVP/1-20261209-282)。年齢は「人生の場面」を決め、属性は「その場面でどう振る舞うか」を決める。年齢区分は属性の一つではなく、属性を適用するコンテキストとして扱う。情報の3層分離 (A. 生来の人物特性=固定 / B. 年齢コンテキスト=本セクション / C. 運勢周期=別の計算) のうち、本セクションが扱うのは B のみ。年齢区分の変化は運勢周期の変化を意味しない。"
+    },
+    {
+      "id": "content.age_stages.boundary_rules.age_basis",
+      "category": "age_stage_meta",
+      "text": "満年齢で判定する。誕生日当日から新しい区分に入る。"
+    },
+    {
+      "id": "content.age_stages.boundary_rules.timezone",
+      "category": "age_stage_meta",
+      "text": "日付判定は Asia/Tokyo に統一する。"
+    },
+    {
+      "id": "content.age_stages.boundary_rules.leap_day_birth",
+      "category": "age_stage_meta",
+      "text": "2月29日生まれは、非閏年では3月1日を年齢更新日として扱う。"
+    },
+    {
+      "id": "content.age_stages.boundary_rules.stage_ids",
+      "category": "age_stage_meta",
+      "text": "CURRENT_STAGE=現在の区分、PAST_STAGES=完了した区分、NEXT_STAGE=次の区分 (S9 には無い)。"
+    },
+    {
+      "id": "content.age_stages.boundary_rules.axis_roles_by_age",
+      "category": "age_stage_meta",
+      "text": "主軸の役割は年齢が変わっても不変。ライフパス=その年代で何を実現したいか、太陽サイン=その年代の環境へどう働きかけるか、十二運=その年代の課題をどう進めるか。"
+    },
+    {
+      "id": "content.age_stages.stages[0].name",
+      "category": "age_stage",
+      "text": "基礎形成期"
+    },
+    {
+      "id": "content.age_stages.stages[0].scene",
+      "category": "age_stage",
+      "text": "安心できる環境、生活習慣、探索"
+    },
+    {
+      "id": "content.age_stages.stages[0].themes[0]",
+      "category": "age_stage",
+      "text": "安心できる環境"
+    },
+    {
+      "id": "content.age_stages.stages[0].themes[1]",
+      "category": "age_stage",
+      "text": "生活習慣"
+    },
+    {
+      "id": "content.age_stages.stages[0].themes[2]",
+      "category": "age_stage",
+      "text": "探索"
+    },
+    {
+      "id": "content.age_stages.stages[0].challenge",
+      "category": "age_stage",
+      "text": "自分のペースと周囲の環境との関係"
+    },
+    {
+      "id": "content.age_stages.stages[0].concern_theme",
+      "category": "age_stage",
+      "text": "自分のペースと周囲の環境"
+    },
+    {
+      "id": "content.age_stages.stages[1].name",
+      "category": "age_stage",
+      "text": "学習・仲間期"
+    },
+    {
+      "id": "content.age_stages.stages[1].scene",
+      "category": "age_stage",
+      "text": "学習、規則、友人、自己効力感"
+    },
+    {
+      "id": "content.age_stages.stages[1].themes[0]",
+      "category": "age_stage",
+      "text": "学習"
+    },
+    {
+      "id": "content.age_stages.stages[1].themes[1]",
+      "category": "age_stage",
+      "text": "規則"
+    },
+    {
+      "id": "content.age_stages.stages[1].themes[2]",
+      "category": "age_stage",
+      "text": "友人"
+    },
+    {
+      "id": "content.age_stages.stages[1].themes[3]",
+      "category": "age_stage",
+      "text": "自己効力感"
+    },
+    {
+      "id": "content.age_stages.stages[1].challenge",
+      "category": "age_stage",
+      "text": "集団への参加と自分の意思表示"
+    },
+    {
+      "id": "content.age_stages.stages[1].concern_theme",
+      "category": "age_stage",
+      "text": "集団への適応と自己表現"
+    },
+    {
+      "id": "content.age_stages.stages[2].name",
+      "category": "age_stage",
+      "text": "自己形成期"
+    },
+    {
+      "id": "content.age_stages.stages[2].scene",
+      "category": "age_stage",
+      "text": "自分らしさ、自立、他者評価"
+    },
+    {
+      "id": "content.age_stages.stages[2].themes[0]",
+      "category": "age_stage",
+      "text": "自分らしさ"
+    },
+    {
+      "id": "content.age_stages.stages[2].themes[1]",
+      "category": "age_stage",
+      "text": "自立"
+    },
+    {
+      "id": "content.age_stages.stages[2].themes[2]",
+      "category": "age_stage",
+      "text": "他者評価"
+    },
+    {
+      "id": "content.age_stages.stages[2].challenge",
+      "category": "age_stage",
+      "text": "周囲の評価と自分自身の判断"
+    },
+    {
+      "id": "content.age_stages.stages[2].concern_theme",
+      "category": "age_stage",
+      "text": "他者評価と自己判断"
+    },
+    {
+      "id": "content.age_stages.stages[3].name",
+      "category": "age_stage",
+      "text": "自立移行期"
+    },
+    {
+      "id": "content.age_stages.stages[3].scene",
+      "category": "age_stage",
+      "text": "進路、仕事、自己決定、生活管理"
+    },
+    {
+      "id": "content.age_stages.stages[3].themes[0]",
+      "category": "age_stage",
+      "text": "進路"
+    },
+    {
+      "id": "content.age_stages.stages[3].themes[1]",
+      "category": "age_stage",
+      "text": "仕事"
+    },
+    {
+      "id": "content.age_stages.stages[3].themes[2]",
+      "category": "age_stage",
+      "text": "自己決定"
+    },
+    {
+      "id": "content.age_stages.stages[3].themes[3]",
+      "category": "age_stage",
+      "text": "生活管理"
+    },
+    {
+      "id": "content.age_stages.stages[3].challenge",
+      "category": "age_stage",
+      "text": "選択肢を広げることと選択を確定すること"
+    },
+    {
+      "id": "content.age_stages.stages[3].concern_theme",
+      "category": "age_stage",
+      "text": "選択肢の多さと進路決定"
+    },
+    {
+      "id": "content.age_stages.stages[4].name",
+      "category": "age_stage",
+      "text": "生活基盤形成期"
+    },
+    {
+      "id": "content.age_stages.stages[4].scene",
+      "category": "age_stage",
+      "text": "仕事、能力形成、人間関係、生活設計"
+    },
+    {
+      "id": "content.age_stages.stages[4].themes[0]",
+      "category": "age_stage",
+      "text": "仕事"
+    },
+    {
+      "id": "content.age_stages.stages[4].themes[1]",
+      "category": "age_stage",
+      "text": "能力形成"
+    },
+    {
+      "id": "content.age_stages.stages[4].themes[2]",
+      "category": "age_stage",
+      "text": "人間関係"
+    },
+    {
+      "id": "content.age_stages.stages[4].themes[3]",
+      "category": "age_stage",
+      "text": "生活設計"
+    },
+    {
+      "id": "content.age_stages.stages[4].challenge",
+      "category": "age_stage",
+      "text": "自分の望む生き方と継続可能な生活の両立"
+    },
+    {
+      "id": "content.age_stages.stages[4].concern_theme",
+      "category": "age_stage",
+      "text": "自分の希望と生活基盤の両立"
+    },
+    {
+      "id": "content.age_stages.stages[5].name",
+      "category": "age_stage",
+      "text": "役割拡張・再点検期"
+    },
+    {
+      "id": "content.age_stages.stages[5].scene",
+      "category": "age_stage",
+      "text": "責任、複数の役割、人生の優先順位"
+    },
+    {
+      "id": "content.age_stages.stages[5].themes[0]",
+      "category": "age_stage",
+      "text": "責任"
+    },
+    {
+      "id": "content.age_stages.stages[5].themes[1]",
+      "category": "age_stage",
+      "text": "複数の役割"
+    },
+    {
+      "id": "content.age_stages.stages[5].themes[2]",
+      "category": "age_stage",
+      "text": "人生の優先順位"
+    },
+    {
+      "id": "content.age_stages.stages[5].challenge",
+      "category": "age_stage",
+      "text": "他者のために使う時間と自分のために使う時間"
+    },
+    {
+      "id": "content.age_stages.stages[5].concern_theme",
+      "category": "age_stage",
+      "text": "他者への責任と自分の時間"
+    },
+    {
+      "id": "content.age_stages.stages[6].name",
+      "category": "age_stage",
+      "text": "転換準備期"
+    },
+    {
+      "id": "content.age_stages.stages[6].scene",
+      "category": "age_stage",
+      "text": "仕事や役割の見直し、将来設計"
+    },
+    {
+      "id": "content.age_stages.stages[6].themes[0]",
+      "category": "age_stage",
+      "text": "仕事や役割の見直し"
+    },
+    {
+      "id": "content.age_stages.stages[6].themes[1]",
+      "category": "age_stage",
+      "text": "将来設計"
+    },
+    {
+      "id": "content.age_stages.stages[6].challenge",
+      "category": "age_stage",
+      "text": "役割を維持するか新しい形へ変えるか"
+    },
+    {
+      "id": "content.age_stages.stages[6].concern_theme",
+      "category": "age_stage",
+      "text": "現状維持と新しい役割への転換"
+    },
+    {
+      "id": "content.age_stages.stages[7].name",
+      "category": "age_stage",
+      "text": "活動再編期"
+    },
+    {
+      "id": "content.age_stages.stages[7].scene",
+      "category": "age_stage",
+      "text": "社会参加、役割の再構成、自分の時間"
+    },
+    {
+      "id": "content.age_stages.stages[7].themes[0]",
+      "category": "age_stage",
+      "text": "社会参加"
+    },
+    {
+      "id": "content.age_stages.stages[7].themes[1]",
+      "category": "age_stage",
+      "text": "役割の再構成"
+    },
+    {
+      "id": "content.age_stages.stages[7].themes[2]",
+      "category": "age_stage",
+      "text": "自分の時間"
+    },
+    {
+      "id": "content.age_stages.stages[7].challenge",
+      "category": "age_stage",
+      "text": "これまでの役割に代わる自分なりの活動の発見"
+    },
+    {
+      "id": "content.age_stages.stages[7].concern_theme",
+      "category": "age_stage",
+      "text": "役割の変化と自分の価値"
+    },
+    {
+      "id": "content.age_stages.stages[8].name",
+      "category": "age_stage",
+      "text": "生活再構成期"
+    },
+    {
+      "id": "content.age_stages.stages[8].scene",
+      "category": "age_stage",
+      "text": "自律性、人間関係、生活環境の調整"
+    },
+    {
+      "id": "content.age_stages.stages[8].themes[0]",
+      "category": "age_stage",
+      "text": "自律性"
+    },
+    {
+      "id": "content.age_stages.stages[8].themes[1]",
+      "category": "age_stage",
+      "text": "人間関係"
+    },
+    {
+      "id": "content.age_stages.stages[8].themes[2]",
+      "category": "age_stage",
+      "text": "生活環境の調整"
+    },
+    {
+      "id": "content.age_stages.stages[8].challenge",
+      "category": "age_stage",
+      "text": "自分の意思を維持しながら必要な支援を活用すること"
+    },
+    {
+      "id": "content.age_stages.stages[8].concern_theme",
+      "category": "age_stage",
+      "text": "自律性と周囲の支援"
+    },
+    {
+      "id": "content.age_stages.stages[9].name",
+      "category": "age_stage",
+      "text": "長期継続期"
+    },
+    {
+      "id": "content.age_stages.stages[9].scene",
+      "category": "age_stage",
+      "text": "自己決定、つながり、経験の継承"
+    },
+    {
+      "id": "content.age_stages.stages[9].themes[0]",
+      "category": "age_stage",
+      "text": "自己決定"
+    },
+    {
+      "id": "content.age_stages.stages[9].themes[1]",
+      "category": "age_stage",
+      "text": "つながり"
+    },
+    {
+      "id": "content.age_stages.stages[9].themes[2]",
+      "category": "age_stage",
+      "text": "経験の継承"
+    },
+    {
+      "id": "content.age_stages.stages[9].challenge",
+      "category": "age_stage",
+      "text": "自分らしさを維持しながら周囲との関係を活用すること"
+    },
+    {
+      "id": "content.age_stages.stages[9].concern_theme",
+      "category": "age_stage",
+      "text": "自己決定と人とのつながり"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.placeholder_legend.{attr_phrase}",
+      "category": "stage_narrative",
+      "text": "その人の核となる属性の現れ方を表す短い句 (例:「慎重に確かめてから進む」)。サイト側が属性データから組み立てる。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.placeholder_legend.{stage_name}",
+      "category": "stage_narrative",
+      "text": "年齢区分の区分名"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S0.past_frame",
+      "category": "stage_narrative",
+      "text": "0歳から5歳の時期は、安心できる環境の中で、生活のリズムと自分のペースが形作られていく段階です。{attr_phrase}という特性は、身近な人との関わりや日々の遊びと探索の中で、早い時期から現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S0.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、安心できる環境の中で自分のペースを作っていく時期です。{attr_phrase}という特性は、毎日の生活と身近な人との関わりの中で育まれていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S0.next_frame",
+      "category": "stage_narrative",
+      "text": "次に訪れるのは、学びと仲間との関わりが広がる段階です。{attr_phrase}という特性は、集団の中で自分の意思を示す場面に現れていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S1.past_frame",
+      "category": "stage_narrative",
+      "text": "6歳から11歳の時期は、学習や規則に触れ、友人との関わりの中で自分の力を試していく段階です。{attr_phrase}という特性は、集団に参加しながら自分の意思を示す場面で現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S1.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、学ぶことと仲間との関わりを通じて、自分の力を確かめていく時期です。{attr_phrase}という特性は、集団の中で参加の仕方を選ぶ場面に現れます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S1.next_frame",
+      "category": "stage_narrative",
+      "text": "次に訪れるのは、自分らしさと周囲の評価の間で、自分の判断を作っていく段階です。{attr_phrase}という特性は、他者の目を意識しながらも自分の考えを保つ場面に現れていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S2.past_frame",
+      "category": "stage_narrative",
+      "text": "12歳から17歳の時期は、自分らしさを求め、周囲の評価と自分の判断の間で揺れながら自立へ向かう段階です。{attr_phrase}という特性は、評価される場面で自分の考えをどう保つかという形で現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S2.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、自分らしさを形作り、周囲の評価と自分の判断をどう両立させるかが中心になる時期です。{attr_phrase}という特性は、進む方向を自分で選ぼうとする場面に現れます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S2.next_frame",
+      "category": "stage_narrative",
+      "text": "次に訪れるのは、進路や生活の選択を自分で確定させていく段階です。{attr_phrase}という特性は、選択肢を広げることと一つに決めることの間で現れていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S3.past_frame",
+      "category": "stage_narrative",
+      "text": "18歳から24歳の時期は、進路や仕事、生活管理を自分の手で担い始める段階です。{attr_phrase}という特性は、選択肢を広げながらも自分の選択を確定させる場面で現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S3.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、自立への移行の中で、自己決定と生活管理を自分の力で組み立てていく時期です。{attr_phrase}という特性は、進路や働き方を選ぶ場面に最も強く現れます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S3.next_frame",
+      "category": "stage_narrative",
+      "text": "次に訪れるのは、仕事と生活の基盤を継続可能な形に整えていく段階です。{attr_phrase}という特性は、自分の望む生き方と続けられる生活を両立させる場面に現れていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S4.past_frame",
+      "category": "stage_narrative",
+      "text": "25歳から39歳の時期は、仕事や能力形成、人間関係を通じて生活の基盤を作っていく段階です。{attr_phrase}という特性は、自分の望む生き方と継続可能な生活の両立を図る場面で現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S4.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、仕事と生活の基盤を形作りながら、自分の望む生き方を実現していく時期です。{attr_phrase}という特性は、能力を伸ばす場面と生活設計の場面の両方に現れます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S4.next_frame",
+      "category": "stage_narrative",
+      "text": "次に訪れるのは、役割が広がり、人生の優先順位を改めて点検する段階です。{attr_phrase}という特性は、他者のために使う時間と自分のために使う時間の配分を考える場面に現れていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S5.past_frame",
+      "category": "stage_narrative",
+      "text": "40歳から54歳の時期は、責任ある役割が増え、複数の役割を担いながら優先順位を点検していく段階です。{attr_phrase}という特性は、他者のために使う時間と自分のために使う時間の間で現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S5.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、責任と複数の役割を引き受けながら、時間の使い方を再点検していく時期です。{attr_phrase}という特性は、役割の優先順位を決める場面に現れます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S5.next_frame",
+      "category": "stage_narrative",
+      "text": "次に訪れるのは、仕事や役割の形を見直し、将来の設計を具体化していく段階です。{attr_phrase}という特性は、役割を維持するか新しい形へ変えるかを考える場面に現れていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S6.past_frame",
+      "category": "stage_narrative",
+      "text": "55歳から64歳の時期は、仕事や役割の見直しと将来設計が重なる段階です。{attr_phrase}という特性は、続けてきた役割を維持するか、新しい形へ変えるかという場面で現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S6.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、これまでの役割を見直し、これからの生活の設計を具体化していく時期です。{attr_phrase}という特性は、現状の維持と新しい形への転換の間で現れます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S6.next_frame",
+      "category": "stage_narrative",
+      "text": "次に訪れるのは、社会参加や役割の形を再び組み替え、自分の時間を中心に置き直す段階です。{attr_phrase}という特性は、これまでの役割に代わる自分なりの活動を探す場面に現れていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S7.past_frame",
+      "category": "stage_narrative",
+      "text": "65歳から74歳の時期は、社会参加や役割の再構成を通じて、自分の時間の使い方を組み替えていく段階です。{attr_phrase}という特性は、これまでの役割に代わる自分なりの活動を見つける場面で現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S7.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、役割の形を再構成し、自分の時間をどう使うかを自分で決めていく時期です。{attr_phrase}という特性は、新しい活動や関わりを選ぶ場面に現れます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S7.next_frame",
+      "category": "stage_narrative",
+      "text": "次に訪れるのは、自律性を保ちながら、生活環境や人間関係を調整していく段階です。{attr_phrase}という特性は、自分の意思を維持しながら必要な支援を活用する場面に現れていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S8.past_frame",
+      "category": "stage_narrative",
+      "text": "75歳から89歳の時期は、自律性を大切にしながら、生活環境や人間関係を調整していく段階です。{attr_phrase}という特性は、自分の意思を維持しながら周囲の支援を受け入れる場面で現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S8.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、自分の意思を中心に置きながら、生活の環境と関わりを整えていく時期です。{attr_phrase}という特性は、必要な支援を自分の判断で選び取る場面に現れます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S8.next_frame",
+      "category": "stage_narrative",
+      "text": "次に訪れるのは、自己決定と人とのつながりを長く保ち、経験を周囲へ受け渡していく段階です。{attr_phrase}という特性は、自分らしさを維持しながら周囲との関係を活用する場面に現れていきます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S9.past_frame",
+      "category": "stage_narrative",
+      "text": "90歳以降の時期は、自己決定と人とのつながりを保ちながら、積み重ねてきた経験を周囲へ受け渡していく段階です。{attr_phrase}という特性は、自分らしさを維持する場面で現れやすい傾向がありました。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S9.current_frame",
+      "category": "stage_narrative",
+      "text": "今は、自分らしさと周囲とのつながりの両方を大切にしながら、日々を組み立てていく時期です。{attr_phrase}という特性は、自分の意思で物事を決める場面に現れます。"
+    },
+    {
+      "id": "content.age_stages.stage_narratives.S9.continuing_frame",
+      "category": "stage_narrative",
+      "text": "この先も、自己決定と人とのつながりというテーマは続いていきます。{attr_phrase}という特性は、今後も自分の意思を保ち、経験を周囲へ受け渡す場面で大切に働き続けます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.notes",
+      "category": "attribute_concern",
+      "text": "16属性それぞれについて、現在の年齢区分の場面に置ける一般形で書いた悩み (concern_text) と、同じ属性の長所を活かす対処 (remedy_text)。悩みと対処は必ず同じ属性のペアで使う (selection_rules.same_source)。direction は設計メモの「属性→悩みの方向」。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.LEAD.direction",
+      "category": "attribute_concern",
+      "text": "他者に任せることの難しさ"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.LEAD.concern_text",
+      "category": "attribute_concern",
+      "text": "自分で決めて進める力が強い分、物事を他者に任せる場面で大きくなりやすい悩みです。任せた相手の進め方が自分の基準と違うと、結局自分が引き取ってしまい、負担と周囲との距離が同時に増えていきます。役割が大きくなる年代の場面ほど、この傾向は表に出やすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.LEAD.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、主導する力を弱めることではなく、任せる範囲を先に明確にすることです。任せた範囲については途中で口を出さず、結果だけを確認すると決めておくと、自分の速さを保ちながら周囲の力も使えるようになります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.COOP.direction",
+      "category": "attribute_concern",
+      "text": "自分の希望を優先する難しさ"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.COOP.concern_text",
+      "category": "attribute_concern",
+      "text": "周囲との調和を大切にする分、自分の希望を口に出す場面で大きくなりやすい悩みです。場の空気を優先するうちに自分の希望が後回しになり、気づかないうちに無理が積み重なっていきます。関わる人が増える年代の場面ほど、この負担は静かに大きくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.COOP.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、調整に入る前に自分の希望を先に決めておくことです。譲れることと譲れないことを自分の中で分けておくと、穏やかな関わりを保ちながら、自分の希望も同じ場に置けるようになります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.BOLD.direction",
+      "category": "attribute_concern",
+      "text": "準備不足による負担"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.BOLD.concern_text",
+      "category": "attribute_concern",
+      "text": "踏み出す速さが強みである分、準備が追いつかないまま始めてしまう場面で大きくなりやすい悩みです。動き出した後の確認や後始末に追われ、本来の力を使うべき場面で余力が残らなくなります。新しい役割や環境に踏み出す年代の場面ほど、この負担は目立ちやすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.BOLD.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、行動の前に最低限の確認項目だけを作っておくことです。確認項目を数えられる形にしておけば、踏み出す速さを落とさずに、後始末の負担だけを減らせます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.CAUTIOUS.direction",
+      "category": "attribute_concern",
+      "text": "決断の先送り"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.CAUTIOUS.concern_text",
+      "category": "attribute_concern",
+      "text": "条件を確かめてから進む進め方が強い分、決断の場面で大きくなりやすい悩みです。確認すべきことが増えるほど結論が後ろへずれ、機会を逃した後も検討だけが続いていきます。選択の重みが増す年代の場面ほど、先送りの負担は大きくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.CAUTIOUS.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、決断の期限と判断基準を先に決めておくことです。期限が来たら、その時点でそろっている材料で決めると定めておくと、慎重さは失敗を避ける力として働き続けます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.BURST.direction",
+      "category": "attribute_concern",
+      "text": "継続への負担"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.BURST.concern_text",
+      "category": "attribute_concern",
+      "text": "短期間に力を集中する進め方が強い分、始めたことを続ける場面で大きくなりやすい悩みです。初動の勢いに対して継続の段取りが薄くなり、途中で止まった取り組みが積み重なっていきます。長期の取り組みが増える年代の場面ほど、この負担は表に出やすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.BURST.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、作業を小さく分割し、一つずつ終えられる形にすることです。大きな取り組みを小さな完了の積み重ねに変えると、瞬発の力を継続の成果へつなげられます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.SUSTAIN.direction",
+      "category": "attribute_concern",
+      "text": "変化への対応の遅れ"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.SUSTAIN.concern_text",
+      "category": "attribute_concern",
+      "text": "続ける力の強さが強みである分、やり方の変更が必要になる場面で大きくなりやすい悩みです。合わなくなった方法を続けてしまい、変化への対応が一歩遅れることが繰り返されます。環境の変化が増える年代の場面ほど、この遅れは負担として感じやすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.SUSTAIN.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、続けること自体は守りながら、小さな変更から試すことです。全体を一度に変えるのではなく、一部分だけ新しい方法に置き換えて確かめると、粘り強さを保ったまま更新を取り入れられます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.PLAN.direction",
+      "category": "attribute_concern",
+      "text": "計画から外れることへの負担"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.PLAN.concern_text",
+      "category": "attribute_concern",
+      "text": "全体の流れを先に描く力が強い分、計画から外れる出来事が起きる場面で大きくなりやすい悩みです。想定外の変更を受け入れるのに時間がかかり、立て直しの間、気持ちも作業も止まりやすくなります。関わる人や条件が増える年代の場面ほど、想定外の場面も増えていきます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.PLAN.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、計画の中に変更の余地をあらかじめ組み込んでおくことです。予備の時間や代替の手順を最初から計画の一部にしておくと、秩序を保ちながら変化にも対応できます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.RESPOND.direction",
+      "category": "attribute_concern",
+      "text": "見通しを立てることの難しさ"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.RESPOND.concern_text",
+      "category": "attribute_concern",
+      "text": "状況に応じて動く力が強い分、先の見通しを立てる場面で大きくなりやすい悩みです。目先の対応に追われるうちに長期的な積み上げが薄くなり、後になって準備不足に気づくことがあります。将来の設計が求められる年代の場面ほど、この難しさは表に出やすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.RESPOND.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、対応のたびに学んだことを短く記録し、次の判断の材料として残すことです。大きな計画を立てる代わりに、節目ごとに現在地だけを確認すると、即応の柔らかさを保ちながら見通しも持てるようになります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.EXPRESS.direction",
+      "category": "attribute_concern",
+      "text": "意見を強く出しすぎること"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.EXPRESS.concern_text",
+      "category": "attribute_concern",
+      "text": "感じたことを言葉にする力が強い分、意見を出す場面で大きくなりやすい悩みです。伝える勢いが先に立つと、相手が受け取る前に次の言葉が重なり、意図より強く伝わってしまうことがあります。人との関わりが広がる年代の場面ほど、この行き違いは起こりやすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.EXPRESS.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、届けたい相手と要点を一つに絞ってから表すことです。要点が定まれば、表現の勢いは相手を圧倒する力ではなく、理解を引き出す力に変わります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.OBSERVE.direction",
+      "category": "attribute_concern",
+      "text": "考えを外へ伝えることの難しさ"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.OBSERVE.concern_text",
+      "category": "attribute_concern",
+      "text": "観察して捉える力が強い分、自分の考えを外へ伝える場面で大きくなりやすい悩みです。材料はそろっているのに発言の機会が後ろへずれ、周囲には考えが伝わらないままになります。自分の判断が求められる年代の場面ほど、この難しさは負担になりやすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.OBSERVE.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、観察で得た材料に伝える期限を添えることです。完璧に整理できてからではなく、期限が来たら現時点の考えを出すと決めておくと、正確さを保ちながら考えを共有できます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.EXPLORE.direction",
+      "category": "attribute_concern",
+      "text": "選択肢を広げすぎること"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.EXPLORE.concern_text",
+      "category": "attribute_concern",
+      "text": "理解を深め選択肢を広げる力が強い分、一つに絞る場面で大きくなりやすい悩みです。調べるほど候補が増え、決めるための材料が決断そのものを遅らせていきます。進路や生き方の選択が重なる年代の場面ほど、この広がりは負担になりやすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.EXPLORE.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、調べる範囲と期限を先に決め、その範囲の中で最も条件に合うものを選ぶことです。理解の深さを保ちながら、行動へ移る区切りを自分で作れます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.PRACTICAL.direction",
+      "category": "attribute_concern",
+      "text": "結果を急ぎすぎること"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.PRACTICAL.concern_text",
+      "category": "attribute_concern",
+      "text": "物事を形にする力が強い分、結果が出るまでの過程で大きくなりやすい悩みです。目先の効率を優先するあまり、時間をかけて育てる取り組みや、数字に表れない価値が後回しになります。成果が求められる年代の場面ほど、この急ぎは表に出やすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.PRACTICAL.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、効果がすぐに出ない取り組みにも小さな枠を確保しておくことです。実務の確かさはそのままに、将来への投資の時間を計画に含めると、両方を両立できます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.REFLECT.direction",
+      "category": "attribute_concern",
+      "text": "内面に意識が集中すること"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.REFLECT.concern_text",
+      "category": "attribute_concern",
+      "text": "経験を内側で整理する力が強い分、考えが内面に集まる場面で大きくなりやすい悩みです。振り返りが行動の代わりになり、気持ちや考えを抱えたまま外へ出る機会が減っていきます。一人で考える時間が増える年代の場面ほど、この集中は負担になりやすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.REFLECT.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、振り返りに区切りを設け、得た気づきを一つだけ行動に移すことです。小さな一歩でも外へ出れば、内省は抱え込む材料ではなく、前進の材料に変わります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.SOCIAL.direction",
+      "category": "attribute_concern",
+      "text": "他者の評価に意識が向きすぎること"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.SOCIAL.concern_text",
+      "category": "attribute_concern",
+      "text": "人と関わる場を温める力が強い分、周囲の評価が気になる場面で大きくなりやすい悩みです。相手の反応に意識が向きすぎると、自分の判断や休息の時間が削られていきます。関わる人の数が増える年代の場面ほど、この負担は積み重なりやすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.SOCIAL.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、関わる場と休む場を分けることです。人との関わりを楽しむ時間と、評価から離れて自分の軸に戻る時間を両方持つと、社交の力を長く保てます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.STABLE.direction",
+      "category": "attribute_concern",
+      "text": "現状を変えることへの抵抗"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.STABLE.concern_text",
+      "category": "attribute_concern",
+      "text": "土台を整え保つ力が強い分、現状を変える場面で大きくなりやすい悩みです。必要な変化まで先延ばしになり、気づいたときには変更の負担が大きくなっていることがあります。環境の転換が訪れる年代の場面ほど、この抵抗は表に出やすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.STABLE.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、変える範囲を小さく区切って試すことです。土台全体を動かすのではなく一部分だけを変えて確かめれば、安定を保ちながら更新を取り入れられます。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.CHANGE.direction",
+      "category": "attribute_concern",
+      "text": "安定を維持することへの負担"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.CHANGE.concern_text",
+      "category": "attribute_concern",
+      "text": "新しい形へ移る力が強い分、安定した状態を保ち続ける場面で大きくなりやすい悩みです。変えること自体が目的になりやすく、まだ使える経験や関係まで手放してしまうことがあります。基盤を築く年代の場面ほど、この負担は結果に影響しやすくなります。"
+    },
+    {
+      "id": "content.age_stages.attribute_concerns.CHANGE.remedy_text",
+      "category": "attribute_concern",
+      "text": "対処の鍵は、変えるものと残すものを分けて書き出すことです。残すものを先に確定させておくと、変革の力は実りのある更新に変わり、安定も同時に守れます。"
+    },
+    {
+      "id": "content.age_stages.selection_rules.steps[0]",
+      "category": "age_stage_meta",
+      "text": "1. 現在の年齢区分 (CURRENT_STAGE) の concern_theme (悩み候補テーマ) を取得する。"
+    },
+    {
+      "id": "content.age_stages.selection_rules.steps[1]",
+      "category": "age_stage_meta",
+      "text": "2. 属性スコアを算出する: Score(a) = 主軸3要素 (life_path, sun_sign, twelve_stage) のうち属性 a を含む軸の数 (0〜3)。同一軸内に同じ属性が複数回現れても1として数える。補助軸の属性はスコアに加算しない。"
+    },
+    {
+      "id": "content.age_stages.selection_rules.steps[2]",
+      "category": "age_stage_meta",
+      "text": "3. 優勢・競合を判定する: スコア3=最優勢、スコア2=優勢。対立軸の両極がともにスコア2以上なら競合として処理する。同点の非対立属性は共存として扱う。最高スコアが1の場合は「明確な優勢なし」とし、悩みを無理に選ばない。"
+    },
+    {
+      "id": "content.age_stages.selection_rules.steps[3]",
+      "category": "age_stage_meta",
+      "text": "4. 区分の concern_theme と属性の direction (attribute_concerns の悩みの方向) を照合し、最も関連の高いテーマを1つだけ選ぶ。"
+    },
+    {
+      "id": "content.age_stages.selection_rules.steps[4]",
+      "category": "age_stage_meta",
+      "text": "5. 悩み (concern_text) と対処 (remedy_text) は、必ず同じ原因属性から生成する。"
+    },
+    {
+      "id": "content.age_stages.selection_rules.score.formula",
+      "category": "age_stage_meta",
+      "text": "Score(a) = 属性 a を含む主軸の数 (0〜3)。同一軸内の複数回は数えない。補助軸は加算しない。"
+    },
+    {
+      "id": "content.age_stages.selection_rules.dominance.score_3",
+      "category": "age_stage_meta",
+      "text": "最優勢"
+    },
+    {
+      "id": "content.age_stages.selection_rules.dominance.score_2",
+      "category": "age_stage_meta",
+      "text": "優勢"
+    },
+    {
+      "id": "content.age_stages.selection_rules.dominance.conflict",
+      "category": "age_stage_meta",
+      "text": "対立軸の両極がともにスコア2以上の場合は競合として処理する"
+    },
+    {
+      "id": "content.age_stages.selection_rules.dominance.coexist",
+      "category": "age_stage_meta",
+      "text": "同点の非対立属性は共存として扱う"
+    },
+    {
+      "id": "content.age_stages.selection_rules.dominance.no_dominant",
+      "category": "age_stage_meta",
+      "text": "最高スコアが1の場合は「明確な優勢なし」とし、悩みテーマを無理に選定しない"
+    },
+    {
+      "id": "content.age_stages.selection_rules.matching",
+      "category": "age_stage_meta",
+      "text": "現在の区分の concern_theme と、優勢属性の direction を照合し、最も関連の高いテーマを1つ選ぶ。選ばれなかったテーマは並べない。"
+    },
+    {
+      "id": "content.age_stages.selection_rules.same_source",
+      "category": "age_stage_meta",
+      "text": "悩みと対処は必ず同じ原因属性の concern_text / remedy_text のペアを使う。別の属性の対処を混ぜない。"
+    },
+    {
+      "id": "content.age_stages.selection_rules.minor_label",
+      "category": "age_stage_meta",
+      "text": "0〜17歳 (S0〜S2) では「悩み」という表現を使わず、「今の時期に大切なこと」「向き合いやすい課題」と表示する。"
+    },
+    {
+      "id": "content.age_stages.past_compression.rule",
+      "category": "age_stage_meta",
+      "text": "過去の章では、完了した年齢区分 (PAST_STAGES) のテーマと属性を組み合わせ、「その年代で特性がどう現れやすかったか」を傾向として書く。実際の出来事は創作しない。表示量は完了区分数で切り替える。"
+    },
+    {
+      "id": "content.age_stages.past_compression.four_or_fewer",
+      "category": "age_stage_meta",
+      "text": "完了区分が4つ以下の場合は、全ての完了区分を個別に表示する。"
+    },
+    {
+      "id": "content.age_stages.past_compression.five_or_more",
+      "category": "age_stage_meta",
+      "text": "完了区分が5つ以上の場合は、最初の区分と直近3区分を個別に表示し、その中間の区分は一つの短い総括へ圧縮する。"
+    },
+    {
+      "id": "content.age_stages.past_compression.s0_no_past",
+      "category": "age_stage_meta",
+      "text": "現在の区分が S0 (完了区分なし) の場合は過去の章を作らず、その旨を文で扱う。"
+    },
+    {
+      "id": "content.age_stages.disclaimer",
+      "category": "age_stage_meta",
+      "text": "年齢による読みの変化について：この鑑定で使う年齢区分は、人生の各時期に共通しやすい場面や課題を整理するための目安です。区分は「いま立っている場面」を示すものであり、あなたの実際の経験を言い当てるものではありません。進学・就職・結婚・出産・退職や、健康状態といった具体的な出来事を予言するものでもありません。また、年齢区分が変わることは、運勢の周期が変わることを意味しません。生年月日から導かれる特性は変わらず、年齢によって変わるのは、その特性が現れる場面です。同じ特性が年代ごとにどう現れるかを描くために、この二つを組み合わせて読んでいます。"
+    },
+    {
+      "id": "defs.attr_phrase.LEAD",
+      "category": "attr_phrase",
+      "text": "自分で決めて前に進む"
+    },
+    {
+      "id": "defs.attr_phrase.COOP",
+      "category": "attr_phrase",
+      "text": "周囲と調和を図りながら進む"
+    },
+    {
+      "id": "defs.attr_phrase.EXPLORE",
+      "category": "attr_phrase",
+      "text": "物事の理由を深く掘り下げて進む"
+    },
+    {
+      "id": "defs.attr_phrase.PRACTICAL",
+      "category": "attr_phrase",
+      "text": "理想を具体的な手順に落として進む"
+    },
+    {
+      "id": "defs.attr_phrase.EXPRESS",
+      "category": "attr_phrase",
+      "text": "感じたことを言葉にして届けながら進む"
+    },
+    {
+      "id": "defs.attr_phrase.OBSERVE",
+      "category": "attr_phrase",
+      "text": "細かな変化を見逃さず確かめて進む"
+    },
+    {
+      "id": "defs.attr_phrase.CAUTIOUS",
+      "category": "attr_phrase",
+      "text": "条件を確かめてから慎重に進む"
+    },
+    {
+      "id": "defs.attr_phrase.BOLD",
+      "category": "attr_phrase",
+      "text": "機会を逃さず大胆に踏み出して進む"
+    },
+    {
+      "id": "defs.attr_phrase.SUSTAIN",
+      "category": "attr_phrase",
+      "text": "一定のペースで粘り強く続けて進む"
+    },
+    {
+      "id": "defs.attr_phrase.BURST",
+      "category": "attr_phrase",
+      "text": "好機に素早く反応して力を集中させる"
+    },
+    {
+      "id": "defs.attr_phrase.PLAN",
+      "category": "attr_phrase",
+      "text": "全体の流れを描いてから進む"
+    },
+    {
+      "id": "defs.attr_phrase.RESPOND",
+      "category": "attr_phrase",
+      "text": "状況に合わせて柔軟に対応しながら進む"
+    },
+    {
+      "id": "defs.attr_phrase.REFLECT",
+      "category": "attr_phrase",
+      "text": "経験を内側で振り返ってから進む"
+    },
+    {
+      "id": "defs.attr_phrase.SOCIAL",
+      "category": "attr_phrase",
+      "text": "人との関わりを温めながら進む"
+    },
+    {
+      "id": "defs.attr_phrase.STABLE",
+      "category": "attr_phrase",
+      "text": "土台を整え崩れない状態を保って進む"
+    },
+    {
+      "id": "defs.attr_phrase.CHANGE",
+      "category": "attr_phrase",
+      "text": "役割を終えたものを手放し新しい形へ進む"
+    },
+    {
+      "id": "defs.role_label.life_path",
+      "category": "role_label",
+      "text": "ライフパス"
+    },
+    {
+      "id": "defs.role_label.sun_sign",
+      "category": "role_label",
+      "text": "太陽サイン"
+    },
+    {
+      "id": "defs.role_label.twelve_stage",
+      "category": "role_label",
+      "text": "十二運"
+    },
+    {
+      "id": "defs.condition_text.agency",
+      "category": "condition_text",
+      "text": "周囲との合意が必要になる場面"
+    },
+    {
+      "id": "defs.condition_text.thinking",
+      "category": "condition_text",
+      "text": "長期的な視点が求められる場面"
+    },
+    {
+      "id": "defs.condition_text.expression",
+      "category": "condition_text",
+      "text": "まず状況を見極めるべき場面"
+    },
+    {
+      "id": "defs.condition_text.risk",
+      "category": "condition_text",
+      "text": "機会を逃せない場面"
+    },
+    {
+      "id": "defs.condition_text.tempo",
+      "category": "condition_text",
+      "text": "ここ一番の場面"
+    },
+    {
+      "id": "defs.condition_text.design",
+      "category": "condition_text",
+      "text": "予定外の変化が起きた場面"
+    },
+    {
+      "id": "defs.condition_text.awareness",
+      "category": "condition_text",
+      "text": "一人で考える時間が必要な場面"
+    },
+    {
+      "id": "defs.condition_text.change",
+      "category": "condition_text",
+      "text": "現状を守るべき場面"
+    },
+    {
+      "id": "defs.calculation_constants.stems[0]",
+      "category": "site_definition",
+      "text": "甲"
+    },
+    {
+      "id": "defs.calculation_constants.stems[1]",
+      "category": "site_definition",
+      "text": "乙"
+    },
+    {
+      "id": "defs.calculation_constants.stems[2]",
+      "category": "site_definition",
+      "text": "丙"
+    },
+    {
+      "id": "defs.calculation_constants.stems[3]",
+      "category": "site_definition",
+      "text": "丁"
+    },
+    {
+      "id": "defs.calculation_constants.stems[4]",
+      "category": "site_definition",
+      "text": "戊"
+    },
+    {
+      "id": "defs.calculation_constants.stems[5]",
+      "category": "site_definition",
+      "text": "己"
+    },
+    {
+      "id": "defs.calculation_constants.stems[6]",
+      "category": "site_definition",
+      "text": "庚"
+    },
+    {
+      "id": "defs.calculation_constants.stems[7]",
+      "category": "site_definition",
+      "text": "辛"
+    },
+    {
+      "id": "defs.calculation_constants.stems[8]",
+      "category": "site_definition",
+      "text": "壬"
+    },
+    {
+      "id": "defs.calculation_constants.stems[9]",
+      "category": "site_definition",
+      "text": "癸"
+    },
+    {
+      "id": "defs.calculation_constants.branches[0]",
+      "category": "site_definition",
+      "text": "子"
+    },
+    {
+      "id": "defs.calculation_constants.branches[1]",
+      "category": "site_definition",
+      "text": "丑"
+    },
+    {
+      "id": "defs.calculation_constants.branches[2]",
+      "category": "site_definition",
+      "text": "寅"
+    },
+    {
+      "id": "defs.calculation_constants.branches[3]",
+      "category": "site_definition",
+      "text": "卯"
+    },
+    {
+      "id": "defs.calculation_constants.branches[4]",
+      "category": "site_definition",
+      "text": "辰"
+    },
+    {
+      "id": "defs.calculation_constants.branches[5]",
+      "category": "site_definition",
+      "text": "巳"
+    },
+    {
+      "id": "defs.calculation_constants.branches[6]",
+      "category": "site_definition",
+      "text": "午"
+    },
+    {
+      "id": "defs.calculation_constants.branches[7]",
+      "category": "site_definition",
+      "text": "未"
+    },
+    {
+      "id": "defs.calculation_constants.branches[8]",
+      "category": "site_definition",
+      "text": "申"
+    },
+    {
+      "id": "defs.calculation_constants.branches[9]",
+      "category": "site_definition",
+      "text": "酉"
+    },
+    {
+      "id": "defs.calculation_constants.branches[10]",
+      "category": "site_definition",
+      "text": "戌"
+    },
+    {
+      "id": "defs.calculation_constants.branches[11]",
+      "category": "site_definition",
+      "text": "亥"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.aries",
+      "category": "sign_name",
+      "text": "牡羊座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.taurus",
+      "category": "sign_name",
+      "text": "牡牛座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.gemini",
+      "category": "sign_name",
+      "text": "双子座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.cancer",
+      "category": "sign_name",
+      "text": "蟹座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.leo",
+      "category": "sign_name",
+      "text": "獅子座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.virgo",
+      "category": "sign_name",
+      "text": "乙女座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.libra",
+      "category": "sign_name",
+      "text": "天秤座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.scorpio",
+      "category": "sign_name",
+      "text": "蠍座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.sagittarius",
+      "category": "sign_name",
+      "text": "射手座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.capricorn",
+      "category": "sign_name",
+      "text": "山羊座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.aquarius",
+      "category": "sign_name",
+      "text": "水瓶座"
+    },
+    {
+      "id": "defs.calculation_constants.sign_ja.pisces",
+      "category": "sign_name",
+      "text": "魚座"
+    },
+    {
+      "id": "defs.calculation_constants.weekdays[0]",
+      "category": "site_definition",
+      "text": "日"
+    },
+    {
+      "id": "defs.calculation_constants.weekdays[1]",
+      "category": "site_definition",
+      "text": "月"
+    },
+    {
+      "id": "defs.calculation_constants.weekdays[2]",
+      "category": "site_definition",
+      "text": "火"
+    },
+    {
+      "id": "defs.calculation_constants.weekdays[3]",
+      "category": "site_definition",
+      "text": "水"
+    },
+    {
+      "id": "defs.calculation_constants.weekdays[4]",
+      "category": "site_definition",
+      "text": "木"
+    },
+    {
+      "id": "defs.calculation_constants.weekdays[5]",
+      "category": "site_definition",
+      "text": "金"
+    },
+    {
+      "id": "defs.calculation_constants.weekdays[6]",
+      "category": "site_definition",
+      "text": "土"
+    },
+    {
+      "id": "code.literal[1]",
+      "category": "code_text",
+      "text": "判断の段階では"
+    },
+    {
+      "id": "code.literal[2]",
+      "category": "code_text",
+      "text": "が働きます。"
+    },
+    {
+      "id": "code.literal[3]",
+      "category": "code_text",
+      "text": "一方、実行の段階に入ると"
+    },
+    {
+      "id": "code.literal[4]",
+      "category": "code_text",
+      "text": "が前に出ます。"
+    },
+    {
+      "id": "code.literal[5]",
+      "category": "code_text",
+      "text": "普段は"
+    },
+    {
+      "id": "code.literal[6]",
+      "category": "code_text",
+      "text": "を軸に動きますが、"
+    },
+    {
+      "id": "code.literal[7]",
+      "category": "code_text",
+      "text": "状況が変わる場面"
+    },
+    {
+      "id": "code.literal[8]",
+      "category": "code_text",
+      "text": "では"
+    },
+    {
+      "id": "code.literal[9]",
+      "category": "code_text",
+      "text": "が優先され、進め方が切り替わります。"
+    },
+    {
+      "id": "code.literal[10]",
+      "category": "code_text",
+      "text": "同じ場面で"
+    },
+    {
+      "id": "code.literal[11]",
+      "category": "code_text",
+      "text": "と"
+    },
+    {
+      "id": "code.literal[12]",
+      "category": "code_text",
+      "text": "が重なるときは、"
+    },
+    {
+      "id": "code.literal[13]",
+      "category": "code_text",
+      "text": "の側が優先されます。"
+    },
+    {
+      "id": "code.literal[14]",
+      "category": "code_text",
+      "text": "もう一方の"
+    },
+    {
+      "id": "code.literal[15]",
+      "category": "code_text",
+      "text": "は消えるのではなく、"
+    },
+    {
+      "id": "code.literal[16]",
+      "category": "code_text",
+      "text": "という形で、その判断を支える位置に残ります。"
+    },
+    {
+      "id": "code.literal[17]",
+      "category": "code_text",
+      "text": "あなたの生年月日は、月日が示す全体の基調と、生年まで含めて決まる出生構成とが重なって、一つの紋を形作ります。"
+    },
+    {
+      "id": "code.literal[18]",
+      "category": "code_text",
+      "text": "日は、一年の巡りの中で太陽が"
+    },
+    {
+      "id": "code.literal[19]",
+      "category": "code_text",
+      "text": "の領域を進む頃にあたります。"
+    },
+    {
+      "id": "code.literal[20]",
+      "category": "code_text",
+      "text": "その上に、目的を示すライフパス"
+    },
+    {
+      "id": "code.literal[21]",
+      "category": "code_text",
+      "text": "、外界への働きかけを示す"
+    },
+    {
+      "id": "code.literal[22]",
+      "category": "code_text",
+      "text": "、進め方を示す十二運「"
+    },
+    {
+      "id": "code.literal[23]",
+      "category": "code_text",
+      "text": "」が重なります。"
+    },
+    {
+      "id": "code.literal[24]",
+      "category": "code_text",
+      "text": "いまあなたは満"
+    },
+    {
+      "id": "code.literal[25]",
+      "category": "code_text",
+      "text": "歳、「"
+    },
+    {
+      "id": "code.literal[26]",
+      "category": "code_text",
+      "text": "歳）の場面に立っています。年齢は場面を決め、生来の特性はその場面での振る舞いを決めます。この鑑定書は、三つの要素を意味の属性を通じて一人の人物として統合し、年齢の場面に重ねて読み解いていくものです。"
+    },
+    {
+      "id": "code.literal[27]",
+      "category": "code_text",
+      "text": "この人の中心にあるのは、"
+    },
+    {
+      "id": "code.literal[28]",
+      "category": "code_text",
+      "text": "の力です。"
+    },
+    {
+      "id": "code.literal[29]",
+      "category": "code_text",
+      "text": "求めるものは「"
+    },
+    {
+      "id": "code.literal[30]",
+      "category": "code_text",
+      "text": "」でありながら、外の世界へは「"
+    },
+    {
+      "id": "code.literal[31]",
+      "category": "code_text",
+      "text": "」という形で働きかけ、実際の行動は「"
+    },
+    {
+      "id": "code.literal[32]",
+      "category": "code_text",
+      "text": "」によって進められていきます。"
+    },
+    {
+      "id": "code.literal[33]",
+      "category": "code_text",
+      "text": "そこに、"
+    },
+    {
+      "id": "code.literal[34]",
+      "category": "code_text",
+      "text": "の力が重なります。"
+    },
+    {
+      "id": "code.literal[35]",
+      "category": "code_text",
+      "text": "その一方で、"
+    },
+    {
+      "id": "code.literal[36]",
+      "category": "code_text",
+      "text": "が強く出る場面では、次のような一面も現れます。"
+    },
+    {
+      "id": "code.literal[37]",
+      "category": "code_text",
+      "text": "この組み合わせが力を発揮するのは、次の実践ができるときです。"
+    },
+    {
+      "id": "code.literal[38]",
+      "category": "code_text",
+      "text": "あなたは、どんな人なのか"
+    },
+    {
+      "id": "code.literal[39]",
+      "category": "code_text",
+      "text": "ここで述べる過去は、実際に起きた出来事の記録ではなく、各年代の場面で生来の特性がどう現れやすかったかという傾向です。あなたはこれまで"
+    },
+    {
+      "id": "code.literal[40]",
+      "category": "code_text",
+      "text": "つの区分を完了し、いま「"
+    },
+    {
+      "id": "code.literal[41]",
+      "category": "code_text",
+      "text": "」にいます。"
+    },
+    {
+      "id": "code.literal[42]",
+      "category": "code_text",
+      "text": "歳から"
+    },
+    {
+      "id": "code.literal[43]",
+      "category": "code_text",
+      "text": "歳の「"
+    },
+    {
+      "id": "code.literal[44]",
+      "category": "code_text",
+      "text": "」では、"
+    },
+    {
+      "id": "code.literal[45]",
+      "category": "code_text",
+      "text": "が中心の場面でした。"
+    },
+    {
+      "id": "code.literal[46]",
+      "category": "code_text",
+      "text": "その後の「"
+    },
+    {
+      "id": "code.literal[47]",
+      "category": "code_text",
+      "text": "」の時期は、"
+    },
+    {
+      "id": "code.literal[48]",
+      "category": "code_text",
+      "text": "といった場面が重なる時期でした。"
+    },
+    {
+      "id": "code.literal[49]",
+      "category": "code_text",
+      "text": "という特性は、それぞれの場面で形を変えながら、土台として積み重なってきました。"
+    },
+    {
+      "id": "code.literal[50]",
+      "category": "code_text",
+      "text": "働きかけの型は"
+    },
+    {
+      "id": "code.literal[51]",
+      "category": "code_text",
+      "text": "が示す「"
+    },
+    {
+      "id": "code.literal[52]",
+      "category": "code_text",
+      "text": "」、進め方の型は十二運「"
+    },
+    {
+      "id": "code.literal[53]",
+      "category": "code_text",
+      "text": "」が示す「"
+    },
+    {
+      "id": "code.literal[54]",
+      "category": "code_text",
+      "text": "」であり、これらが現在のあなたの土台になっています。"
+    },
+    {
+      "id": "code.literal[55]",
+      "category": "code_text",
+      "text": "あなたの過去 ― これまでの年代"
+    },
+    {
+      "id": "code.literal[56]",
+      "category": "code_text",
+      "text": "あなたは現在、満"
+    },
+    {
+      "id": "code.literal[57]",
+      "category": "code_text",
+      "text": "歳）にいます。この区分の中心の場面は「"
+    },
+    {
+      "id": "code.literal[58]",
+      "category": "code_text",
+      "text": "」であり、課題の型は「"
+    },
+    {
+      "id": "code.literal[59]",
+      "category": "code_text",
+      "text": "」です。"
+    },
+    {
+      "id": "code.literal[60]",
+      "category": "code_text",
+      "text": "現在のあなたの中で中心に働いているのは、"
+    },
+    {
+      "id": "code.literal[61]",
+      "category": "code_text",
+      "text": "その力は、この年代の場面では、働きかけの型である"
+    },
+    {
+      "id": "code.literal[62]",
+      "category": "code_text",
+      "text": "の「"
+    },
+    {
+      "id": "code.literal[63]",
+      "category": "code_text",
+      "text": "」と、進め方の型である十二運「"
+    },
+    {
+      "id": "code.literal[64]",
+      "category": "code_text",
+      "text": "」の「"
+    },
+    {
+      "id": "code.literal[65]",
+      "category": "code_text",
+      "text": "」を通じて現れます。求めるもの自体は「"
+    },
+    {
+      "id": "code.literal[66]",
+      "category": "code_text",
+      "text": "」という方向に定まっており、そこに"
+    },
+    {
+      "id": "code.literal[67]",
+      "category": "code_text",
+      "text": "の力も重なります。"
+    },
+    {
+      "id": "code.literal[68]",
+      "category": "code_text",
+      "text": "あなたの現在 ― "
+    },
+    {
+      "id": "code.literal[69]",
+      "category": "code_text",
+      "text": "の力を、次の方向に使えたとき、無理のない進み方が開けていきます。"
+    },
+    {
+      "id": "code.literal[70]",
+      "category": "code_text",
+      "text": "次の区分は「"
+    },
+    {
+      "id": "code.literal[71]",
+      "category": "code_text",
+      "text": "歳）です。中心の場面は「"
+    },
+    {
+      "id": "code.literal[72]",
+      "category": "code_text",
+      "text": "」へ移り、課題の型は「"
+    },
+    {
+      "id": "code.literal[73]",
+      "category": "code_text",
+      "text": "」となります。特性そのものは変わりません。変わるのは、その特性が現れる場面です。"
+    },
+    {
+      "id": "code.literal[74]",
+      "category": "code_text",
+      "text": "の力を、次の方向に使えたとき、その場面でも無理のない進み方が開けていきます。"
+    },
+    {
+      "id": "code.literal[75]",
+      "category": "code_text",
+      "text": "ここで述べる未来は、出来事を保証するものではありません。進む方向が合っていれば、「"
+    },
+    {
+      "id": "code.literal[76]",
+      "category": "code_text",
+      "text": "」という進め方が、時間をかけて実を結びやすい傾向があると読み取れます。"
+    },
+    {
+      "id": "code.literal[77]",
+      "category": "code_text",
+      "text": "あなたの未来 ― これからも続くテーマ"
+    },
+    {
+      "id": "code.literal[78]",
+      "category": "code_text",
+      "text": "あなたの未来 ― 次の年代へ"
+    },
+    {
+      "id": "code.literal[79]",
+      "category": "code_text",
+      "text": "今の時期に大切なこと"
+    },
+    {
+      "id": "code.literal[80]",
+      "category": "code_text",
+      "text": "生年月日から、あなたが実際に困っていることを特定することはできません。ここでは、紋譜の組み合わせと現在の区分「"
+    },
+    {
+      "id": "code.literal[81]",
+      "category": "code_text",
+      "text": "」のテーマ「"
+    },
+    {
+      "id": "code.literal[82]",
+      "category": "code_text",
+      "text": "」から、今の時期に意識しておくとよい課題を一つだけ示します。"
+    },
+    {
+      "id": "code.literal[83]",
+      "category": "code_text",
+      "text": "生年月日から、あなたが実際に抱えている悩みを特定することはできません。ここでは、紋譜の組み合わせと現在の区分「"
+    },
+    {
+      "id": "code.literal[84]",
+      "category": "code_text",
+      "text": "」を照合し、現在大きくなりやすいテーマを一つだけ示します。"
+    },
+    {
+      "id": "code.literal[85]",
+      "category": "code_text",
+      "text": "テーマは「"
+    },
+    {
+      "id": "code.literal[86]",
+      "category": "code_text",
+      "text": "」の方向――"
+    },
+    {
+      "id": "code.literal[87]",
+      "category": "code_text",
+      "text": "――にあります。"
+    },
+    {
+      "id": "code.literal[88]",
+      "category": "code_text",
+      "text": "このテーマは、"
+    },
+    {
+      "id": "code.literal[89]",
+      "category": "code_text",
+      "text": "の軸で二つの力がともに強く働く場所に生まれます。どちらか一方だけの問題ではなく、両方が働くこと自体が、迷いや負担の形を作りやすい傾向があります。"
+    },
+    {
+      "id": "code.literal[90]",
+      "category": "code_text",
+      "text": "この属性は、三つの主軸すべてに現れる最も強い力です。強く働く力であるからこそ、場面によっては裏側の形も大きくなりやすい、というのがこのテーマの成り立ちです。"
+    },
+    {
+      "id": "code.literal[91]",
+      "category": "code_text",
+      "text": "この属性は、"
+    },
+    {
+      "id": "code.literal[92]",
+      "category": "code_text",
+      "text": "に重なって現れており、あなたの紋譜の中で強く働いています。日頃は強みとして働く力だからこそ、その裏側がテーマとして浮かび上がります。"
+    },
+    {
+      "id": "code.literal[93]",
+      "category": "code_text",
+      "text": "あなたの紋譜では、特定の属性が際立って優勢という形にはなっていません。そのため、特定の属性の裏側を無理に一つのテーマとして選ぶことはしません。"
+    },
+    {
+      "id": "code.literal[94]",
+      "category": "code_text",
+      "text": "代わりに、現在の区分「"
+    },
+    {
+      "id": "code.literal[95]",
+      "category": "code_text",
+      "text": "」に共通しやすいテーマ――「"
+    },
+    {
+      "id": "code.literal[96]",
+      "category": "code_text",
+      "text": "」――を、穏やかな形で示します。この時期は「"
+    },
+    {
+      "id": "code.literal[97]",
+      "category": "code_text",
+      "text": "」という課題の型が中心になります。あなたの特性は、"
+    },
+    {
+      "id": "code.literal[98]",
+      "category": "code_text",
+      "text": "という形で、この場面に現れていきます。無理に結論を急がず、場面ごとに自分のペースを確認することが、この時期の手がかりになります。"
+    },
+    {
+      "id": "code.literal[99]",
+      "category": "code_text",
+      "text": "その課題への向き合い方"
+    },
+    {
+      "id": "code.literal[100]",
+      "category": "code_text",
+      "text": "前の章で示したテーマに向き合う鍵は、テーマを生んだ属性そのものの中にあります。"
+    },
+    {
+      "id": "code.literal[101]",
+      "category": "code_text",
+      "text": "の力を弱めるのではなく、使い方を整えることが、この紋譜における向き合い方です。"
+    },
+    {
+      "id": "code.literal[102]",
+      "category": "code_text",
+      "text": "これは、"
+    },
+    {
+      "id": "code.literal[103]",
+      "category": "code_text",
+      "text": "という性質を抑え込むための方法ではありません。"
+    },
+    {
+      "id": "code.literal[104]",
+      "category": "code_text",
+      "text": "その長所を保ったまま、裏側の形だけを小さくするための調整です。現在の区分「"
+    },
+    {
+      "id": "code.literal[105]",
+      "category": "code_text",
+      "text": "」の場面――"
+    },
+    {
+      "id": "code.literal[106]",
+      "category": "code_text",
+      "text": "――の中で、無理のない範囲で一度試し、手応えを確かめながら続けてください。"
+    },
+    {
+      "id": "code.literal[107]",
+      "category": "code_text",
+      "text": "特定の属性に絞った対処ではなく、現在の区分の場面に合わせた一般的な向き合い方を示します。"
+    },
+    {
+      "id": "code.literal[108]",
+      "category": "code_text",
+      "text": "いまの時期の中心は「"
+    },
+    {
+      "id": "code.literal[109]",
+      "category": "code_text",
+      "text": "というあなたの進め方を活かしながら、課題の型である「"
+    },
+    {
+      "id": "code.literal[110]",
+      "category": "code_text",
+      "text": "」に対しては、一度に答えを出そうとせず、小さな確認を積み重ねる進め方が合います。核となる"
+    },
+    {
+      "id": "code.literal[111]",
+      "category": "code_text",
+      "text": "については、次の実践が支えになります。"
+    },
+    {
+      "id": "code.literal[112]",
+      "category": "code_text",
+      "text": "生年月日が描く紋は、決まった運命ではなく、持って生まれた力の配置です。属性は優劣ではなく、力の向きを示すものです。いま立っている「"
+    },
+    {
+      "id": "code.literal[113]",
+      "category": "code_text",
+      "text": "」という場面の中で、中心にある"
+    },
+    {
+      "id": "code.literal[114]",
+      "category": "code_text",
+      "text": "の力を、無理のない形で使い続けること。それが、この紋譜があなたへ渡す最後の言葉です。"
+    },
+    {
+      "id": "code.literal[115]",
+      "category": "code_text",
+      "text": "<option value=\"\">選択してください</option>"
+    },
+    {
+      "id": "code.literal[116]",
+      "category": "code_text",
+      "text": "年"
+    },
+    {
+      "id": "code.literal[117]",
+      "category": "code_text",
+      "text": "日 "
+    },
+    {
+      "id": "code.literal[118]",
+      "category": "code_text",
+      "text": "年<span class=\"gold\">"
+    },
+    {
+      "id": "code.literal[119]",
+      "category": "code_text",
+      "text": "日</span>の鑑定書</p>"
+    },
+    {
+      "id": "code.literal[120]",
+      "category": "code_text",
+      "text": "曜日生まれ ／ 太陽黄経 "
+    },
+    {
+      "id": "code.literal[121]",
+      "category": "code_text",
+      "text": "° ／ 現在 満"
+    },
+    {
+      "id": "code.literal[122]",
+      "category": "code_text",
+      "text": "歳 ／ 年齢区分「"
+    },
+    {
+      "id": "code.literal[123]",
+      "category": "code_text",
+      "text": "<p class=\"doc-meta\" style=\"margin-top:4px; font-size:0.76rem; color:var(--ink-3);\">鑑定作成： "
+    },
+    {
+      "id": "code.literal[124]",
+      "category": "code_text",
+      "text": "<span>ライフパス <b>"
+    },
+    {
+      "id": "code.literal[125]",
+      "category": "code_text",
+      "text": "<span>太陽サイン <b>"
+    },
+    {
+      "id": "code.literal[126]",
+      "category": "code_text",
+      "text": "<span>十二運 <b>"
+    },
+    {
+      "id": "code.literal[127]",
+      "category": "code_text",
+      "text": "</b>（日柱 "
+    },
+    {
+      "id": "code.literal[128]",
+      "category": "code_text",
+      "text": "<p class=\"doc-total\">全文 約"
+    },
+    {
+      "id": "code.literal[129]",
+      "category": "code_text",
+      "text": "字 ／ 同じ生年月日と現在の年齢の組み合わせには、常に同じ鑑定書が返ります</p>"
+    },
+    {
+      "id": "code.literal[130]",
+      "category": "code_text",
+      "text": "<div class=\"evidence\"><h3>鑑定の根拠</h3><p>鑑定書は、以下の三つの要素と、その意味属性の集計から組み立てられています。</p>"
+    },
+    {
+      "id": "code.literal[131]",
+      "category": "code_text",
+      "text": "<div class=\"ev-card\"><p class=\"ev-role\">目的・動機 ― 数秘術</p>"
+    },
+    {
+      "id": "code.literal[132]",
+      "category": "code_text",
+      "text": "<p class=\"ev-name\">ライフパス "
+    },
+    {
+      "id": "code.literal[133]",
+      "category": "code_text",
+      "text": "<span class=\"sub\">マスターナンバー</span>"
+    },
+    {
+      "id": "code.literal[134]",
+      "category": "code_text",
+      "text": "<div class=\"ev-card\"><p class=\"ev-role\">外界への接し方 ― 西洋占星術</p>"
+    },
+    {
+      "id": "code.literal[135]",
+      "category": "code_text",
+      "text": "<span class=\"sub\">太陽黄経 "
+    },
+    {
+      "id": "code.literal[136]",
+      "category": "code_text",
+      "text": "<div class=\"ev-card\"><p class=\"ev-role\">行動の進め方 ― 四柱推命</p>"
+    },
+    {
+      "id": "code.literal[137]",
+      "category": "code_text",
+      "text": "<p class=\"ev-name\">十二運「"
+    },
+    {
+      "id": "code.literal[138]",
+      "category": "code_text",
+      "text": "」<span class=\"sub\">日干 "
+    },
+    {
+      "id": "code.literal[139]",
+      "category": "code_text",
+      "text": " × 月支 "
+    },
+    {
+      "id": "code.literal[140]",
+      "category": "code_text",
+      "text": "<div class=\"ev-card\"><p class=\"ev-role\">統合の要点</p><p class=\"ev-text\" style=\"margin-bottom:8px;\">複数の要素に重なって現れ、強化された属性です。属性は優劣ではなく、力の向きを示します。</p><div class=\"attr-chips\">"
+    },
+    {
+      "id": "code.literal[141]",
+      "category": "code_text",
+      "text": "・"
+    },
+    {
+      "id": "code.literal[142]",
+      "category": "code_text",
+      "text": "<details class=\"calc-notes\"><summary>計算の根拠（出所）</summary><ul>"
+    },
+    {
+      "id": "code.literal[143]",
+      "category": "code_text",
+      "text": "<li>ライフパス（個別還元方式）： "
+    },
+    {
+      "id": "code.literal[144]",
+      "category": "code_text",
+      "text": "月 "
+    },
+    {
+      "id": "code.literal[145]",
+      "category": "code_text",
+      "text": "年 "
+    },
+    {
+      "id": "code.literal[146]",
+      "category": "code_text",
+      "text": " → 合計 "
+    },
+    {
+      "id": "code.literal[147]",
+      "category": "code_text",
+      "text": "。11と22はマスター数として保持し、33は対象外とします。</li>"
+    },
+    {
+      "id": "code.literal[148]",
+      "category": "code_text",
+      "text": "<li>太陽サイン： 出生日正午（日本時間）の太陽黄経 "
+    },
+    {
+      "id": "code.literal[149]",
+      "category": "code_text",
+      "text": "° を近似式（Meeus の略式）で求め、30°区画で判定しました。黄経で判定するため、境界日でも候補併記にはなりませんが、節やサインの変わり目では出生時刻により結果が変わり得ます。</li>"
+    },
+    {
+      "id": "code.literal[150]",
+      "category": "code_text",
+      "text": "<li>日柱： I_day ＝（ユリウス通日 JDN ＋ 49）mod 60 により "
+    },
+    {
+      "id": "code.literal[151]",
+      "category": "code_text",
+      "text": "。月支は節（太陽黄経315°から30°ごと）により "
+    },
+    {
+      "id": "code.literal[152]",
+      "category": "code_text",
+      "text": "。十二運は日干 "
+    },
+    {
+      "id": "code.literal[153]",
+      "category": "code_text",
+      "text": " の対応表で「"
+    },
+    {
+      "id": "code.literal[154]",
+      "category": "code_text",
+      "text": "」と判定しました。</li>"
+    },
+    {
+      "id": "code.literal[155]",
+      "category": "code_text",
+      "text": "<li>文章の組み立て： 意味属性の集計（出現元と件数を保持）→ 強化の抽出 → 競合は段階分離・条件転換・優先順位の順で解決、という決定的な規則によります。同じ紋譜には同じ文章が返ります。</li>"
+    },
+    {
+      "id": "code.literal[156]",
+      "category": "code_text",
+      "text": "生年は1900〜2100の西暦で入れてください。"
+    },
+    {
+      "id": "code.literal[157]",
+      "category": "code_text",
+      "text": "月と日を選択してください。"
+    },
+    {
+      "id": "code.literal[158]",
+      "category": "code_text",
+      "text": "年は閏年ではないため、2月29日は存在しません。"
+    },
+    {
+      "id": "code.literal[159]",
+      "category": "code_text",
+      "text": "生年月日が未来になっています。今日以前の日付を入れてください。"
+    },
+    {
+      "id": "ui.line[1]",
+      "category": "ui_text",
+      "text": "年月日紋譜 ― 生年月日から読む鑑定書"
+    },
+    {
+      "id": "ui.line[2]",
+      "category": "ui_text",
+      "text": "紋"
+    },
+    {
+      "id": "ui.line[3]",
+      "category": "ui_text",
+      "text": "年月日"
+    },
+    {
+      "id": "ui.line[4]",
+      "category": "ui_text",
+      "text": "紋譜"
+    },
+    {
+      "id": "ui.line[5]",
+      "category": "ui_text",
+      "text": "生年月日は、一つの紋を描きます。数秘術のライフパス、西洋占星術の太陽サイン、四柱推命の十二運――三つの計算結果を、意味の属性を通じて"
+    },
+    {
+      "id": "ui.line[6]",
+      "category": "ui_text",
+      "text": "一人の人物として統合"
+    },
+    {
+      "id": "ui.line[7]",
+      "category": "ui_text",
+      "text": "し、鑑定書の形で読み解きます。要素を並べるのではなく、矛盾する力は決められた規則で一つの意味へ畳む。同じ生年月日でも、年齢が変われば立っている場面が変わり、過去・現在・未来と悩みの章は年齢に合わせて組み替わります。"
+    },
+    {
+      "id": "ui.line[8]",
+      "category": "ui_text",
+      "text": "主軸"
+    },
+    {
+      "id": "ui.line[9]",
+      "category": "ui_text",
+      "text": "（ライフパス／太陽サイン／十二運）"
+    },
+    {
+      "id": "ui.line[10]",
+      "category": "ui_text",
+      "text": "意味属性"
+    },
+    {
+      "id": "ui.line[11]",
+      "category": "ui_text",
+      "text": "（8つの対立軸）"
+    },
+    {
+      "id": "ui.line[12]",
+      "category": "ui_text",
+      "text": "鑑定書"
+    },
+    {
+      "id": "ui.line[13]",
+      "category": "ui_text",
+      "text": "導入＋6章＋結び"
+    },
+    {
+      "id": "ui.line[14]",
+      "category": "ui_text",
+      "text": "年齢区分"
+    },
+    {
+      "id": "ui.line[15]",
+      "category": "ui_text",
+      "text": "（年齢で場面が変わる）"
+    },
+    {
+      "id": "ui.line[16]",
+      "category": "ui_text",
+      "text": "鑑定書を作成する"
+    },
+    {
+      "id": "ui.line[17]",
+      "category": "ui_text",
+      "text": "生年月日を入れる"
+    },
+    {
+      "id": "ui.line[18]",
+      "category": "ui_text",
+      "text": "生年月日を入れると、その場で計算し、鑑定書を作成します。計算はこのページの中で完結し、入力がどこかへ送られることはありません。"
+    },
+    {
+      "id": "ui.line[19]",
+      "category": "ui_text",
+      "text": "生年（西暦）"
+    },
+    {
+      "id": "ui.line[20]",
+      "category": "ui_text",
+      "text": "選択してください"
+    },
+    {
+      "id": "ui.line[21]",
+      "category": "ui_text",
+      "text": "太陽サインは出生日正午の太陽黄経で判定します。節入りの判定も同じく正午時点の黄経によるため、境界の前後では出生時刻により結果が変わり得ます。"
+    },
+    {
+      "id": "ui.line[22]",
+      "category": "ui_text",
+      "text": "例で試す："
+    },
+    {
+      "id": "ui.line[23]",
+      "category": "ui_text",
+      "text": "1990年3月24日"
+    },
+    {
+      "id": "ui.line[24]",
+      "category": "ui_text",
+      "text": "1975年6月15日"
+    },
+    {
+      "id": "ui.line[25]",
+      "category": "ui_text",
+      "text": "2000年2月29日（閏日）"
+    },
+    {
+      "id": "ui.line[26]",
+      "category": "ui_text",
+      "text": "まだ鑑定書は作成されていません。"
+    },
+    {
+      "id": "ui.line[27]",
+      "category": "ui_text",
+      "text": "上の欄に生年月日を入れてください。"
+    },
+    {
+      "id": "ui.line[28]",
+      "category": "ui_text",
+      "text": "紋譜の仕組み"
+    },
+    {
+      "id": "ui.line[29]",
+      "category": "ui_text",
+      "text": "年月日紋譜は、既存の占術の解釈文を寄せ集めたものではありません。複数の命術の「計算結果」だけを材料に、意味の組み立て方そのものを設計した読みです。"
+    },
+    {
+      "id": "ui.line[30]",
+      "category": "ui_text",
+      "text": "三つの主軸"
+    },
+    {
+      "id": "ui.line[31]",
+      "category": "ui_text",
+      "text": "（数秘術）は「何を求めるか」――目的と動機。"
+    },
+    {
+      "id": "ui.line[32]",
+      "category": "ui_text",
+      "text": "（西洋占星術）は「どう働きかけるか」――外界への接し方。"
+    },
+    {
+      "id": "ui.line[33]",
+      "category": "ui_text",
+      "text": "（四柱推命）は「どう進めるか」――行動の進め方。この三軸だけを主軸とし、それぞれ独立に意味属性を出します。"
+    },
+    {
+      "id": "ui.line[34]",
+      "category": "ui_text",
+      "text": "意味属性と統合"
+    },
+    {
+      "id": "ui.line[35]",
+      "category": "ui_text",
+      "text": "各要素は、8つの対立軸に属する16の属性（主導／協調、慎重／大胆、持続／瞬発など）のいずれかを持ちます。属性は優劣ではありません。集計では出現元と件数を保持し、"
+    },
+    {
+      "id": "ui.line[36]",
+      "category": "ui_text",
+      "text": "2件以上重なった属性を「強化」"
+    },
+    {
+      "id": "ui.line[37]",
+      "category": "ui_text",
+      "text": "として人物像の核に置きます。対立軸の両極が現れた場合は、段階分離（判断と実行で分ける）→ 条件転換（場面で切り替える）→ 優先順位（ライフパス＞太陽サイン＞十二運）→ 補償 の順で解決し、解けない部分は生成しません。両論併記で逃げることはしません。"
+    },
+    {
+      "id": "ui.line[38]",
+      "category": "ui_text",
+      "text": "時間と悩みの扱い"
+    },
+    {
+      "id": "ui.line[39]",
+      "category": "ui_text",
+      "text": "三軸は生来の固定情報です。年齢は特性そのものを変えません。年齢が決めるのは"
+    },
+    {
+      "id": "ui.line[40]",
+      "category": "ui_text",
+      "text": "「いま立っている人生の場面」"
+    },
+    {
+      "id": "ui.line[41]",
+      "category": "ui_text",
+      "text": "（10区分：基礎形成期〜長期継続期）であり、同じ特性でも年代によって現れる場面が変わります。過去は完了した区分、現在は現在の区分、未来は次の区分の場面に特性を重ねて描きます（区分が多い場合は圧縮規則で要約します）。運勢周期の計算は含みません。悩みの章は、現在の区分のテーマと属性の強さを照合して"
+    },
+    {
+      "id": "ui.line[42]",
+      "category": "ui_text",
+      "text": "テーマを一つだけ"
+    },
+    {
+      "id": "ui.line[43]",
+      "category": "ui_text",
+      "text": "提示し、次の章で同じ属性の対処を示します。未成年の場合は「悩み」と呼ばず「今の時期に大切なこと」として提示します。"
+    },
+    {
+      "id": "ui.line[44]",
+      "category": "ui_text",
+      "text": "計算について"
+    },
+    {
+      "id": "ui.line[45]",
+      "category": "ui_text",
+      "text": "ライフパス：月・日・年を個別に還元してから合わせる方式。11と22はマスター数として還元しません（33は対象外）。"
+    },
+    {
+      "id": "ui.line[46]",
+      "category": "ui_text",
+      "text": "太陽サイン：出生日正午（日本時間）の太陽黄経を近似式で求め、30°区画で判定します。"
+    },
+    {
+      "id": "ui.line[47]",
+      "category": "ui_text",
+      "text": "十二運：日柱はユリウス通日から一意に算出。月支は節（太陽黄経315°から30°ごとの節）で判定し、日干×月支の対応表で十二運を決めます。"
+    },
+    {
+      "id": "ui.line[48]",
+      "category": "ui_text",
+      "text": "計算規則は計算エンジン meijutsu-engine の実装に沿い、文章の材料は属性と要素テキストだけに限定しています。"
+    },
+    {
+      "id": "ui.line[49]",
+      "category": "ui_text",
+      "text": "年月日紋譜"
+    },
+    {
+      "id": "ui.line[50]",
+      "category": "ui_text",
+      "text": "この鑑定書は、紋譜の計算結果に基づく自己理解のための読み物です。医療・法律・投資などの専門的な判断の代わりにはなりません。"
+    },
+    {
+      "id": "ui.line[51]",
+      "category": "ui_text",
+      "text": "計算エンジン："
+    }
+  ]
+}

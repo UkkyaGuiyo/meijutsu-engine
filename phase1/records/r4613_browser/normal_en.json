@@ -1,0 +1,177 @@
+{
+  "scenario": "normal",
+  "lang": "en",
+  "pageUrl": "http://127.0.0.1:4173/en/",
+  "requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/en/",
+      "type": "Document",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/app.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "type": "Image",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/monpu/basic.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/narrative/index.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/report/ja.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/report/en.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/data.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/index.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/data_sources.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/monpu/age_context.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/permission/index.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/calc/index.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/report/plan_references.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/calculation_result.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/interpretation_evidence.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/integration_result.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/narrative_plan.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/localized_report.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/common.mjs",
+      "type": "Script",
+      "status": 200
+    }
+  ],
+  "failedRequests": [],
+  "exceptions": [],
+  "console": [],
+  "logEntries": [],
+  "checks": {
+    "typedOrder": "03241990",
+    "enabledAfterInit": true,
+    "inputHasNameAttr": false,
+    "inputValue": "1990-03-24",
+    "layerCount": 5,
+    "basisDetailsFound": true,
+    "layer5Text": "Layer 5 — EvidenceRule setmonpu.basic.v1 (version 1)Completion statusEstablishedBasis certaintyBasis certainty: conditionalAge stageS4Selected concern attributeBoldnessBasis of calculation (sources)Life Path (individual reduction method): Month 3: 3 / Day 24: 24 → 6 / Year 1990: 1990 → 19 → 10 → 1 → Total 3 + 6 + 1 = 10 → 1. 11 and 22 are kept as master numbers; 33 is out of scope.Sun Sign: The solar longitude at noon on the birth date (Japan time), 3.22°, was obtained with an approximation formula (Meeus's abbreviated formula) and judged in 30° sections. Because the judgment uses longitude, boundary dates do not produce dual candidates; however, around sign or term boundaries the result may differ depending on the birth time.Day Pillar: 戊子, from I_day = (Julian Day Number JDN + 49) mod 60. The Month Branch is 卯, judged by the solar terms (every 30° of solar longitude from 315°). The Twelve Stage was judged as “Mokuyoku” from the correspondence table of Day Stem 戊 × Month Branch 卯.Assembly of the text: by deterministic rules — aggregation of semantic attributes (keeping sources and counts) → extraction of reinforced attributes → resolution of conflicts in the order of stage separation, condition switching, and priority. The same pattern always returns the same text.Adopted evidence (10)numerology:life_path:attribute_map.life_path.1.LEAD:LEAD — Leadership — attribute_map.life_path.1.LEAD — Dependencies: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.BOLD:BOLD — Boldness — attribute_map.life_path.1.BOLD — Dependencies: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.BURST:BURST — Surge — attribute_map.life_path.1.BURST — Dependencies: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.CHANGE:CHANGE — Change — attribute_map.life_path.1.CHANGE — Dependencies: numerology:life_pathwestern:sun_sign:attribute_map.sun_sign.aries.LEAD:LEAD — Leadership — attribute_map.sun_sign.aries.LEAD — Dependencies: western:sun_signwestern:sun_sign:attribute_map.sun_sign.aries.BOLD:BOLD — Boldness — attribute_map.sun_sign.aries.BOLD — Dependencies: western:sun_signwestern:sun_sign:attribute_map.sun_sign.aries.BURST:BURST — Surge — attribute_map.sun_sign.aries.BURST — Dependencies: western:sun_signfour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.RESPOND:RESPOND — Adaptability — attribute_map.twelve_stage.mokuyoku.RESPOND — Dependencies: four_pillars:twelve_stagefour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.CHANGE:CHANGE — Change — attribute_map.twelve_stage.mokuyoku.CHANGE — Dependencies: four_p",
+    "basis": {
+      "heading": true,
+      "visibleAfterExpand": true,
+      "lifePathSteps": true,
+      "sunLongitude": true,
+      "dayPillar": true,
+      "stemBranch": true,
+      "methodNote": true
+    },
+    "crest": {
+      "viewBox": "0 0 200 200",
+      "text": "紋"
+    },
+    "urlAfterSubmit": "http://127.0.0.1:4173/en/",
+    "historyLength": 2
+  },
+  "notes": [],
+  "summary": {
+    "totalRequests": 21,
+    "nonGetRequests": [],
+    "externalRequests": [],
+    "urlsContainingBirthDate": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+        "type": "Script",
+        "status": 200
+      }
+    ],
+    "exceptionCount": 0,
+    "consoleCount": 0
+  }
+}

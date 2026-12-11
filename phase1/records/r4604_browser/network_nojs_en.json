@@ -1,0 +1,71 @@
+{
+  "scenario": "nojs_en",
+  "console": [],
+  "exceptions": [],
+  "logEntries": [],
+  "network": [
+    {
+      "requestId": "DAF87B41B946E8A75D2CFFB44CA783BA",
+      "url": "http://127.0.0.1:4173/en/",
+      "method": "GET",
+      "type": "Document",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "other"
+    },
+    {
+      "requestId": "12500.3",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "method": "GET",
+      "type": "Image",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "parser"
+    },
+    {
+      "requestId": "6A6C833D8A7DB9FB028DDDAE84514F4E",
+      "url": "http://127.0.0.1:4173/en/",
+      "method": "POST",
+      "type": "Document",
+      "hasPostData": true,
+      "postData": "birth-date=1990-03-24",
+      "initiator": "other"
+    },
+    {
+      "requestId": "12500.6",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "method": "GET",
+      "type": "Image",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "parser"
+    }
+  ],
+  "responses": [
+    {
+      "requestId": "DAF87B41B946E8A75D2CFFB44CA783BA",
+      "url": "http://127.0.0.1:4173/en/",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "requestId": "12500.3",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "status": 200,
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "requestId": "6A6C833D8A7DB9FB028DDDAE84514F4E",
+      "url": "http://127.0.0.1:4173/en/",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "requestId": "12500.6",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "status": 200,
+      "mimeType": "image/svg+xml"
+    }
+  ],
+  "failed": []
+}

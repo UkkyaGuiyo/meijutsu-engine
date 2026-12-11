@@ -1,0 +1,55 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nenmon — A Reading from Your Date of Birth</title>
+<meta name="description" content="Create a reading by the basic form of Monpu (provisional name) from your date of birth. Calculation is completed in the browser, and the date of birth is not included in the URL.">
+<link rel="alternate" hreflang="ja" href="/">
+<link rel="alternate" hreflang="en" href="/en/">
+<link rel="alternate" hreflang="x-default" href="/">
+<style>
+  :root { color-scheme: light; }
+  body { font-family: system-ui, sans-serif; margin: 0; color: #222; background: #faf8f4; }
+  header, main, footer { max-width: 880px; margin: 0 auto; padding: 1rem 1.25rem; }
+  header { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 1px solid #ddd; }
+  .brand { font-size: 1.4rem; font-weight: 700; letter-spacing: .08em; }
+  .brand-note { color: #666; font-size: .85rem; margin-left: .5rem; }
+  h1 { font-size: 1.6rem; }
+  form { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; }
+  .notice { color: #555; font-size: .85rem; }
+  section.layer { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 1rem; margin: 1rem 0; }
+  table { border-collapse: collapse; width: 100%; }
+  th, td { border-bottom: 1px solid #eee; text-align: left; padding: .35rem .5rem; vertical-align: top; }
+  .chips span { display: inline-block; border: 1px solid #bbb; border-radius: 999px; padding: .1rem .6rem; margin: .15rem; font-size: .85rem; }
+  details { margin: .5rem 0; }
+  footer { color: #666; font-size: .8rem; }
+  button { font-size: 1rem; padding: .5rem 1.2rem; }
+  input[type="date"] { font-size: 1rem; padding: .4rem; }
+  .crest { text-align: center; }
+</style>
+</head>
+<body>
+<header>
+  <div><span class="brand">Nenmon</span><span class="brand-note">Monpu (provisional name) — Basic Form</span></div>
+  <nav><a href="../">日本語</a></nav>
+</header>
+<main>
+  <h1>Your date of birth draws a single pattern.</h1>
+  <p>The Life Path of Numerology, the Sun Sign of Western Astrology, and the Twelve Stage of BaZi / Four Pillars of Destiny — three calculation results are integrated through semantic attributes into a single person and read in the form of a report.</p>
+  <form id="birth-form" method="post" action="#">
+    <h2>Create your reading</h2>
+    <p>Enter your date of birth, and the reading is calculated and created on the spot. Calculation is completed within this page, and the input is not sent anywhere.</p>
+    <label for="birth-date">Date of birth</label>
+    <input id="birth-date" name="birth-date" type="date" required="">
+    <button type="submit">Create the reading</button>
+    <p class="notice">Strict mode is not implemented. In Phase 1, only compatibility mode (the same calculation as the current site) is provided.</p>
+    <p class="notice">The date of birth you enter is used for calculation only within this browser. It is not sent to the URL, analytics, advertising parameters, or external logs.</p>
+  </form>
+  <div id="result" aria-live="polite">
+    <p>No reading has been created yet. Enter your date of birth above.</p>
+  </div>
+</main>
+<footer><p>This reading is a text for self-understanding based on the calculation results of the pattern. It is not a substitute for professional judgment in medicine, law, investment, or similar fields.</p></footer>
+<script type="module" src="../assets/app.mjs"></script>
+
+
+</body></html>

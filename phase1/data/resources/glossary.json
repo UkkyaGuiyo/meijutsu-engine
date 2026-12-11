@@ -1,0 +1,1111 @@
+{
+  "meta": {
+    "version": "1.0.0",
+    "status": "Phase 1 working glossary. Entries marked provisional are not confirmed names. The names of Monpu (Japanese and English) were confirmed by the owner on 2026-12-11 (U2-01 and U2-03 decided). U-06 (English terminology) remains tracked in the Phase 1 records.",
+    "source": "Registry (phase1/data/registry.json), canonical content (phase1/data/content/content_data.json), Japanese resources (ja.json), and English resources (en.json)."
+  },
+  "systems": [
+    {
+      "system_id": "numerology",
+      "registration_no": 1,
+      "ja": "数秘術",
+      "en": "Numerology",
+      "en_status": "working",
+      "basis": "standard English term",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "western",
+      "registration_no": 2,
+      "ja": "西洋占星術",
+      "en": "Western Astrology",
+      "en_status": "working",
+      "basis": "standard English term",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "four_pillars",
+      "registration_no": 3,
+      "ja": "四柱推命",
+      "en": "BaZi / Four Pillars of Destiny",
+      "en_status": "provisional",
+      "basis": "provisional candidate in design v2 §10.2",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "sanmei",
+      "registration_no": 4,
+      "ja": "算命学",
+      "en": "Sanmei-gaku",
+      "en_status": "provisional",
+      "basis": "provisional transliteration",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "ziwei",
+      "registration_no": 5,
+      "ja": "紫微斗数",
+      "en": "Zi Wei Dou Shu",
+      "en_status": "provisional",
+      "basis": "provisional candidate in design v2 §10.2",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "vedic",
+      "registration_no": 6,
+      "ja": "インド占星術",
+      "en": "Vedic Astrology",
+      "en_status": "working",
+      "basis": "standard English term",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "sukuyo",
+      "registration_no": 7,
+      "ja": "宿曜占星術",
+      "en": "Sukuyo Astrology",
+      "en_status": "provisional",
+      "basis": "provisional descriptive translation",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "kyusei",
+      "registration_no": 8,
+      "ja": "九星気学",
+      "en": "Nine Star Ki",
+      "en_status": "provisional",
+      "basis": "provisional candidate in design v2 §10.2",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "shichisei",
+      "registration_no": 9,
+      "ja": "七政四余",
+      "en": "Shichisei Shiyo",
+      "en_status": "provisional",
+      "basis": "provisional transliteration",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "seihei",
+      "registration_no": 10,
+      "ja": "星平会海",
+      "en": "Seihei Kaikai",
+      "en_status": "provisional",
+      "basis": "provisional transliteration",
+      "calculation_type": "COMPOSITE",
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "karaku",
+      "registration_no": 11,
+      "ja": "河洛命理",
+      "en": "Karaku Meiri",
+      "en_status": "provisional",
+      "basis": "provisional transliteration",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "enkin",
+      "registration_no": 12,
+      "ja": "演禽命理",
+      "en": "Enkin Meiri",
+      "en_status": "provisional",
+      "basis": "provisional transliteration",
+      "calculation_type": null,
+      "publication_cap": "INTEGRATION_ALLOWED"
+    },
+    {
+      "system_id": "qimen",
+      "registration_no": 13,
+      "ja": "奇門遁甲",
+      "en": "Qimen Dunjia",
+      "en_status": "provisional",
+      "basis": "provisional romanization",
+      "calculation_type": null,
+      "publication_cap": "INTERPRETATION_ALLOWED"
+    },
+    {
+      "system_id": "liuren",
+      "registration_no": 14,
+      "ja": "六壬",
+      "en": "Liuren",
+      "en_status": "provisional",
+      "basis": "provisional romanization",
+      "calculation_type": null,
+      "publication_cap": "INTERPRETATION_ALLOWED"
+    },
+    {
+      "system_id": "taiyi",
+      "registration_no": 15,
+      "ja": "太乙神数",
+      "en": "Taiyi Shenshu",
+      "en_status": "provisional",
+      "basis": "provisional romanization",
+      "calculation_type": null,
+      "publication_cap": "PRIVATE_ONLY"
+    },
+    {
+      "system_id": "rokusei",
+      "registration_no": 16,
+      "ja": "六星占術",
+      "en": "Rokusei Senjutsu",
+      "en_status": "provisional",
+      "basis": "provisional transliteration; modern classification system",
+      "calculation_type": null,
+      "publication_cap": "CALCULATION_ONLY"
+    },
+    {
+      "system_id": "doubutsu",
+      "registration_no": 17,
+      "ja": "動物占い",
+      "en": "Doubutsu Uranai",
+      "en_status": "provisional",
+      "basis": "provisional transliteration; modern classification system",
+      "calculation_type": null,
+      "publication_cap": "CALCULATION_ONLY"
+    },
+    {
+      "system_id": "zerogaku",
+      "registration_no": 18,
+      "ja": "0学占い",
+      "en": "Zerogaku",
+      "en_status": "provisional",
+      "basis": "provisional transliteration; modern classification system",
+      "calculation_type": null,
+      "publication_cap": "CALCULATION_ONLY"
+    },
+    {
+      "system_id": "tensei",
+      "registration_no": 19,
+      "ja": "天星術",
+      "en": "Tenseijutsu",
+      "en_status": "provisional",
+      "basis": "provisional transliteration; modern classification system",
+      "calculation_type": null,
+      "publication_cap": "CALCULATION_ONLY"
+    },
+    {
+      "system_id": "monpu",
+      "registration_no": 20,
+      "ja": "紋譜命術",
+      "en": "Monpu",
+      "en_status": "confirmed",
+      "basis": "Confirmed by the owner on 2026-12-11 as the official English name (U2-03 decided; see notes/nenmon_name_decision_2026-12-11.md)",
+      "calculation_type": "SYNTHESIS",
+      "publication_cap": "INTEGRATION_ALLOWED"
+    }
+  ],
+  "features": [
+    {
+      "feature_id": "life_path",
+      "system_id": "numerology",
+      "ja": "ライフパス",
+      "en": "Life Path",
+      "role": "axis"
+    },
+    {
+      "feature_id": "sun_sign",
+      "system_id": "western",
+      "ja": "太陽サイン",
+      "en": "Sun Sign",
+      "role": "axis"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "system_id": "four_pillars",
+      "ja": "十二運",
+      "en": "Twelve Stage",
+      "role": "axis"
+    },
+    {
+      "feature_id": "day_pillar",
+      "system_id": "four_pillars",
+      "ja": "日柱",
+      "en": "Day Pillar",
+      "role": "internal_dependency"
+    },
+    {
+      "feature_id": "day_stem",
+      "system_id": "four_pillars",
+      "ja": "日干",
+      "en": "Day Stem",
+      "role": "internal_dependency"
+    },
+    {
+      "feature_id": "month_branch",
+      "system_id": "four_pillars",
+      "ja": "月支",
+      "en": "Month Branch",
+      "role": "internal_dependency"
+    },
+    {
+      "feature_id": "sun_longitude",
+      "system_id": "western",
+      "ja": "太陽黄経",
+      "en": "Solar Longitude",
+      "role": "internal_dependency"
+    }
+  ],
+  "elements": [
+    {
+      "feature_id": "life_path",
+      "element_key": "1",
+      "ja": "自分の手で道を切り開くことを求める人",
+      "en": "Life Path 1",
+      "headline_ja": "自分の手で道を切り開くことを求める人",
+      "headline_en": "A person who seeks to carve out a path with their own hands",
+      "attributes": [
+        "LEAD",
+        "BOLD",
+        "BURST",
+        "CHANGE"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "2",
+      "ja": "人との調和の中で、安心できる関係を築く人",
+      "en": "Life Path 2",
+      "headline_ja": "人との調和の中で、安心できる関係を築く人",
+      "headline_en": "A person who builds reassuring relationships in harmony with others",
+      "attributes": [
+        "COOP",
+        "OBSERVE",
+        "REFLECT",
+        "SOCIAL"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "3",
+      "ja": "感じたことを言葉にして、周囲と分かち合う人",
+      "en": "Life Path 3",
+      "headline_ja": "感じたことを言葉にして、周囲と分かち合う人",
+      "headline_en": "A person who puts feelings into words and shares them with others",
+      "attributes": [
+        "EXPRESS",
+        "SOCIAL",
+        "BURST",
+        "CHANGE"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "4",
+      "ja": "確かな順序で積み上げ、続けられる基盤を作る人",
+      "en": "Life Path 4",
+      "headline_ja": "確かな順序で積み上げ、続けられる基盤を作る人",
+      "headline_en": "A person who builds steadily in a reliable order and creates a foundation that lasts",
+      "attributes": [
+        "PLAN",
+        "CAUTIOUS",
+        "SUSTAIN",
+        "STABLE"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "5",
+      "ja": "未知の経験を求めて、自分の世界を広げる人",
+      "en": "Life Path 5",
+      "headline_ja": "未知の経験を求めて、自分の世界を広げる人",
+      "headline_en": "A person who seeks unfamiliar experiences and broadens their world",
+      "attributes": [
+        "CHANGE",
+        "BOLD",
+        "RESPOND",
+        "EXPLORE"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "6",
+      "ja": "身近な人の安心を、実務的な支えで守る人",
+      "en": "Life Path 6",
+      "headline_ja": "身近な人の安心を、実務的な支えで守る人",
+      "headline_en": "A person who protects the peace of mind of those close to them through practical support",
+      "attributes": [
+        "COOP",
+        "PRACTICAL",
+        "SUSTAIN",
+        "STABLE"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "7",
+      "ja": "物事の奥にある答えを求める人",
+      "en": "Life Path 7",
+      "headline_ja": "物事の奥にある答えを求める人",
+      "headline_en": "A person who seeks the answer beneath the surface of things",
+      "attributes": [
+        "EXPLORE",
+        "REFLECT",
+        "OBSERVE",
+        "CAUTIOUS"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "8",
+      "ja": "自分の判断で動かし、目に見える成果を生む人",
+      "en": "Life Path 8",
+      "headline_ja": "自分の判断で動かし、目に見える成果を生む人",
+      "headline_en": "A person who acts on their own judgment and produces visible results",
+      "attributes": [
+        "LEAD",
+        "PRACTICAL",
+        "PLAN",
+        "BOLD"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "9",
+      "ja": "得た理解を広く役立てたいと願う人",
+      "en": "Life Path 9",
+      "headline_ja": "得た理解を広く役立てたいと願う人",
+      "headline_en": "A person who hopes to put what they have understood to use for a wider circle",
+      "attributes": [
+        "COOP",
+        "EXPLORE",
+        "REFLECT",
+        "CHANGE"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "11",
+      "ja": "言葉になる前の気づきを捉え、形にして届ける人",
+      "en": "Life Path 11",
+      "headline_ja": "言葉になる前の気づきを捉え、形にして届ける人",
+      "headline_en": "A person who notices insights before they become words and gives them form for others",
+      "attributes": [
+        "EXPLORE",
+        "EXPRESS",
+        "REFLECT",
+        "SOCIAL"
+      ]
+    },
+    {
+      "feature_id": "life_path",
+      "element_key": "22",
+      "ja": "大きな構想を、現実の仕組みとして築き上げる人",
+      "en": "Life Path 22",
+      "headline_ja": "大きな構想を、現実の仕組みとして築き上げる人",
+      "headline_en": "A person who builds a large vision as a working structure in reality",
+      "attributes": [
+        "PLAN",
+        "PRACTICAL",
+        "SUSTAIN",
+        "LEAD"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "aries",
+      "ja": "機会を見つけたら、自分から動く人",
+      "en": "Taurus",
+      "headline_ja": "機会を見つけたら、自分から動く人",
+      "headline_en": "A person who moves first when they spot an opportunity",
+      "attributes": [
+        "LEAD",
+        "BOLD",
+        "BURST"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "taurus",
+      "ja": "自分の感覚で確かめたものを土台に、着実に関わる人",
+      "en": "Aquarius",
+      "headline_ja": "自分の感覚で確かめたものを土台に、着実に関わる人",
+      "headline_en": "A person who engages steadily, building on what their own senses have confirmed",
+      "attributes": [
+        "STABLE",
+        "SUSTAIN",
+        "CAUTIOUS"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "gemini",
+      "ja": "新しい情報に触れて、世界との関わりを広げる人",
+      "en": "Leo",
+      "headline_ja": "新しい情報に触れて、世界との関わりを広げる人",
+      "headline_en": "A person who encounters new information and broadens their connection with the world",
+      "attributes": [
+        "EXPLORE",
+        "RESPOND",
+        "EXPRESS"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "cancer",
+      "ja": "身近な人と安心できる関係を守る人",
+      "en": "Gemini",
+      "headline_ja": "身近な人と安心できる関係を守る人",
+      "headline_en": "A person who protects reassuring relationships with those close to them",
+      "attributes": [
+        "COOP",
+        "REFLECT",
+        "STABLE"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "leo",
+      "ja": "自分を表に出し、場を引っ張る人",
+      "en": "Virgo",
+      "headline_ja": "自分を表に出し、場を引っ張る人",
+      "headline_en": "A person who expresses themselves openly and leads the room",
+      "attributes": [
+        "LEAD",
+        "EXPRESS",
+        "BOLD"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "virgo",
+      "ja": "細部を確かめてから、確かな形にする人",
+      "en": "Pisces",
+      "headline_ja": "細部を確かめてから、確かな形にする人",
+      "headline_en": "A person who checks the details before giving something a reliable form",
+      "attributes": [
+        "OBSERVE",
+        "PLAN",
+        "CAUTIOUS"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "libra",
+      "ja": "周囲のバランスを取り、納得できる形を探す人",
+      "en": "Libra",
+      "headline_ja": "周囲のバランスを取り、納得できる形を探す人",
+      "headline_en": "A person who balances the people around them and looks for a form everyone can accept",
+      "attributes": [
+        "COOP",
+        "SOCIAL",
+        "PLAN"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "scorpio",
+      "ja": "物事の本質に深く関わろうとする人",
+      "en": "Capricorn",
+      "headline_ja": "物事の本質に深く関わろうとする人",
+      "headline_en": "A person who seeks to engage deeply with the essence of things",
+      "attributes": [
+        "REFLECT",
+        "EXPLORE",
+        "SUSTAIN"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "sagittarius",
+      "ja": "未知の世界へ視野を広げていく人",
+      "en": "Sagittarius",
+      "headline_ja": "未知の世界へ視野を広げていく人",
+      "headline_en": "A person who widens their view toward unfamiliar worlds",
+      "attributes": [
+        "EXPLORE",
+        "CHANGE",
+        "BOLD"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "capricorn",
+      "ja": "目標へ向けて着実に積み上げる人",
+      "en": "Cancer",
+      "headline_ja": "目標へ向けて着実に積み上げる人",
+      "headline_en": "A person who builds steadily toward a goal",
+      "attributes": [
+        "PLAN",
+        "PRACTICAL",
+        "SUSTAIN"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "aquarius",
+      "ja": "既存のやり方にとらわれず、新しい形を持ち込む人",
+      "en": "Aries",
+      "headline_ja": "既存のやり方にとらわれず、新しい形を持ち込む人",
+      "headline_en": "A person who is not bound by existing ways and brings in new forms",
+      "attributes": [
+        "CHANGE",
+        "EXPLORE",
+        "LEAD"
+      ]
+    },
+    {
+      "feature_id": "sun_sign",
+      "element_key": "pisces",
+      "ja": "相手の気持ちを感じ取り、柔らかく寄り添う人",
+      "en": "Scorpio",
+      "headline_ja": "相手の気持ちを感じ取り、柔らかく寄り添う人",
+      "headline_en": "A person who senses other people's feelings and stays gently close",
+      "attributes": [
+        "OBSERVE",
+        "COOP",
+        "REFLECT"
+      ]
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "chosei",
+      "ja": "長生",
+      "en": "Chosei",
+      "headline_ja": "学ぶことを力に変えながら、育っていく人",
+      "headline_en": "A person who grows by turning learning into strength",
+      "attributes": [
+        "EXPLORE",
+        "SUSTAIN",
+        "CHANGE"
+      ],
+      "gloss_en": "growth"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "mokuyoku",
+      "ja": "沐浴",
+      "en": "Mokuyoku",
+      "headline_ja": "環境に応じて表し方を変え、試しながら進む人",
+      "headline_en": "A person who changes how they present themselves with the environment and advances by trying",
+      "attributes": [
+        "RESPOND",
+        "CHANGE",
+        "EXPRESS"
+      ],
+      "gloss_en": "bathing"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "kantai",
+      "ja": "冠帯",
+      "en": "Kantai",
+      "headline_ja": "自分を整えて表に出し、認められる場を目指す人",
+      "headline_en": "A person who prepares themselves, steps forward, and aims to be recognized",
+      "attributes": [
+        "EXPRESS",
+        "LEAD",
+        "SOCIAL"
+      ],
+      "gloss_en": "attainment"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "kenroku",
+      "ja": "建禄",
+      "en": "Kenroku",
+      "headline_ja": "自分の力を積み上げて、着実に前へ進む人",
+      "headline_en": "A person who builds their strength and advances steadily",
+      "attributes": [
+        "SUSTAIN",
+        "PRACTICAL",
+        "STABLE"
+      ],
+      "gloss_en": "establishing prosperity"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "teio",
+      "ja": "帝旺",
+      "en": "Teio",
+      "headline_ja": "先頭に立ち、自分の力で物事を動かす人",
+      "headline_en": "A person who stands at the front and moves things with their own power",
+      "attributes": [
+        "LEAD",
+        "BOLD",
+        "BURST"
+      ],
+      "gloss_en": "imperial flourishing"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "sui",
+      "ja": "衰",
+      "en": "Sui",
+      "headline_ja": "経験をもとに見極め、無理のない進め方を選ぶ人",
+      "headline_en": "A person who draws on experience to judge well and chooses a sustainable way forward",
+      "attributes": [
+        "CAUTIOUS",
+        "OBSERVE",
+        "PLAN"
+      ],
+      "gloss_en": "decline"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "byo",
+      "ja": "病",
+      "en": "Byo",
+      "headline_ja": "小さな違和感に気づき、立ち止まって確かめる人",
+      "headline_en": "A person who notices small signs of discord, pauses, and checks",
+      "attributes": [
+        "REFLECT",
+        "OBSERVE",
+        "CAUTIOUS"
+      ],
+      "gloss_en": "illness"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "shi",
+      "ja": "死",
+      "en": "Shi",
+      "headline_ja": "物事を最後まで締めくくり、区切りをつける人",
+      "headline_en": "A person who brings things to a proper close and marks a boundary",
+      "attributes": [
+        "PLAN",
+        "REFLECT",
+        "STABLE"
+      ],
+      "gloss_en": "closure"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "bo",
+      "ja": "墓",
+      "en": "Bo",
+      "headline_ja": "得たものを内側に蓄え、必要なときに使う人",
+      "headline_en": "A person who stores what they have gained inside and uses it when needed",
+      "attributes": [
+        "SUSTAIN",
+        "REFLECT",
+        "PRACTICAL"
+      ],
+      "gloss_en": "storage"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "zetsu",
+      "ja": "絶",
+      "en": "Zetsu",
+      "headline_ja": "古い流れを断ち切り、新しい動きへ移る人",
+      "headline_en": "A person who cuts off an old current and moves into a new motion",
+      "attributes": [
+        "CHANGE",
+        "RESPOND",
+        "BURST"
+      ],
+      "gloss_en": "severance"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "tai",
+      "ja": "胎",
+      "en": "Tai",
+      "headline_ja": "まだ形のない可能性に気づき、育てていく人",
+      "headline_en": "A person who notices possibilities not yet formed and nurtures them",
+      "attributes": [
+        "EXPLORE",
+        "OBSERVE",
+        "CHANGE"
+      ],
+      "gloss_en": "conception"
+    },
+    {
+      "feature_id": "twelve_stage",
+      "element_key": "yo",
+      "ja": "養",
+      "en": "Yo",
+      "headline_ja": "支え合いの中で力を育て、安定して進む人",
+      "headline_en": "A person who develops strength through mutual support and advances steadily",
+      "attributes": [
+        "COOP",
+        "SUSTAIN",
+        "STABLE"
+      ],
+      "gloss_en": "nurturing"
+    }
+  ],
+  "attributes": [
+    {
+      "attribute_id": "LEAD",
+      "ja": "主導",
+      "en": "Leadership",
+      "axis_code": "agency",
+      "axis_ja": "主体性",
+      "axis_en": "Agency",
+      "pole": "A",
+      "opposite_attribute_id": "COOP"
+    },
+    {
+      "attribute_id": "COOP",
+      "ja": "協調",
+      "en": "Cooperation",
+      "axis_code": "agency",
+      "axis_ja": "主体性",
+      "axis_en": "Agency",
+      "pole": "B",
+      "opposite_attribute_id": "LEAD"
+    },
+    {
+      "attribute_id": "EXPLORE",
+      "ja": "探究",
+      "en": "Inquiry",
+      "axis_code": "thinking",
+      "axis_ja": "思考方向",
+      "axis_en": "Thinking Orientation",
+      "pole": "A",
+      "opposite_attribute_id": "PRACTICAL"
+    },
+    {
+      "attribute_id": "PRACTICAL",
+      "ja": "実務",
+      "en": "Practicality",
+      "axis_code": "thinking",
+      "axis_ja": "思考方向",
+      "axis_en": "Thinking Orientation",
+      "pole": "B",
+      "opposite_attribute_id": "EXPLORE"
+    },
+    {
+      "attribute_id": "EXPRESS",
+      "ja": "表現",
+      "en": "Expression",
+      "axis_code": "expression",
+      "axis_ja": "情報表現",
+      "axis_en": "Information and Expression",
+      "pole": "A",
+      "opposite_attribute_id": "OBSERVE"
+    },
+    {
+      "attribute_id": "OBSERVE",
+      "ja": "観察",
+      "en": "Observation",
+      "axis_code": "expression",
+      "axis_ja": "情報表現",
+      "axis_en": "Information and Expression",
+      "pole": "B",
+      "opposite_attribute_id": "EXPRESS"
+    },
+    {
+      "attribute_id": "CAUTIOUS",
+      "ja": "慎重",
+      "en": "Caution",
+      "axis_code": "risk",
+      "axis_ja": "リスク姿勢",
+      "axis_en": "Risk Attitude",
+      "pole": "A",
+      "opposite_attribute_id": "BOLD"
+    },
+    {
+      "attribute_id": "BOLD",
+      "ja": "大胆",
+      "en": "Boldness",
+      "axis_code": "risk",
+      "axis_ja": "リスク姿勢",
+      "axis_en": "Risk Attitude",
+      "pole": "B",
+      "opposite_attribute_id": "CAUTIOUS"
+    },
+    {
+      "attribute_id": "SUSTAIN",
+      "ja": "持続",
+      "en": "Persistence",
+      "axis_code": "tempo",
+      "axis_ja": "行動速度",
+      "axis_en": "Pace of Action",
+      "pole": "A",
+      "opposite_attribute_id": "BURST"
+    },
+    {
+      "attribute_id": "BURST",
+      "ja": "瞬発",
+      "en": "Surge",
+      "axis_code": "tempo",
+      "axis_ja": "行動速度",
+      "axis_en": "Pace of Action",
+      "pole": "B",
+      "opposite_attribute_id": "SUSTAIN"
+    },
+    {
+      "attribute_id": "PLAN",
+      "ja": "計画",
+      "en": "Planning",
+      "axis_code": "design",
+      "axis_ja": "行動設計",
+      "axis_en": "Approach to Action",
+      "pole": "A",
+      "opposite_attribute_id": "RESPOND"
+    },
+    {
+      "attribute_id": "RESPOND",
+      "ja": "即応",
+      "en": "Adaptability",
+      "axis_code": "design",
+      "axis_ja": "行動設計",
+      "axis_en": "Approach to Action",
+      "pole": "B",
+      "opposite_attribute_id": "PLAN"
+    },
+    {
+      "attribute_id": "REFLECT",
+      "ja": "内省",
+      "en": "Reflection",
+      "axis_code": "awareness",
+      "axis_ja": "意識方向",
+      "axis_en": "Direction of Awareness",
+      "pole": "A",
+      "opposite_attribute_id": "SOCIAL"
+    },
+    {
+      "attribute_id": "SOCIAL",
+      "ja": "社交",
+      "en": "Sociability",
+      "axis_code": "awareness",
+      "axis_ja": "意識方向",
+      "axis_en": "Direction of Awareness",
+      "pole": "B",
+      "opposite_attribute_id": "REFLECT"
+    },
+    {
+      "attribute_id": "STABLE",
+      "ja": "安定",
+      "en": "Stability",
+      "axis_code": "change",
+      "axis_ja": "変化姿勢",
+      "axis_en": "Attitude toward Change",
+      "pole": "A",
+      "opposite_attribute_id": "CHANGE"
+    },
+    {
+      "attribute_id": "CHANGE",
+      "ja": "変革",
+      "en": "Change",
+      "axis_code": "change",
+      "axis_ja": "変化姿勢",
+      "axis_en": "Attitude toward Change",
+      "pole": "B",
+      "opposite_attribute_id": "STABLE"
+    }
+  ],
+  "axes": [
+    {
+      "axis_code": "agency",
+      "ja": "主体性",
+      "en": "Agency",
+      "poles": {
+        "A": "LEAD",
+        "B": "COOP"
+      }
+    },
+    {
+      "axis_code": "thinking",
+      "ja": "思考方向",
+      "en": "Thinking Orientation",
+      "poles": {
+        "A": "EXPLORE",
+        "B": "PRACTICAL"
+      }
+    },
+    {
+      "axis_code": "expression",
+      "ja": "情報表現",
+      "en": "Information and Expression",
+      "poles": {
+        "A": "EXPRESS",
+        "B": "OBSERVE"
+      }
+    },
+    {
+      "axis_code": "risk",
+      "ja": "リスク姿勢",
+      "en": "Risk Attitude",
+      "poles": {
+        "A": "CAUTIOUS",
+        "B": "BOLD"
+      }
+    },
+    {
+      "axis_code": "tempo",
+      "ja": "行動速度",
+      "en": "Pace of Action",
+      "poles": {
+        "A": "SUSTAIN",
+        "B": "BURST"
+      }
+    },
+    {
+      "axis_code": "design",
+      "ja": "行動設計",
+      "en": "Approach to Action",
+      "poles": {
+        "A": "PLAN",
+        "B": "RESPOND"
+      }
+    },
+    {
+      "axis_code": "awareness",
+      "ja": "意識方向",
+      "en": "Direction of Awareness",
+      "poles": {
+        "A": "REFLECT",
+        "B": "SOCIAL"
+      }
+    },
+    {
+      "axis_code": "change",
+      "ja": "変化姿勢",
+      "en": "Attitude toward Change",
+      "poles": {
+        "A": "STABLE",
+        "B": "CHANGE"
+      }
+    }
+  ],
+  "age_stages": [
+    {
+      "age_stage_id": "S0",
+      "ja": "基礎形成期",
+      "en": "Foundation Formation",
+      "age_min": 0,
+      "age_max": 5
+    },
+    {
+      "age_stage_id": "S1",
+      "ja": "学習・仲間期",
+      "en": "Learning and Peers",
+      "age_min": 6,
+      "age_max": 11
+    },
+    {
+      "age_stage_id": "S2",
+      "ja": "自己形成期",
+      "en": "Self-Formation",
+      "age_min": 12,
+      "age_max": 17
+    },
+    {
+      "age_stage_id": "S3",
+      "ja": "自立移行期",
+      "en": "Transition to Independence",
+      "age_min": 18,
+      "age_max": 24
+    },
+    {
+      "age_stage_id": "S4",
+      "ja": "生活基盤形成期",
+      "en": "Building Life Foundations",
+      "age_min": 25,
+      "age_max": 39
+    },
+    {
+      "age_stage_id": "S5",
+      "ja": "役割拡張・再点検期",
+      "en": "Expanding Roles and Review",
+      "age_min": 40,
+      "age_max": 54
+    },
+    {
+      "age_stage_id": "S6",
+      "ja": "転換準備期",
+      "en": "Preparing for Transition",
+      "age_min": 55,
+      "age_max": 64
+    },
+    {
+      "age_stage_id": "S7",
+      "ja": "活動再編期",
+      "en": "Reorganizing Activities",
+      "age_min": 65,
+      "age_max": 74
+    },
+    {
+      "age_stage_id": "S8",
+      "ja": "生活再構成期",
+      "en": "Reorganizing Daily Life",
+      "age_min": 75,
+      "age_max": 89
+    },
+    {
+      "age_stage_id": "S9",
+      "ja": "長期継続期",
+      "en": "Long-Term Continuation",
+      "age_min": 90,
+      "age_max": null
+    }
+  ],
+  "semantic_domains": {
+    "status": "RESERVED_NOT_ACTIVE_IN_PHASE_1",
+    "ids": [],
+    "note": "The nine semantic-domain IDs are not determined in Phase 1. semantic_domain_id remains null; no IDs are invented in this glossary. ID determination is deferred to Phase 3 activation."
+  },
+  "calculation_terms": {
+    "calculation_status": {
+      "CONFIRMED": {
+        "ja": "確定",
+        "en": "Confirmed"
+      },
+      "CONDITIONAL": {
+        "ja": "条件付き",
+        "en": "Conditional"
+      },
+      "INDETERMINATE": {
+        "ja": "判定不能",
+        "en": "Indeterminate"
+      }
+    },
+    "value_kind": {
+      "EXACT": {
+        "ja": "一意",
+        "en": "Exact"
+      },
+      "REPRESENTATIVE": {
+        "ja": "代表値",
+        "en": "Representative"
+      },
+      "CANDIDATE": {
+        "ja": "候補",
+        "en": "Candidate"
+      },
+      "NONE": {
+        "ja": "値なし",
+        "en": "None"
+      }
+    },
+    "completion_status": {
+      "completed": {
+        "ja": "成立",
+        "en": "Established"
+      },
+      "not_established": {
+        "ja": "不成立",
+        "en": "Not established"
+      }
+    },
+    "basis_certainty": {
+      "exact": {
+        "ja": "確実性：一意",
+        "en": "Basis certainty: exact"
+      },
+      "conditional": {
+        "ja": "確実性：条件付き",
+        "en": "Basis certainty: conditional"
+      },
+      "null": {
+        "ja": "確実性なし（不成立）",
+        "en": "No basis certainty (not established)"
+      }
+    }
+  }
+}

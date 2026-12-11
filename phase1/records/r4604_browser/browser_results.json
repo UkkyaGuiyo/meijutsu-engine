@@ -1,0 +1,233 @@
+{
+  "browser": {
+    "product": "Chrome/156.0.8078.47",
+    "protocolVersion": "1.3",
+    "jsVersion": "15.6.75.19"
+  },
+  "scenarios": {
+    "normal_ja": {
+      "url": "http://127.0.0.1:4173/",
+      "inputMethod": "keyboard_digits",
+      "typedValue": "1990-03-24",
+      "before": {
+        "href": "http://127.0.0.1:4173/",
+        "hist": 2
+      },
+      "shown": true,
+      "dom": {
+        "href": "http://127.0.0.1:4173/",
+        "hist": 2,
+        "layerCount": 5,
+        "layerTitles": [
+          "第1層 ― 紋譜",
+          "第2層 ― 属性",
+          "第3層 ― テーマ別解釈（鑑定書）",
+          "第4層 ― 命術別詳細",
+          "第5層 ― 根拠"
+        ],
+        "chapters": 8,
+        "evidenceCards": 3,
+        "detailsCount": 3,
+        "resultTextLength": 5782
+      },
+      "expanded": {
+        "openCount": 3,
+        "texts": [
+          {
+            "headline": "自分の手で道を切り開くことを求める人",
+            "textLength": 185,
+            "textHead": "この人を動かすのは、自分の意思で何かを始め、自分の判断で結果を生み出したいという欲求だ。誰かが決めた道を歩くより、自分で"
+          },
+          {
+            "headline": "機会を見つけたら、自分から動く人",
+            "textLength": 210,
+            "textHead": "この人は、周囲の状況が完全に整うのを待たず、目の前に現れた機会へ自分から働きかける。初めての場所でも、まず何ができるかを"
+          },
+          {
+            "headline": "環境に応じて表し方を変え、試しながら進む人",
+            "textLength": 228,
+            "textHead": "この人は、環境の変化に敏感に反応し、その場に応じて自分の表し方を変えながら進んでいく。新しい人間関係や場所にも馴染みが早"
+          }
+        ]
+      }
+    },
+    "normal_en": {
+      "url": "http://127.0.0.1:4173/en/",
+      "inputMethod": "keyboard_digits",
+      "typedValue": "1990-03-24",
+      "before": {
+        "href": "http://127.0.0.1:4173/en/",
+        "hist": 2
+      },
+      "shown": true,
+      "dom": {
+        "href": "http://127.0.0.1:4173/en/",
+        "hist": 2,
+        "layerCount": 5,
+        "layerTitles": [
+          "Layer 1 — Pattern",
+          "Layer 2 — Attributes",
+          "Layer 3 — Thematic Interpretation (Reading)",
+          "Layer 4 — Details by System",
+          "Layer 5 — Evidence"
+        ],
+        "chapters": 8,
+        "evidenceCards": 3,
+        "detailsCount": 3,
+        "resultTextLength": 14408
+      },
+      "expanded": {
+        "openCount": 3,
+        "texts": [
+          {
+            "headline": "A person who seeks to carve out a path with their own hands",
+            "textLength": 623,
+            "textHead": "What moves this person is the desire to start something by t"
+          },
+          {
+            "headline": "A person who moves first when they spot an opportunity",
+            "textLength": 709,
+            "textHead": "This person does not wait until the surrounding situation is"
+          },
+          {
+            "headline": "A person who changes how they present themselves with the environment and advances by trying",
+            "textLength": 748,
+            "textHead": "This person reacts sensitively to changes in the environment"
+          }
+        ]
+      }
+    },
+    "invalid_ja": {
+      "url": "http://127.0.0.1:4173/",
+      "initialText": "まだ鑑定書は作成されていません。上の欄に生年月日を入れてください。",
+      "typedInvalid": "",
+      "validity": {
+        "value": "",
+        "valid": false,
+        "badInput": true,
+        "valueMissing": true
+      },
+      "afterNative": {
+        "resultText": "まだ鑑定書は作成されていません。上の欄に生年月日を入れてください。",
+        "layers": 0
+      },
+      "afterAppInvalid": {
+        "resultText": "生年月日を確認してください。",
+        "layers": 0
+      },
+      "sanitized": ""
+    },
+    "invalid_en": {
+      "url": "http://127.0.0.1:4173/en/",
+      "initialText": "No reading has been created yet. Enter your date of birth above.",
+      "typedInvalid": "",
+      "validity": {
+        "value": "",
+        "valid": false,
+        "badInput": true,
+        "valueMissing": true
+      },
+      "afterNative": {
+        "resultText": "No reading has been created yet. Enter your date of birth above.",
+        "layers": 0
+      },
+      "afterAppInvalid": {
+        "resultText": "Please check the date of birth.",
+        "layers": 0
+      },
+      "sanitized": ""
+    },
+    "not_established_ja": {
+      "url": "http://127.0.0.1:4174/",
+      "method": "scratch copy of dist on port 4174; only the computeMonpuBasic call site passes featurePermissions {sun_sign:false}; dist itself unmodified",
+      "dom": {
+        "href": "http://127.0.0.1:4174/",
+        "text": "第1層 ― 紋譜基本式は成立しませんでした。部分的な鑑定書は生成しません。許可された個別結果数秘術 / ライフパス — 1 (確定 / 一意)自分の手で道を切り開くことを求める人要素テキスト全文この人を動かすのは、自分の意思で何かを始め、自分の判断で結果を生み出したいという欲求だ。誰かが決めた道を歩くより、自分で選んだ道に責任を持つことに意味を見いだす。考えが固まると行動への移行が速く、周囲の反応を待たずに着手する。反面、自分で進められることまで他人に任せるのが苦手で、協力を求める前に一人で抱え込む。人生の課題は、主導権を手放さずに他者の力も活用することだ。四柱推命 / 十二運 — 沐浴 (条件付き / 代表値)環境に応じて表し方を変え、試しながら進む人要素テキスト全文この人は、環境の変化に敏感に反応し、その場に応じて自分の表し方を変えながら進んでいく。新しい人間関係や場所にも馴染みが早く、感じたことを率直に表現する。物事の始まりの時期には試行錯誤が多く、関わる相手や環境によって調子が左右されやすい。経験を通して何が自分に合うかを学んでいく過程そのものが、この人の成長の形である。一方、周囲の影響を受けやすいため、関わる環境の選び方で成果が変わる。行動の鍵は、流されやすい時期ほど、戻るべき基準と場所を決めておくことだ。不成立の理由太陽サイン: permission_denied",
+        "sectionCount": 1,
+        "cardNames": [
+          "数秘術 / ライフパス — 1 (確定 / 一意)",
+          "四柱推命 / 十二運 — 沐浴 (条件付き / 代表値)"
+        ],
+        "cardTextLengths": [
+          185,
+          228
+        ],
+        "hasReasonsList": true,
+        "articleCount": 0
+      }
+    },
+    "not_established_en": {
+      "url": "http://127.0.0.1:4174/en/",
+      "method": "scratch copy of dist on port 4174; only the computeMonpuBasic call site passes featurePermissions {sun_sign:false}; dist itself unmodified",
+      "dom": {
+        "href": "http://127.0.0.1:4174/en/",
+        "text": "Layer 1 — PatternThe basic form was not established. A partial reading is not generated.Permitted individual resultsNumerology / Life Path — 1 (Confirmed / Exact)A person who seeks to carve out a path with their own handsFull element textWhat moves this person is the desire to start something by their own will and to produce results by their own judgment. Rather than walking a path someone else has decided, they find meaning in taking responsibility for a path they chose themselves. Once their thinking settles, they move to action quickly and begin without waiting for the reactions of others. On the other hand, they are not good at entrusting to others even what they could advance on their own, and they tend to carry things alone before asking for help. Their task in life is to make use of the strength of others without letting go of the initiative.BaZi / Four Pillars of Destiny / Twelve Stage — Mokuyoku (Conditional / Representative)A person who changes how they present themselves with the environment and advances by tryingFull element textThis person reacts sensitively to changes in the environment, and advances while changing how they present themselves according to the place. T",
+        "sectionCount": 1,
+        "cardNames": [
+          "Numerology / Life Path — 1 (Confirmed / Exact)",
+          "BaZi / Four Pillars of Destiny / Twelve Stage — Mokuyoku (Conditional / Representative)"
+        ],
+        "cardTextLengths": [
+          623,
+          748
+        ],
+        "hasReasonsList": true,
+        "articleCount": 0
+      }
+    },
+    "nojs_ja": {
+      "url": "http://127.0.0.1:4173/",
+      "formTag": "<form id=\"birth-form\" method=\"post\" action=\"#\">",
+      "inputPointFound": true,
+      "buttonPointFound": true,
+      "submitRequests": [
+        {
+          "requestId": "209B03050CB61D1AB7695EE335F6ABDD",
+          "url": "http://127.0.0.1:4173/",
+          "method": "POST",
+          "type": "Document",
+          "hasPostData": true,
+          "postData": "birth-date=1990-03-24",
+          "initiator": "other"
+        },
+        {
+          "requestId": "12472.6",
+          "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+          "method": "GET",
+          "type": "Image",
+          "hasPostData": false,
+          "postData": null,
+          "initiator": "parser"
+        }
+      ],
+      "note": "script execution disabled before navigation; date typed and submit clicked with browser-native input only; page HTML captured via DOM domain"
+    },
+    "nojs_en": {
+      "url": "http://127.0.0.1:4173/en/",
+      "formTag": "<form id=\"birth-form\" method=\"post\" action=\"#\">",
+      "inputPointFound": true,
+      "buttonPointFound": true,
+      "submitRequests": [
+        {
+          "requestId": "6A6C833D8A7DB9FB028DDDAE84514F4E",
+          "url": "http://127.0.0.1:4173/en/",
+          "method": "POST",
+          "type": "Document",
+          "hasPostData": true,
+          "postData": "birth-date=1990-03-24",
+          "initiator": "other"
+        },
+        {
+          "requestId": "12500.6",
+          "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+          "method": "GET",
+          "type": "Image",
+          "hasPostData": false,
+          "postData": null,
+          "initiator": "parser"
+        }
+      ],
+      "note": "script execution disabled before navigation; date typed and submit clicked with browser-native input only; page HTML captured via DOM domain"
+    }
+  }
+}

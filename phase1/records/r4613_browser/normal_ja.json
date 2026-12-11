@@ -1,0 +1,177 @@
+{
+  "scenario": "normal",
+  "lang": "ja",
+  "pageUrl": "http://127.0.0.1:4173/",
+  "requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/",
+      "type": "Document",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/app.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "type": "Image",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/monpu/basic.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/narrative/index.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/report/ja.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/report/en.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/data.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/index.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/data_sources.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/monpu/age_context.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/permission/index.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/calc/index.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/report/plan_references.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/calculation_result.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/interpretation_evidence.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/integration_result.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/narrative_plan.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/localized_report.mjs",
+      "type": "Script",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/common.mjs",
+      "type": "Script",
+      "status": 200
+    }
+  ],
+  "failedRequests": [],
+  "exceptions": [],
+  "console": [],
+  "logEntries": [],
+  "checks": {
+    "typedOrder": "03241990",
+    "enabledAfterInit": true,
+    "inputHasNameAttr": false,
+    "inputValue": "1990-03-24",
+    "layerCount": 5,
+    "basisDetailsFound": true,
+    "layer5Text": "第5層 ― 根拠規則セットmonpu.basic.v1 (version 1)成立状態成立根拠の確実性確実性：条件付き年齢区分S4選定された悩みの属性大胆計算の根拠（出所）ライフパス（個別還元方式）： 月 3：3 ／ 日 24：24 → 6 ／ 年 1990：1990 → 19 → 10 → 1 → 合計 3＋6＋1＝10 → 1。11と22はマスター数として保持し、33は対象外とします。太陽サイン： 出生日正午（日本時間）の太陽黄経 3.22° を近似式（Meeus の略式）で求め、30°区画で判定しました。黄経で判定するため、境界日でも候補併記にはなりませんが、節やサインの変わり目では出生時刻により結果が変わり得ます。日柱： I_day ＝（ユリウス通日 JDN ＋ 49）mod 60 により 戊子。月支は節（太陽黄経315°から30°ごと）により 卯。十二運は日干 戊 × 月支 卯 の対応表で「沐浴」と判定しました。文章の組み立て： 意味属性の集計（出現元と件数を保持）→ 強化の抽出 → 競合は段階分離・条件転換・優先順位の順で解決、という決定的な規則によります。同じ紋譜には同じ文章が返ります。採用根拠 (10)numerology:life_path:attribute_map.life_path.1.LEAD:LEAD — 主導 — attribute_map.life_path.1.LEAD — 依存関係: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.BOLD:BOLD — 大胆 — attribute_map.life_path.1.BOLD — 依存関係: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.BURST:BURST — 瞬発 — attribute_map.life_path.1.BURST — 依存関係: numerology:life_pathnumerology:life_path:attribute_map.life_path.1.CHANGE:CHANGE — 変革 — attribute_map.life_path.1.CHANGE — 依存関係: numerology:life_pathwestern:sun_sign:attribute_map.sun_sign.aries.LEAD:LEAD — 主導 — attribute_map.sun_sign.aries.LEAD — 依存関係: western:sun_signwestern:sun_sign:attribute_map.sun_sign.aries.BOLD:BOLD — 大胆 — attribute_map.sun_sign.aries.BOLD — 依存関係: western:sun_signwestern:sun_sign:attribute_map.sun_sign.aries.BURST:BURST — 瞬発 — attribute_map.sun_sign.aries.BURST — 依存関係: western:sun_signfour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.RESPOND:RESPOND — 即応 — attribute_map.twelve_stage.mokuyoku.RESPOND — 依存関係: four_pillars:twelve_stagefour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.CHANGE:CHANGE — 変革 — attribute_map.twelve_stage.mokuyoku.CHANGE — 依存関係: four_pillars:twelve_stagefour_pillars:twelve_stage:attribute_map.twelve_stage.mokuyoku.EXPRESS:EXPRESS — 表現 — attribute_map.twelve_stage.mokuyoku.EXPRESS — 依存関係: four_pillars:twelve_stage出典: 年月日紋譜コンテンツデータ（phase1/data/content/content_data.json） (element_texts.life_path.1)",
+    "basis": {
+      "heading": true,
+      "visibleAfterExpand": true,
+      "lifePathSteps": true,
+      "sunLongitude": true,
+      "dayPillar": true,
+      "stemBranch": true,
+      "methodNote": true
+    },
+    "crest": {
+      "viewBox": "0 0 200 200",
+      "text": "紋"
+    },
+    "urlAfterSubmit": "http://127.0.0.1:4173/",
+    "historyLength": 2
+  },
+  "notes": [],
+  "summary": {
+    "totalRequests": 21,
+    "nonGetRequests": [],
+    "externalRequests": [],
+    "urlsContainingBirthDate": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+        "type": "Script",
+        "status": 200
+      }
+    ],
+    "exceptionCount": 0,
+    "consoleCount": 0
+  }
+}

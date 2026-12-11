@@ -1,0 +1,9 @@
+<form id="birth-form" method="post" action="#">
+    <h2>鑑定書を作成する</h2>
+    <p>生年月日を入れると、その場で計算し、鑑定書を作成します。計算はこのページの中で完結し、入力がどこかへ送られることはありません。</p>
+    <label for="birth-date">生年月日</label>
+    <input id="birth-date" type="date" required="" disabled="">
+    <button id="birth-submit" type="submit" disabled="">鑑定書を作成する</button>
+    <p class="notice">厳密モードは未実装です。Phase 1 では互換モード（現行サイトと同じ計算）だけを提供します。</p>
+    <p class="notice">入力した生年月日は、このブラウザの中だけで計算に使われます。URL・解析・広告パラメータ・外部ログへは送られません。</p>
+  </form>

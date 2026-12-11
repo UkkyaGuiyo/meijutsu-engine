@@ -1,0 +1,312 @@
+{
+  "scenario": "normal_ja",
+  "birthInput": "1990-03-24",
+  "console": [],
+  "exceptions": [],
+  "logEntries": [],
+  "network": [
+    {
+      "requestId": "7FC5D550173C7C23D7C746E6BB56A4A4",
+      "url": "http://127.0.0.1:4173/",
+      "method": "GET",
+      "type": "Document",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "other"
+    },
+    {
+      "requestId": "12300.2",
+      "url": "http://127.0.0.1:4173/assets/app.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "parser"
+    },
+    {
+      "requestId": "12300.4",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "method": "GET",
+      "type": "Image",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "parser"
+    },
+    {
+      "requestId": "12300.5",
+      "url": "http://127.0.0.1:4173/assets/src/monpu/basic.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.6",
+      "url": "http://127.0.0.1:4173/assets/src/narrative/index.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.7",
+      "url": "http://127.0.0.1:4173/assets/src/report/ja.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.8",
+      "url": "http://127.0.0.1:4173/assets/src/report/en.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.9",
+      "url": "http://127.0.0.1:4173/assets/data.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.10",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/index.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.11",
+      "url": "http://127.0.0.1:4173/assets/src/data_sources.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.12",
+      "url": "http://127.0.0.1:4173/assets/src/monpu/age_context.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.13",
+      "url": "http://127.0.0.1:4173/assets/src/permission/index.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.14",
+      "url": "http://127.0.0.1:4173/assets/src/calc/index.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.15",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.16",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/calculation_result.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.17",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/interpretation_evidence.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.18",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/integration_result.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.19",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/narrative_plan.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.20",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/localized_report.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    },
+    {
+      "requestId": "12300.21",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/common.mjs",
+      "method": "GET",
+      "type": "Script",
+      "hasPostData": false,
+      "postData": null,
+      "initiator": "script"
+    }
+  ],
+  "responses": [
+    {
+      "requestId": "7FC5D550173C7C23D7C746E6BB56A4A4",
+      "url": "http://127.0.0.1:4173/",
+      "status": 200,
+      "mimeType": "text/html"
+    },
+    {
+      "requestId": "12300.4",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "status": 200,
+      "mimeType": "image/svg+xml"
+    },
+    {
+      "requestId": "12300.2",
+      "url": "http://127.0.0.1:4173/assets/app.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.6",
+      "url": "http://127.0.0.1:4173/assets/src/narrative/index.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.5",
+      "url": "http://127.0.0.1:4173/assets/src/monpu/basic.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.7",
+      "url": "http://127.0.0.1:4173/assets/src/report/ja.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.8",
+      "url": "http://127.0.0.1:4173/assets/src/report/en.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.9",
+      "url": "http://127.0.0.1:4173/assets/data.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.10",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/index.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.11",
+      "url": "http://127.0.0.1:4173/assets/src/data_sources.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.12",
+      "url": "http://127.0.0.1:4173/assets/src/monpu/age_context.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.13",
+      "url": "http://127.0.0.1:4173/assets/src/permission/index.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.14",
+      "url": "http://127.0.0.1:4173/assets/src/calc/index.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.16",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/calculation_result.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.15",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/birth_input.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.17",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/interpretation_evidence.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.19",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/narrative_plan.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.18",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/integration_result.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.20",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/localized_report.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    },
+    {
+      "requestId": "12300.21",
+      "url": "http://127.0.0.1:4173/assets/src/contracts/common.mjs",
+      "status": 200,
+      "mimeType": "text/javascript"
+    }
+  ],
+  "failed": []
+}

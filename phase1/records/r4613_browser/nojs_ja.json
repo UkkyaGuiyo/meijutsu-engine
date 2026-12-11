@@ -1,0 +1,51 @@
+{
+  "scenario": "nojs",
+  "lang": "ja",
+  "pageUrl": "http://127.0.0.1:4173/",
+  "requests": [
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/",
+      "type": "Document",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNiIgaGVpZ2h0PSIxNSIgdmlld0JveD0iMCAwIDI0IDI0Ij48cGF0aCBmaWxsPSJXaW5kb3dUZXh0IiBkPSJNMjAgM2gtMVYxaC0ydjJIN1YxSDV2Mkg0Yy0xLjEgMC0yIC45LTIgMnYxNmMwIDEuMS45IDIgMiAyaDE2YzEuMSAwIDItLjkgMi0yVjVjMC0xLjEtLjktMi0yLTJ6bTAgMThINFY4aDE2djEzeiIvPjxwYXRoIGZpbGw9Im5vbmUiIGQ9Ik0wIDBoMjR2MjRIMHoiLz48L3N2Zz4=",
+      "type": "Image",
+      "status": 200
+    },
+    {
+      "method": "GET",
+      "url": "http://127.0.0.1:4173/favicon.ico",
+      "type": "Other",
+      "status": 404
+    }
+  ],
+  "failedRequests": [],
+  "exceptions": [],
+  "console": [],
+  "logEntries": [
+    {
+      "source": "network",
+      "level": "error",
+      "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+      "url": "http://127.0.0.1:4173/favicon.ico"
+    }
+  ],
+  "checks": {
+    "formOuterHTML": "<form id=\"birth-form\" method=\"post\" action=\"#\"> <h2>鑑定書を作成する</h2> <p>生年月日を入れると、その場で計算し、鑑定書を作成します。計算はこのページの中で完結し、入力がどこかへ送られることはありません。</p> <label for=\"birth-date\">生年月日</label> <input id=\"birth-date\" type=\"date\" required=\"\" disabled=\"\"> <button id=\"birth-submit\" type=\"submit\" disabled=\"\">鑑定書を作成する</button> <p class=\"notice\">厳密モードは未実装です。Phase 1 では互換モード（現行サイトと同じ計算）だけを提供します。</p> <p class=\"notice\">入力した生年月日は、このブラウザの中だけで計算に使われます。URL・解析・広告パラメータ・外部ログへは送られません。</p> </form>",
+    "inputDisabledAttr": true,
+    "buttonDisabledAttr": true,
+    "inputHasNoName": true
+  },
+  "notes": [],
+  "summary": {
+    "totalRequests": 3,
+    "nonGetRequests": [],
+    "externalRequests": [],
+    "urlsContainingBirthDate": [],
+    "exceptionCount": 0,
+    "consoleCount": 0
+  }
+}
