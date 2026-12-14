@@ -1,0 +1,31 @@
+{
+  "basis": "EVP/1-20261214-669-R",
+  "source_archive_sha256": "fc248440842388278ce050608b062825ac160c5712ca9c9ed56dd61c6d2c206b",
+  "edition": "public references only; private links removed",
+  "historical_status_as_of": "2026-12-14",
+  "historical_operational_status": {
+    "A-G2": "NOT_GRANTED",
+    "R2-b": "OPEN_BLOCKING",
+    "REC1": "BLOCKED/DORMANT",
+    "fixture": "SHELVED/FROZEN"
+  },
+  "current_decision": "2026-12-15: REC1 cancelled; fresh backward one-year calculation planned, not started",
+  "files": {
+    "RESEARCH_DEPENDENCY_INVENTORY_669.md": {
+      "bytes": 5787,
+      "sha256": "0371be44b833f2d839270324bfb075b3938a2131b9ac7262ee2380ae13f165c4"
+    },
+    "SCIENTIFIC_EVIDENCE_STATUS_669.md": {
+      "bytes": 6300,
+      "sha256": "d62f019ee0d0ed23609fd9e710eee332f24e3ce201ee2cf4cd1430f0c6ec8ca2"
+    },
+    "REC1_DORMANT_CHECKPOINT_669.md": {
+      "bytes": 5321,
+      "sha256": "8c4d0fc50e0da89f3598dec612ee9c31401931308ccba92970f6fe291afd4a1e"
+    },
+    "I4_FULL_ARC_DECISION_2026-12-15.md": {
+      "bytes": 1698,
+      "sha256": "a1eb6c2e93cb0cbeb9a765f20954e37480e04a36d58ac59b4f4170bc94327edd"
+    }
+  }
+}
