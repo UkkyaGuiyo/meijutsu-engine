@@ -133,7 +133,7 @@ def b_to_ssb_state(yb, gm):
     u = vel_b[MOON_I]
     pos[EARTH_I] = pos_b[EARTH_I] - fm * r
     pos[MOON_I] = pos_b[EARTH_I] + fe * r
-    vel[EARTH_I] = pos_b[EARTH_I] - fm * u
+    vel[EARTH_I] = vel_b[EARTH_I] - fm * u
     vel[MOON_I] = vel_b[EARTH_I] + fe * u
     y = np.empty_like(yb)
     y[:3 * n] = pos.ravel()
